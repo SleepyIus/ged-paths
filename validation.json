@@ -35,5 +35,42 @@
       "No console errors in tested flows"
     ],
     "automated_command": "node subject-checks.mjs"
+  },
+  "integratedActivities": {
+    "checked": "2026-12-06",
+    "guidedSessions": 41,
+    "resourceActivities": 63,
+    "inlineVideos": 16,
+    "newOriginalChecks": 41,
+    "newIllustrations": 4,
+    "browser": [
+      "430px science introduction and experiment diagram",
+      "Get Sum Math and Organic Chemistry Tutor embedded player loaded with watch-link fallback",
+      "USAHello exact variables topic opened in a new tab with course content visible; initial language prompt observed",
+      "Reload preserved the current course activity",
+      "Skipped video remained in revisit list after a completed science session",
+      "Science completion led to the next science session",
+      "Incorrect and correct answers displayed appropriate feedback",
+      "Language Arts bookmark resumed step 2 after visiting another subject",
+      "Social Studies began directly in its own guided session",
+      "Activity paragraph highlighting persisted after reload; reading bar remained visible",
+      "390px at 130% text and 1280px unit overview had no horizontal overflow",
+      "No captured app console errors during the tested flow"
+    ],
+    "automated": [
+      "All 41 units have an integrated activity and original check",
+      "Core USAHello links target topics or quizzes",
+      "16 inline video IDs match reviewed metadata",
+      "Existing starter lesson IDs, indices and content unchanged",
+      "New and legacy progress sanitization and JSON backup round trips passed",
+      "Subject isolation and forward progression passed"
+    ],
+    "limits": [
+      "Videos not watched end to end",
+      "Player loading verified; full playback not tested",
+      "No physical iPhone Safari test",
+      "Browser file-picker import/export round trip not tested",
+      "Guided sessions introduce a key skill; broader unit teaching remains in the book and curriculum plan"
+    ]
   }
 }

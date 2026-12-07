@@ -1,0 +1,152 @@
+{
+  "checked": "2026-12-06",
+  "method": "Topic URLs resolved from public provider course outlines; Light & Salt lesson pages inspected for paired videos and practice. YouTube titles and creators checked through oEmbed. Full videos have not been watched end to end; no timestamps or complete-course coverage are claimed.",
+  "scope": "41 guided entry sessions, each centered on one foundational skill. Existing unit plans retain the broader book coverage. External work is self-reported, not automatically detected.",
+  "youtube": [
+    {
+      "id": "tDf0k0ZJHa8",
+      "title": "The Basic Operations, Crucial GED Math Basics, Lesson 1 (NEW!)",
+      "creator": "Light & Salt Learning"
+    },
+    {
+      "id": "KhRoFKWF0e0",
+      "title": "FREE GED Math Calculator Course!",
+      "creator": "Get Sum Math"
+    },
+    {
+      "id": "3TklZi6MeJ4",
+      "title": "Fractions",
+      "creator": "The Organic Chemistry Tutor"
+    },
+    {
+      "id": "X4guJVzUKUo",
+      "title": "GED® Math: Order of Operations Class Video 0.5 (NEW!)",
+      "creator": "Light & Salt Learning"
+    },
+    {
+      "id": "QKtI20GBZf8",
+      "title": "Intro to Percents: GED Data Analysis Class 5",
+      "creator": "Light & Salt Learning"
+    },
+    {
+      "id": "9tokYIl4elA",
+      "title": "Measures of Central Tendency: GED Data Analysis Class 1",
+      "creator": "Light & Salt Learning"
+    },
+    {
+      "id": "9gYwassETAk",
+      "title": "Virtual GED Class: Evaluating Algebraic Expressions",
+      "creator": "Light & Salt Learning"
+    },
+    {
+      "id": "xwvCtfyoqrA",
+      "title": "Virtual GED Class: Solving Multi-Step Equations",
+      "creator": "Light & Salt Learning"
+    },
+    {
+      "id": "ki4QRbvbxgE",
+      "title": "Intro to Slope: GED Slope & Lines Class 3",
+      "creator": "Light & Salt Learning"
+    },
+    {
+      "id": "otKUrFA-WMM",
+      "title": "Identifying Functions: GED Slope & Lines Class 2",
+      "creator": "Light & Salt Learning"
+    },
+    {
+      "id": "ERraEc0BRtc",
+      "title": "GED Math: The Quadratic Formula",
+      "creator": "Light & Salt Learning"
+    },
+    {
+      "id": "-PKNR8-Ywho",
+      "title": "Perimeter and Area Formulas: GED Geometry Class 2",
+      "creator": "Light & Salt Learning"
+    },
+    {
+      "id": "dEFh61sLAnw",
+      "title": "Surface Area & Volume: GED Geometry Class 5",
+      "creator": "Light & Salt Learning"
+    },
+    {
+      "id": "bc_J1Ujy9IU",
+      "title": "Beginner Reading Comprehension Practice Questions for a Higher GED RLA Score",
+      "creator": "Test Prep Champions"
+    },
+    {
+      "id": "xNNfuyYN4U0",
+      "title": "Master 4 GED Science Experiments!",
+      "creator": "Get Sum Math"
+    },
+    {
+      "id": "z3qzmoMtd7U",
+      "title": "GED Social Studies – Branches of Government!",
+      "creator": "Get Sum Math"
+    }
+  ],
+  "sources": [
+    "https://blog.essentialed.com/students/ged-study-guide-math",
+    "https://blog.essentialed.com/students/ged-study-guide-reading-writing",
+    "https://blog.essentialed.com/students/ged-study-guide-science",
+    "https://blog.essentialed.com/students/ged-study-guide-social-studies",
+    "https://classroom.usahello.org/classes/ged-language-arts/lessons/analyzing-text-2/topics/what-is-inference-2/",
+    "https://classroom.usahello.org/classes/ged-language-arts/lessons/avoiding-sentence-run-ons-and-fragments/topics/correcting-sentence-fragments/",
+    "https://classroom.usahello.org/classes/ged-language-arts/lessons/evidence-and-explanation/topics/practice-question-25/",
+    "https://classroom.usahello.org/classes/ged-language-arts/lessons/expressing-and-influencing-opinions/topics/using-logic-and-evidence/",
+    "https://classroom.usahello.org/classes/ged-language-arts/lessons/getting-ready-to-write/topics/plan-your-essay/",
+    "https://classroom.usahello.org/classes/ged-language-arts/lessons/identifying-themes-and-main-ideas-2/topics/ged-exam-tip-22/quizzes/practice-quiz-2/",
+    "https://classroom.usahello.org/classes/ged-language-arts/lessons/identifying-themes-and-main-ideas-2/topics/the-main-idea/",
+    "https://classroom.usahello.org/classes/ged-language-arts/lessons/punctuation/topics/commas/",
+    "https://classroom.usahello.org/classes/ged-language-arts/lessons/using-transition-words-and-phrases/topics/using-transitions/",
+    "https://classroom.usahello.org/classes/ged-language-arts/lessons/verb-tenses/topics/subject-and-verb-agreement/",
+    "https://classroom.usahello.org/classes/ged-language-arts/lessons/vocabulary-questions/topics/video-context-clues-5/",
+    "https://classroom.usahello.org/classes/ged-language-arts/lessons/writing-the-parts-of-an-essay/topics/example-of-a-good-essay/",
+    "https://classroom.usahello.org/classes/ged-math/lessons/decimals/topics/what-is-a-decimal-2/",
+    "https://classroom.usahello.org/classes/ged-math/lessons/fractions-adding-subtracting/topics/what-is-a-fraction-3/",
+    "https://classroom.usahello.org/classes/ged-math/lessons/whole-numbers/topics/adding-and-subtracting-2/",
+    "https://classroom.usahello.org/classes/ged-science/lessons/changes-and-reactions/topics/physical-changes/",
+    "https://classroom.usahello.org/classes/ged-science/lessons/dna-genes-and-heredity/topics/how-heredity-works/",
+    "https://classroom.usahello.org/classes/ged-science/lessons/energy-and-work/topics/what-is-energy/",
+    "https://classroom.usahello.org/classes/ged-science/lessons/geology/topics/tectonic-plates/",
+    "https://classroom.usahello.org/classes/ged-science/lessons/understanding-cells/topics/what-is-a-cell/",
+    "https://classroom.usahello.org/classes/ged-science/lessons/units-and-formulas/topics/formulas/",
+    "https://classroom.usahello.org/classes/ged-science/lessons/using-data/topics/variables-3/",
+    "https://classroom.usahello.org/classes/ged-social-studies/lessons/human-migration/topics/video-57-what-is-migration/",
+    "https://classroom.usahello.org/classes/ged-social-studies/lessons/reading-resources-charts-and-graphs/topics/primary-and-secondary-sources/",
+    "https://classroom.usahello.org/classes/ged-social-studies/lessons/reading-resources-charts-and-graphs/topics/types-of-graphs/",
+    "https://classroom.usahello.org/classes/ged-social-studies/lessons/revolutions-that-changed-the-economy/topics/supply-and-demand-video-included/",
+    "https://classroom.usahello.org/classes/ged-social-studies/lessons/the-american-revolution-2/topics/an-important-declaration/",
+    "https://www.gedmathcrashcourse.com/ged-math-crash-course/0-crucial-ged-basics/order-of-operations",
+    "https://www.gedmathcrashcourse.com/ged-math-crash-course/1-algebra-essentials/evaluating-algebraic-expressions",
+    "https://www.gedmathcrashcourse.com/ged-math-crash-course/1-algebra-essentials/multiplying-polynomials-and-factoring-for-the-ged",
+    "https://www.gedmathcrashcourse.com/ged-math-crash-course/1-algebra-essentials/solving-multi-step-equations",
+    "https://www.gedmathcrashcourse.com/ged-math-crash-course/1-algebra-essentials/solving-quadratic-equations-with-the-quadratic-formula",
+    "https://www.gedmathcrashcourse.com/ged-math-crash-course/2-slope-lines/identifying-functions",
+    "https://www.gedmathcrashcourse.com/ged-math-crash-course/2-slope-lines/intro-to-slope",
+    "https://www.gedmathcrashcourse.com/ged-math-crash-course/3-ged-geometry/area-and-perimeter-with-formulas",
+    "https://www.gedmathcrashcourse.com/ged-math-crash-course/3-ged-geometry/volume-and-surface-area",
+    "https://www.gedmathcrashcourse.com/ged-math-crash-course/4-data-analysis/intro-to-percents",
+    "https://www.gedmathcrashcourse.com/ged-math-crash-course/4-data-analysis/measures-of-central-tendency",
+    "https://www.gedmathcrashcourse.com/ged-math-crash-course/4-data-analysis/simple-probability",
+    "https://www.getsummath.com/branches",
+    "https://www.getsummath.com/gedcalculator",
+    "https://www.getsummath.com/system",
+    "https://www.reddit.com/user/labvfff/comments/1gxts4w/how_to_get_your_ged_stepbystep_for_free_almost/",
+    "https://www.youtube.com/watch?v=-PKNR8-Ywho",
+    "https://www.youtube.com/watch?v=3TklZi6MeJ4",
+    "https://www.youtube.com/watch?v=9gYwassETAk",
+    "https://www.youtube.com/watch?v=9tokYIl4elA",
+    "https://www.youtube.com/watch?v=ERraEc0BRtc",
+    "https://www.youtube.com/watch?v=KhRoFKWF0e0",
+    "https://www.youtube.com/watch?v=QKtI20GBZf8",
+    "https://www.youtube.com/watch?v=X4guJVzUKUo",
+    "https://www.youtube.com/watch?v=bc_J1Ujy9IU",
+    "https://www.youtube.com/watch?v=dEFh61sLAnw",
+    "https://www.youtube.com/watch?v=ki4QRbvbxgE",
+    "https://www.youtube.com/watch?v=otKUrFA-WMM",
+    "https://www.youtube.com/watch?v=tDf0k0ZJHa8",
+    "https://www.youtube.com/watch?v=xNNfuyYN4U0",
+    "https://www.youtube.com/watch?v=xwvCtfyoqrA",
+    "https://www.youtube.com/watch?v=z3qzmoMtd7U"
+  ]
+}

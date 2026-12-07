@@ -1,0 +1,2383 @@
+[
+  {
+    "id": "guided-m01",
+    "unit": "M01",
+    "title": "Choose an operation",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 446,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Choose an operation",
+        "body": [
+          "An operation tells you what to do with amounts. Addition joins; subtraction finds what remains or the difference. Multiplication joins equal groups; division shares into equal groups."
+        ],
+        "callout": "Three bags hold 4 apples each. There are 3 equal groups of 4: 3 × 4 = 12 apples."
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: choose an operation",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.youtube.com/watch?v=tDf0k0ZJHa8",
+          "task": "Match addition, subtraction, multiplication and division to the situations shown.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "tDf0k0ZJHa8",
+          "sourceTitle": "The Basic Operations, Crucial GED Math Basics, Lesson 1 (NEW!)"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Addition and subtraction",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-math/lessons/whole-numbers/topics/adding-and-subtracting-2/",
+          "task": "Read the short explanation. Describe one everyday situation where you would add and one where you would subtract.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "Three bags hold 4 apples each. There are 3 equal groups of 4: 3 × 4 = 12 apples.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which calculation finds the total in 5 bags with 2 apples in each?",
+        "choices": [
+          "5 − 2",
+          "5 × 2",
+          "5 ÷ 2"
+        ],
+        "answer": 1,
+        "explanation": "There are 5 equal groups of 2. Multiplication gives 10 apples.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m02",
+    "unit": "M02",
+    "title": "Make sense of calculator answers",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 461,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Make sense of calculator answers",
+        "body": [
+          "A calculator follows the numbers and operations you enter. First decide what the problem asks; then check that the result is reasonable."
+        ],
+        "callout": "For 18 + 7, expect a number a little above 20. A result of 25 makes sense; 187 does not."
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: make sense of calculator answers",
+        "body": [],
+        "resource": {
+          "provider": "Get Sum Math",
+          "url": "https://www.youtube.com/watch?v=KhRoFKWF0e0",
+          "task": "Start with basic button use and clearing an entry. Try one simple calculation. Save unfamiliar algebra examples until their units.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "KhRoFKWF0e0",
+          "sourceTitle": "FREE GED Math Calculator Course!"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Practice with Get Sum Math",
+        "body": [],
+        "resource": {
+          "provider": "Get Sum Math",
+          "url": "https://www.getsummath.com/gedcalculator",
+          "task": "Use one basic example to practice entering an expression and checking the result. Save the course’s algebra, geometry and counting questions for those units.",
+          "stop": "One example is enough for this visit. Return here to check the central idea."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "For 18 + 7, expect a number a little above 20. A result of 25 makes sense; 187 does not.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "You enter 24 ÷ 6. Which result should you expect?",
+        "choices": [
+          "4",
+          "144",
+          "30"
+        ],
+        "answer": 0,
+        "explanation": "Division asks how many groups of 6 fit in 24. There are 4.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m03",
+    "unit": "M03",
+    "title": "Understand equal parts",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 512,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Understand equal parts",
+        "body": [
+          "A fraction describes equal parts of a whole. In 3/4, the denominator 4 tells how many equal parts make the whole. The numerator 3 counts the parts selected."
+        ],
+        "callout": "Cut a sandwich into 4 equal pieces. Eating 1 piece means eating 1/4 of the sandwich.",
+        "visual": {
+          "type": "fraction",
+          "parts": 4,
+          "selected": 1
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: understand equal parts",
+        "body": [],
+        "resource": {
+          "provider": "The Organic Chemistry Tutor",
+          "url": "https://www.youtube.com/watch?v=3TklZi6MeJ4",
+          "task": "Focus first on equal parts, numerators and denominators. Pause before moving into fraction operations if those words are still new.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "3TklZi6MeJ4",
+          "sourceTitle": "Fractions"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "What a fraction represents",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-math/lessons/fractions-adding-subtracting/topics/what-is-a-fraction-3/",
+          "task": "Use the picture to explain what the whole is and which equal parts are selected.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "Cut a sandwich into 4 equal pieces. Eating 1 piece means eating 1/4 of the sandwich.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "A bar has 6 equal pieces. You select 2. Which fraction describes your share?",
+        "choices": [
+          "6/2",
+          "2/4",
+          "2/6"
+        ],
+        "answer": 2,
+        "explanation": "Count selected pieces on top and all equal pieces on the bottom: 2/6, which also equals 1/3.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m04",
+    "unit": "M04",
+    "title": "Read decimal places",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 492,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Read decimal places",
+        "body": [
+          "A decimal point separates whole-number places from fractional places. The first place to its right counts tenths; the second counts hundredths."
+        ],
+        "callout": "0.3 means 3 tenths. 0.30 means 30 hundredths. These are the same amount."
+      },
+      {
+        "kind": "resource",
+        "title": "Decimal meaning",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-math/lessons/decimals/topics/what-is-a-decimal-2/",
+          "task": "Read the decimal explanation. Compare 0.4 with 0.40 and explain why they have the same value.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "0.3 means 3 tenths. 0.30 means 30 hundredths. These are the same amount.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which number is greater?",
+        "choices": [
+          "0.45",
+          "0.5",
+          "They are equal"
+        ],
+        "answer": 1,
+        "explanation": "Write 0.5 as 0.50. Fifty hundredths are more than forty-five hundredths.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m05",
+    "unit": "M05",
+    "title": "Choose what to calculate first",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 686,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Choose what to calculate first",
+        "body": [
+          "Calculation order makes an expression mean the same thing to everyone. Work inside parentheses first, then exponents, then multiplication and division from left to right, then addition and subtraction from left to right."
+        ],
+        "callout": "In 2 + 3 × 4, multiply 3 × 4 first. Then add 2: the result is 14."
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: choose what to calculate first",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.youtube.com/watch?v=X4guJVzUKUo",
+          "task": "Predict which operation comes first before the teacher calculates it.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "X4guJVzUKUo",
+          "sourceTitle": "GED® Math: Order of Operations Class Video 0.5 (NEW!)"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Practice: choose what to calculate first",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/0-crucial-ged-basics/order-of-operations",
+          "task": "Open Order of Operations. Choose the Beginner practice where available; otherwise try the first practice example. Attempt one problem before checking its solution.",
+          "stop": "Stop after one to three problems at your level. Reading the worksheet on your phone is enough; printing and written notes are not required."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "In 2 + 3 × 4, multiply 3 × 4 first. Then add 2: the result is 14.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "What is 5 + 2 × 3?",
+        "choices": [
+          "21",
+          "11",
+          "15"
+        ],
+        "answer": 1,
+        "explanation": "Multiply 2 × 3 = 6 before adding. Then 5 + 6 = 11.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m06",
+    "unit": "M06",
+    "title": "Connect percents to a whole",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 562,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Connect percents to a whole",
+        "body": [
+          "Percent means per hundred. A rate compares amounts with different units. Both help describe quantities without listing every item."
+        ],
+        "callout": "25% means 25 out of 100, or one quarter. So 25% of 20 is 5."
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: connect percents to a whole",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.youtube.com/watch?v=QKtI20GBZf8",
+          "task": "Connect each percent to a part of one hundred before calculating.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "QKtI20GBZf8",
+          "sourceTitle": "Intro to Percents: GED Data Analysis Class 5"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Practice: connect percents to a whole",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/4-data-analysis/intro-to-percents",
+          "task": "Open Intro to Percents. Choose the Beginner practice where available; otherwise try the first practice example. Attempt one problem before checking its solution.",
+          "stop": "Stop after one to three problems at your level. Reading the worksheet on your phone is enough; printing and written notes are not required."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "25% means 25 out of 100, or one quarter. So 25% of 20 is 5.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "What is 50% of 18?",
+        "choices": [
+          "9",
+          "36",
+          "50"
+        ],
+        "answer": 0,
+        "explanation": "50% is one half. Half of 18 is 9.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m07",
+    "unit": "M07",
+    "title": "Find a mean",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 611,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Find a mean",
+        "body": [
+          "The mean is one kind of average. Add the values, then divide their total by how many values there are."
+        ],
+        "callout": "For 2, 4 and 6, the total is 12. There are 3 values, so the mean is 12 ÷ 3 = 4."
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: find a mean",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.youtube.com/watch?v=9tokYIl4elA",
+          "task": "Tell apart mean, median and mode; start by trying one mean calculation.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "9tokYIl4elA",
+          "sourceTitle": "Measures of Central Tendency: GED Data Analysis Class 1"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Practice: find a mean",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/4-data-analysis/measures-of-central-tendency",
+          "task": "Open Measures of Central Tendency. Choose the Beginner practice where available; otherwise try the first practice example. Attempt one problem before checking its solution.",
+          "stop": "Stop after one to three problems at your level. Reading the worksheet on your phone is enough; printing and written notes are not required."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "For 2, 4 and 6, the total is 12. There are 3 values, so the mean is 12 ÷ 3 = 4.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "What is the mean of 3, 6 and 9?",
+        "choices": [
+          "18",
+          "9",
+          "6"
+        ],
+        "answer": 2,
+        "explanation": "The total is 18. Divide by the 3 values: 18 ÷ 3 = 6.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m08",
+    "unit": "M08",
+    "title": "Describe a chance",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 647,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Describe a chance",
+        "body": [
+          "Probability describes how likely an event is. For equally likely outcomes, divide the number of favorable outcomes by the total number of possible outcomes."
+        ],
+        "callout": "A bag has 1 red and 3 blue identical-size counters. The chance of drawing red is 1 out of 4, or 1/4."
+      },
+      {
+        "kind": "resource",
+        "title": "Practice: describe a chance",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/4-data-analysis/simple-probability",
+          "task": "Open Simple Probability. Use the lesson video first. Choose the Beginner practice where available; otherwise try the first practice example. Attempt one problem before checking its solution.",
+          "stop": "Stop after one to three problems at your level. Reading the worksheet on your phone is enough; printing and written notes are not required."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "A bag has 1 red and 3 blue identical-size counters. The chance of drawing red is 1 out of 4, or 1/4.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "A fair six-sided die has faces 1 through 6. What is the chance of rolling a 2?",
+        "choices": [
+          "2/6",
+          "1/6",
+          "1/2"
+        ],
+        "answer": 1,
+        "explanation": "Only one of the six equally likely faces is a 2.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m09",
+    "unit": "M09",
+    "title": "Replace a letter with a number",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 711,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Replace a letter with a number",
+        "body": [
+          "A variable is a symbol for a value. To evaluate an expression, replace each variable with its given value and calculate. A number touching a letter means multiply."
+        ],
+        "callout": "If x = 3, then 2x + 1 means 2 × 3 + 1 = 7."
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: replace a letter with a number",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.youtube.com/watch?v=9gYwassETAk",
+          "task": "Pause when a variable is replaced by its value. Try the resulting calculation.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "9gYwassETAk",
+          "sourceTitle": "Virtual GED Class: Evaluating Algebraic Expressions"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Practice: replace a letter with a number",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/1-algebra-essentials/evaluating-algebraic-expressions",
+          "task": "Open Evaluating Algebraic Expressions. Choose the Beginner practice where available; otherwise try the first practice example. Attempt one problem before checking its solution.",
+          "stop": "Stop after one to three problems at your level. Reading the worksheet on your phone is enough; printing and written notes are not required."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "If x = 3, then 2x + 1 means 2 × 3 + 1 = 7.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "If x = 4, what is 3x + 2?",
+        "choices": [
+          "14",
+          "9",
+          "12"
+        ],
+        "answer": 0,
+        "explanation": "Replace x with 4: 3 × 4 + 2 = 12 + 2 = 14.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m10",
+    "unit": "M10",
+    "title": "Keep an equation balanced",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 763,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Keep an equation balanced",
+        "body": [
+          "An equation says two expressions have equal value. You can undo an operation as long as you do the same thing to both sides."
+        ],
+        "callout": "For x + 4 = 9, subtract 4 from both sides. The result is x = 5. Check: 5 + 4 = 9."
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: keep an equation balanced",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.youtube.com/watch?v=xwvCtfyoqrA",
+          "task": "Follow one worked equation. Explain why each operation must affect both sides.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "xwvCtfyoqrA",
+          "sourceTitle": "Virtual GED Class: Solving Multi-Step Equations"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Practice: keep an equation balanced",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/1-algebra-essentials/solving-multi-step-equations",
+          "task": "Open Solving Multi-Step Equations. Choose the Beginner practice where available; otherwise try the first practice example. Attempt one problem before checking its solution.",
+          "stop": "Stop after one to three problems at your level. Reading the worksheet on your phone is enough; printing and written notes are not required."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "For x + 4 = 9, subtract 4 from both sides. The result is x = 5. Check: 5 + 4 = 9.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Solve x + 6 = 10.",
+        "choices": [
+          "x = 16",
+          "x = 6",
+          "x = 4"
+        ],
+        "answer": 2,
+        "explanation": "Subtract 6 from both sides. Then check that 4 + 6 = 10.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m11",
+    "unit": "M11",
+    "title": "Group like terms",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 728,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Group like terms",
+        "body": [
+          "Terms are parts separated by addition or subtraction. Like terms have the same variable part, including its exponent. Only their numerical coefficients are combined."
+        ],
+        "callout": "3x + 2x = 5x, like 3 apples plus 2 apples. But 3x + 2 cannot be combined into one x term."
+      },
+      {
+        "kind": "resource",
+        "title": "Practice: group like terms",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/1-algebra-essentials/multiplying-polynomials-and-factoring-for-the-ged",
+          "task": "Start with the first explanation in the polynomial lesson. Identify like terms before attempting a multiplication or factoring problem. Try one example and compare your reasoning with its solution.",
+          "stop": "Stop after one to three problems at your level. Reading the worksheet on your phone is enough; printing and written notes are not required."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "3x + 2x = 5x, like 3 apples plus 2 apples. But 3x + 2 cannot be combined into one x term.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which expression equals 4x + 3x?",
+        "choices": [
+          "7x²",
+          "7x",
+          "12x"
+        ],
+        "answer": 1,
+        "explanation": "Both terms contain x to the same power. Add the coefficients: 4 + 3 = 7.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m12",
+    "unit": "M12",
+    "title": "Read a slope",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 794,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Read a slope",
+        "body": [
+          "Slope describes vertical change divided by horizontal change between points on a line. It tells how steeply the line rises or falls."
+        ],
+        "callout": "A line rises 6 units while moving 3 units right. Its slope is 6 ÷ 3 = 2."
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: read a slope",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.youtube.com/watch?v=ki4QRbvbxgE",
+          "task": "Identify rise and run on the diagram before dividing them.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "ki4QRbvbxgE",
+          "sourceTitle": "Intro to Slope: GED Slope & Lines Class 3"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Practice: read a slope",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/2-slope-lines/intro-to-slope",
+          "task": "Open Intro to Slope. Choose the Beginner practice where available; otherwise try the first practice example. Attempt one problem before checking its solution.",
+          "stop": "Stop after one to three problems at your level. Reading the worksheet on your phone is enough; printing and written notes are not required."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "A line rises 6 units while moving 3 units right. Its slope is 6 ÷ 3 = 2.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "A line rises 4 units while moving 2 units right. What is its slope?",
+        "choices": [
+          "2",
+          "6",
+          "1/2"
+        ],
+        "answer": 0,
+        "explanation": "Divide the rise by the run: 4 ÷ 2 = 2.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m13",
+    "unit": "M13",
+    "title": "Check two equations at once",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 825,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Check two equations at once",
+        "body": [
+          "A system is a group of equations. Its solution must make every equation in the system true at the same time."
+        ],
+        "callout": "The pair x = 3, y = 2 satisfies x + y = 5 and x − y = 1. Check both, not just one."
+      },
+      {
+        "kind": "resource",
+        "title": "Practice with Get Sum Math",
+        "body": [],
+        "resource": {
+          "provider": "Get Sum Math",
+          "url": "https://www.getsummath.com/system",
+          "task": "Watch the explanation on this page, then attempt its first system-of-equations problem before looking at the answer key.",
+          "stop": "One example is enough for this visit. Return here to check the central idea."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "The pair x = 3, y = 2 satisfies x + y = 5 and x − y = 1. Check both, not just one.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which pair satisfies x + y = 6 and x − y = 2?",
+        "choices": [
+          "x = 3, y = 3",
+          "x = 5, y = 1",
+          "x = 4, y = 2"
+        ],
+        "answer": 2,
+        "explanation": "4 + 2 = 6 and 4 − 2 = 2. Both equations work.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m14",
+    "unit": "M14",
+    "title": "Understand a function",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 832,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Understand a function",
+        "body": [
+          "A function assigns exactly one output to each input. An input can be a number you put into a rule; the output is the result."
+        ],
+        "callout": "For the rule y = 2x, input 3 gives output 6. The same input cannot also give a different output."
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: understand a function",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.youtube.com/watch?v=otKUrFA-WMM",
+          "task": "Check whether any one input has more than one output.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "otKUrFA-WMM",
+          "sourceTitle": "Identifying Functions: GED Slope & Lines Class 2"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Practice: understand a function",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/2-slope-lines/identifying-functions",
+          "task": "Open Identifying Functions. Choose the Beginner practice where available; otherwise try the first practice example. Attempt one problem before checking its solution.",
+          "stop": "Stop after one to three problems at your level. Reading the worksheet on your phone is enough; printing and written notes are not required."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "For the rule y = 2x, input 3 gives output 6. The same input cannot also give a different output.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which set of input-output pairs fails the function rule?",
+        "choices": [
+          "(1, 2), (2, 4)",
+          "(1, 2), (1, 3)",
+          "(1, 2), (2, 2)"
+        ],
+        "answer": 1,
+        "explanation": "Input 1 has two different outputs, 2 and 3. Different inputs may share an output, but one input cannot have two.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m15",
+    "unit": "M15",
+    "title": "Recognize a quadratic",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 784,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Recognize a quadratic",
+        "body": [
+          "A quadratic equation has a squared variable as its highest variable power. Squaring means multiplying a number by itself."
+        ],
+        "callout": "x² = 9 has two solutions: 3 × 3 = 9 and (−3) × (−3) = 9."
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: recognize a quadratic",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.youtube.com/watch?v=ERraEc0BRtc",
+          "task": "Locate a, b and c in the worked equation before using the formula. Pause and revisit equations if substitution is unfamiliar.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "ERraEc0BRtc",
+          "sourceTitle": "GED Math: The Quadratic Formula"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Practice: recognize a quadratic",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/1-algebra-essentials/solving-quadratic-equations-with-the-quadratic-formula",
+          "task": "Open Solving Quadratic Equations with the Quadratic Formula. Choose the Beginner practice where available; otherwise try the first practice example. Attempt one problem before checking its solution.",
+          "stop": "Stop after one to three problems at your level. Reading the worksheet on your phone is enough; printing and written notes are not required."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "x² = 9 has two solutions: 3 × 3 = 9 and (−3) × (−3) = 9.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which values solve x² = 16?",
+        "choices": [
+          "4 only",
+          "8 and −8",
+          "4 and −4"
+        ],
+        "answer": 2,
+        "explanation": "Both 4 × 4 and (−4) × (−4) equal 16.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m16",
+    "unit": "M16",
+    "title": "Separate area from perimeter",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 857,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Separate area from perimeter",
+        "body": [
+          "Perimeter measures distance around a shape. Area measures the surface inside it. Length uses units such as centimeters; area uses square units."
+        ],
+        "callout": "A rectangle 5 cm long and 2 cm wide has area 5 × 2 = 10 cm². Its perimeter is 5 + 2 + 5 + 2 = 14 cm.",
+        "visual": {
+          "type": "rectangle",
+          "width": 5,
+          "height": 2
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: separate area from perimeter",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.youtube.com/watch?v=-PKNR8-Ywho",
+          "task": "Decide whether the question asks for the distance around a shape or the surface inside.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "-PKNR8-Ywho",
+          "sourceTitle": "Perimeter and Area Formulas: GED Geometry Class 2"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Practice: separate area from perimeter",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/3-ged-geometry/area-and-perimeter-with-formulas",
+          "task": "Open Area and Perimeter with Formulas. Choose the Beginner practice where available; otherwise try the first practice example. Attempt one problem before checking its solution.",
+          "stop": "Stop after one to three problems at your level. Reading the worksheet on your phone is enough; printing and written notes are not required."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "A rectangle 5 cm long and 2 cm wide has area 5 × 2 = 10 cm². Its perimeter is 5 + 2 + 5 + 2 = 14 cm.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "What is the area of a rectangle 4 cm long and 3 cm wide?",
+        "choices": [
+          "12 cm²",
+          "14 cm",
+          "7 cm²"
+        ],
+        "answer": 0,
+        "explanation": "Multiply length by width: 4 × 3 = 12 square centimeters.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-m17",
+    "unit": "M17",
+    "title": "Measure space inside a solid",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 883,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Measure space inside a solid",
+        "body": [
+          "Volume measures how much space a solid occupies. For a rectangular box, multiply length, width and height. The answer uses cubic units."
+        ],
+        "callout": "A box 3 cm long, 2 cm wide and 2 cm tall has volume 3 × 2 × 2 = 12 cm³."
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: measure space inside a solid",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.youtube.com/watch?v=dEFh61sLAnw",
+          "task": "Decide whether the question asks for the space inside a solid or its outside surface.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "dEFh61sLAnw",
+          "sourceTitle": "Surface Area & Volume: GED Geometry Class 5"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Practice: measure space inside a solid",
+        "body": [],
+        "resource": {
+          "provider": "Light & Salt Learning",
+          "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/3-ged-geometry/volume-and-surface-area",
+          "task": "Open Volume and Surface Area. Choose the Beginner practice where available; otherwise try the first practice example. Attempt one problem before checking its solution.",
+          "stop": "Stop after one to three problems at your level. Reading the worksheet on your phone is enough; printing and written notes are not required."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "A box 3 cm long, 2 cm wide and 2 cm tall has volume 3 × 2 × 2 = 12 cm³.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "What is the volume of a box measuring 4 cm by 2 cm by 3 cm?",
+        "choices": [
+          "9 cm³",
+          "24 cm³",
+          "12 cm³"
+        ],
+        "answer": 1,
+        "explanation": "Multiply all three dimensions: 4 × 2 × 3 = 24 cubic centimeters.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      },
+      {
+        "kind": "resource",
+        "title": "Choose your next review topic",
+        "body": [],
+        "resource": {
+          "provider": "Essential Education",
+          "url": "https://blog.essentialed.com/students/ged-study-guide-math",
+          "task": "Scan the subject guide’s topic overview. Pick one area that still feels unfamiliar, then return to that unit in this app. Use the public article; enrolling in a paid course is not needed.",
+          "stop": "Choose one topic, then stop. This is a review aid, not proof that you are ready to pass."
+        }
+      }
+    ]
+  },
+  {
+    "id": "guided-r01",
+    "unit": "R01",
+    "title": "Find the idea the details support",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 144,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Find the idea the details support",
+        "body": [
+          "The main idea is the central point of a passage. Supporting details explain it, illustrate it or give reasons to believe it."
+        ],
+        "callout": "A passage describes longer library hours, more seats and new computers. Its central point might be that the library has improved its services."
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: find the idea the details support",
+        "body": [],
+        "resource": {
+          "provider": "Test Prep Champions",
+          "url": "https://www.youtube.com/watch?v=bc_J1Ujy9IU",
+          "task": "Pause at the first practice question. Choose an answer and identify the words supporting it before hearing the explanation.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "bc_J1Ujy9IU",
+          "sourceTitle": "Beginner Reading Comprehension Practice Questions for a Higher GED RLA Score"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Main idea and details",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-language-arts/lessons/identifying-themes-and-main-ideas-2/topics/the-main-idea/",
+          "task": "Look at the photograph and answer the page’s question before reading its explanation. Notice which choice describes the whole scene.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Try a main-idea practice quiz",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-language-arts/lessons/identifying-themes-and-main-ideas-2/topics/ged-exam-tip-22/quizzes/practice-quiz-2/",
+          "task": "Try the main-idea quiz. For each answer, point to a detail that supports it. Use the feedback to revisit a question you missed.",
+          "stop": "Try one short practice set, then return here. An account can save progress on USAHello; this app saves your place separately."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "A passage describes longer library hours, more seats and new computers. Its central point might be that the library has improved its services.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "A paragraph explains that walking strengthens the heart, improves mood and needs little equipment. What is its main idea?",
+        "choices": [
+          "Walking has several benefits.",
+          "Equipment is expensive.",
+          "The heart is an organ."
+        ],
+        "answer": 0,
+        "explanation": "The first answer covers all three details. The other choices are too narrow or unsupported.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      },
+      {
+        "kind": "resource",
+        "title": "Use reading to build confidence",
+        "body": [],
+        "resource": {
+          "provider": "labvfff · community study advice",
+          "url": "https://www.reddit.com/user/labvfff/comments/1gxts4w/how_to_get_your_ged_stepbystep_for_free_almost/",
+          "task": "Choose a short passage from something you enjoy. Read it, say its central idea and point to a supporting detail. This adapts the post’s reading-and-practice advice; no daily target or notes are required.",
+          "stop": "One short passage is enough. The linked community post is optional background, not a scoring rule."
+        }
+      }
+    ]
+  },
+  {
+    "id": "guided-r02",
+    "unit": "R02",
+    "title": "Use nearby words as clues",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 152,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Use nearby words as clues",
+        "body": [
+          "Context is the surrounding language. It can help you work out an unfamiliar word without a dictionary. Look for a contrast, example or explanation."
+        ],
+        "callout": "“Unlike his talkative sister, Amir was reserved.” The contrast suggests that reserved means quiet or restrained."
+      },
+      {
+        "kind": "resource",
+        "title": "Context clues with Khan Academy",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-language-arts/lessons/vocabulary-questions/topics/video-context-clues-5/",
+          "task": "Watch the context-clues demonstration. Pause at an unfamiliar word and use the surrounding sentence to predict its meaning.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "“Unlike his talkative sister, Amir was reserved.” The contrast suggests that reserved means quiet or restrained.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "“The road was hazardous; ice made cars slide.” What does hazardous mean here?",
+        "choices": [
+          "Wide",
+          "Dangerous",
+          "Busy"
+        ],
+        "answer": 1,
+        "explanation": "Sliding on ice explains the danger. The sentence gives no evidence about width or traffic.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-r03",
+    "unit": "R03",
+    "title": "Match a claim to evidence",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 193,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Match a claim to evidence",
+        "body": [
+          "A claim is a statement someone wants you to accept. Evidence is information used to support it. Strong evidence directly addresses the claim and has a source you can examine."
+        ],
+        "callout": "A claim about bus delays is better supported by dated arrival records than by a statement that buses are annoying."
+      },
+      {
+        "kind": "resource",
+        "title": "Logic and evidence",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-language-arts/lessons/expressing-and-influencing-opinions/topics/using-logic-and-evidence/",
+          "task": "Read this topic. Say what the claim is and what evidence would make it more convincing.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "A claim about bus delays is better supported by dated arrival records than by a statement that buses are annoying.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which best supports the claim that a library is used more this year?",
+        "choices": [
+          "The library is beautiful.",
+          "My friend likes books.",
+          "Recorded visits rose from 800 to 1,100."
+        ],
+        "answer": 2,
+        "explanation": "Recorded visits directly measure library use. Preferences do not establish an increase.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-r04",
+    "unit": "R04",
+    "title": "Compare what two sources say",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 205,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Compare what two sources say",
+        "body": [
+          "When reading two sources, find each main claim before comparing them. They can agree on a problem but disagree about its cause or solution."
+        ],
+        "callout": "One author wants more buses; another wants safer bike routes. Both may agree that traffic congestion is a problem."
+      },
+      {
+        "kind": "resource",
+        "title": "Work with evidence",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-language-arts/lessons/evidence-and-explanation/topics/practice-question-25/",
+          "task": "Attempt the practice question before viewing its answer. Point to the words that support your choice.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "One author wants more buses; another wants safer bike routes. Both may agree that traffic congestion is a problem.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Author A wants longer library hours. Author B wants more online books. Both say access is limited. What do they agree about?",
+        "choices": [
+          "Access needs improvement.",
+          "Libraries should close.",
+          "Longer hours are the only solution."
+        ],
+        "answer": 0,
+        "explanation": "Both identify limited access. Their proposed solutions differ.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-r05",
+    "unit": "R05",
+    "title": "Infer from a character’s actions",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 224,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Infer from a character’s actions",
+        "body": [
+          "An inference is a conclusion supported by clues, even when it is not stated directly. In fiction, actions and dialogue help reveal feelings and motives."
+        ],
+        "callout": "“Maya checked the clock again and tapped her foot.” These clues may suggest impatience, depending on the surrounding story."
+      },
+      {
+        "kind": "resource",
+        "title": "Making an inference",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-language-arts/lessons/analyzing-text-2/topics/what-is-inference-2/",
+          "task": "Read the example. Separate the words actually stated from the conclusion you can draw from them.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "“Maya checked the clock again and tapped her foot.” These clues may suggest impatience, depending on the surrounding story.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "“Lee packed a spare jacket after seeing dark clouds.” Which inference is best supported?",
+        "choices": [
+          "Lee dislikes jackets.",
+          "Lee expects the weather may worsen.",
+          "Lee has missed a bus."
+        ],
+        "answer": 1,
+        "explanation": "Packing extra clothing after seeing clouds supports preparing for worse weather.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-r06",
+    "unit": "R06",
+    "title": "Find a complete thought",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 257,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Find a complete thought",
+        "body": [
+          "A complete sentence normally has a subject and a verb and expresses a complete thought. A fragment leaves part of the thought unfinished."
+        ],
+        "callout": "“Because the train was late” leaves you waiting for what happened. “We waited because the train was late” is complete."
+      },
+      {
+        "kind": "resource",
+        "title": "Repair an incomplete sentence",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-language-arts/lessons/avoiding-sentence-run-ons-and-fragments/topics/correcting-sentence-fragments/",
+          "task": "Read the fragment examples. Say a corrected version aloud, then compare it with the explanation.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "“Because the train was late” leaves you waiting for what happened. “We waited because the train was late” is complete.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which is a complete sentence?",
+        "choices": [
+          "After the rain stopped.",
+          "The small blue bicycle.",
+          "We walked home after the rain stopped."
+        ],
+        "answer": 2,
+        "explanation": "“We walked” supplies a subject and verb, and the sentence expresses a complete thought.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-r07",
+    "unit": "R07",
+    "title": "Match subjects and verbs",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 378,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Match subjects and verbs",
+        "body": [
+          "The subject tells who or what a sentence is about. In the present tense, the verb form must agree with it. Focus on the subject, not a nearby extra phrase."
+        ],
+        "callout": "“The dog runs.” “The dogs run.” Changing the subject from one dog to several dogs changes the verb form."
+      },
+      {
+        "kind": "resource",
+        "title": "Subject and verb agreement",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-language-arts/lessons/verb-tenses/topics/subject-and-verb-agreement/",
+          "task": "Identify the subject in the examples. Decide whether it is singular or plural before choosing the verb.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "“The dog runs.” “The dogs run.” Changing the subject from one dog to several dogs changes the verb form.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Choose the correct sentence.",
+        "choices": [
+          "The students read quietly.",
+          "The students reads quietly.",
+          "The student read quietly every day now."
+        ],
+        "answer": 0,
+        "explanation": "The plural subject “students” uses “read.” A singular present-tense subject would use “reads.”",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-r08",
+    "unit": "R08",
+    "title": "Use punctuation to show structure",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 409,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Use punctuation to show structure",
+        "body": [
+          "Punctuation helps readers see how ideas fit together. Commas can separate items in a list or set off an introductory phrase."
+        ],
+        "callout": "“Before lunch, we reviewed the lesson.” The comma separates the opening phrase from the main statement."
+      },
+      {
+        "kind": "resource",
+        "title": "Using commas",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-language-arts/lessons/punctuation/topics/commas/",
+          "task": "Read the examples. Explain the job of a comma in one example instead of memorizing every sentence.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "“Before lunch, we reviewed the lesson.” The comma separates the opening phrase from the main statement.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which sentence clearly separates three items?",
+        "choices": [
+          "I packed water snacks and, a map.",
+          "I packed water, snacks, and a map.",
+          "I packed, water snacks and a map."
+        ],
+        "answer": 1,
+        "explanation": "Commas separate the listed items: water, snacks and a map.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-r09",
+    "unit": "R09",
+    "title": "Connect ideas with transitions",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 290,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Connect ideas with transitions",
+        "body": [
+          "A transition shows the relationship between ideas. For example signals an illustration; however signals a contrast; therefore signals a result."
+        ],
+        "callout": "“The route is longer. However, it is safer.” The second sentence contrasts a benefit with the drawback."
+      },
+      {
+        "kind": "resource",
+        "title": "Connecting ideas",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-language-arts/lessons/using-transition-words-and-phrases/topics/using-transitions/",
+          "task": "Read the transition explanation. Make a two-sentence example using however, then change the relationship using therefore.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "“The route is longer. However, it is safer.” The second sentence contrasts a benefit with the drawback.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "“The store was closed. ___, we came back the next day.” Which fits the result?",
+        "choices": [
+          "For example",
+          "Similarly",
+          "Therefore"
+        ],
+        "answer": 2,
+        "explanation": "Returning the next day is a result of the store being closed.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-r10",
+    "unit": "R10",
+    "title": "Explain why evidence is stronger",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 315,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Explain why evidence is stronger",
+        "body": [
+          "An evidence-based essay compares the support behind arguments. State which argument is better supported, use specific details from the supplied texts and explain how those details help."
+        ],
+        "callout": "A survey with a described sample can support a claim more strongly than an unsupported personal belief. Explain that difference instead of only saying which opinion you prefer."
+      },
+      {
+        "kind": "resource",
+        "title": "Prepare an essay",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-language-arts/lessons/getting-ready-to-write/topics/plan-your-essay/",
+          "task": "Read the planning explanation. Mentally choose a claim, two supporting details and the reason each detail matters.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "A survey with a described sample can support a claim more strongly than an unsupported personal belief. Explain that difference instead of only saying which opinion you prefer.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which sentence best analyzes evidence?",
+        "choices": [
+          "Author A cites a month of attendance records, while Author B gives no data for the same claim.",
+          "I like Author A more.",
+          "This topic is interesting."
+        ],
+        "answer": 0,
+        "explanation": "It compares the support supplied by the two arguments, rather than expressing a preference.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-r11",
+    "unit": "R11",
+    "title": "Revise for clarity and support",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 359,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Revise for clarity and support",
+        "body": [
+          "Revision checks the ideas and organization first. Editing then checks sentences and punctuation. A correct sentence still needs to contribute to the argument."
+        ],
+        "callout": "If a paragraph claims a policy reduces waiting time, a detail about the office paint color does not support that claim."
+      },
+      {
+        "kind": "resource",
+        "title": "Study an essay’s structure",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-language-arts/lessons/writing-the-parts-of-an-essay/topics/example-of-a-good-essay/",
+          "task": "Focus on the structure: locate the thesis, one supporting detail and the conclusion. This is a structure example; your GED response must evaluate the supplied arguments.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "If a paragraph claims a policy reduces waiting time, a detail about the office paint color does not support that claim.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which detail best supports “The new appointment system reduced waiting”?",
+        "choices": [
+          "The website uses blue buttons.",
+          "Average waits fell from 25 minutes to 10 minutes.",
+          "The office has three windows."
+        ],
+        "answer": 1,
+        "explanation": "Waiting-time measurements directly support the claim. The other details do not show a reduction.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      },
+      {
+        "kind": "resource",
+        "title": "Choose your next review topic",
+        "body": [],
+        "resource": {
+          "provider": "Essential Education",
+          "url": "https://blog.essentialed.com/students/ged-study-guide-reading-writing",
+          "task": "Scan the subject guide’s topic overview. Pick one area that still feels unfamiliar, then return to that unit in this app. Use the public article; enrolling in a paid course is not needed.",
+          "stop": "Choose one topic, then stop. This is a review aid, not proof that you are ready to pass."
+        }
+      }
+    ]
+  },
+  {
+    "id": "guided-s01",
+    "unit": "S01",
+    "title": "Separate what changes from what is measured",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 1093,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Separate what changes from what is measured",
+        "body": [
+          "An experiment tests an idea using observations. The independent variable is what the researcher changes. The dependent variable is what the researcher measures. Other relevant conditions should stay consistent."
+        ],
+        "callout": "To test paper-towel absorbency, change the towel brand, use equal-size pieces and measure the water each absorbs.",
+        "visual": {
+          "type": "experiment"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: separate what changes from what is measured",
+        "body": [],
+        "resource": {
+          "provider": "Get Sum Math",
+          "url": "https://www.youtube.com/watch?v=xNNfuyYN4U0",
+          "task": "Pause at one experiment question. Identify what is changed, what is measured and what should stay consistent.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "xNNfuyYN4U0",
+          "sourceTitle": "Master 4 GED Science Experiments!"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Independent and dependent variables",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-science/lessons/using-data/topics/variables-3/",
+          "task": "For each example, say what is changed and what is measured. Check your explanation against the page.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "To test paper-towel absorbency, change the towel brand, use equal-size pieces and measure the water each absorbs.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "A researcher changes the number of hours a lamp shines on seedlings and measures their height. What is the dependent variable?",
+        "choices": [
+          "Hours of light",
+          "Lamp brand",
+          "Seedling height"
+        ],
+        "answer": 2,
+        "explanation": "Height is the measured result. Hours of light is the variable the researcher changes.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-s02",
+    "unit": "S02",
+    "title": "Use a formula with its units",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 1114,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Use a formula with its units",
+        "body": [
+          "A formula describes a relationship. Identify what each symbol means, substitute the given values and keep track of units."
+        ],
+        "callout": "Speed = distance ÷ time. Moving 20 meters in 4 seconds gives 20 ÷ 4 = 5 meters per second."
+      },
+      {
+        "kind": "resource",
+        "title": "Using a scientific formula",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-science/lessons/units-and-formulas/topics/formulas/",
+          "task": "Read the formula examples. Identify the requested quantity and the units before substituting numbers.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "Speed = distance ÷ time. Moving 20 meters in 4 seconds gives 20 ÷ 4 = 5 meters per second.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "An object travels 18 meters in 3 seconds. What is its average speed?",
+        "choices": [
+          "6 meters per second",
+          "54 meters per second",
+          "15 meters per second"
+        ],
+        "answer": 0,
+        "explanation": "Divide distance by time: 18 ÷ 3 = 6 m/s.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-s03",
+    "unit": "S03",
+    "title": "Connect cells to living things",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 1130,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Connect cells to living things",
+        "body": [
+          "A cell is the basic unit of life. Some organisms are a single cell. In multicellular organisms, specialized cells work together in tissues and organs."
+        ],
+        "callout": "Muscle cells help produce movement. A muscle contains many cells working together."
+      },
+      {
+        "kind": "resource",
+        "title": "Cells and organisms",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-science/lessons/understanding-cells/topics/what-is-a-cell/",
+          "task": "Read the short topic and inspect the picture. Explain how one organism can be a single cell while another contains many.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "Muscle cells help produce movement. A muscle contains many cells working together.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which statement is correct?",
+        "choices": [
+          "Every living organism has many cells.",
+          "Some organisms consist of one cell.",
+          "Cells are found only in animals."
+        ],
+        "answer": 1,
+        "explanation": "Single-celled organisms exist. Plants and many other forms of life also contain cells.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-s04",
+    "unit": "S04",
+    "title": "Distinguish inherited information",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 1145,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Distinguish inherited information",
+        "body": [
+          "Heredity is the passing of genetic information from parents to offspring. Genes are sections of DNA that influence traits. Environment can influence how traits develop too."
+        ],
+        "callout": "A plant can inherit genetic influences on height, while its light and water also affect growth."
+      },
+      {
+        "kind": "resource",
+        "title": "How heredity works",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-science/lessons/dna-genes-and-heredity/topics/how-heredity-works/",
+          "task": "Read the explanation. Tell apart information inherited from parents and something learned during life.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "A plant can inherit genetic influences on height, while its light and water also affect growth.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which is an example of inherited information?",
+        "choices": [
+          "A scar from a fall",
+          "A skill learned in class",
+          "A DNA variant passed from a parent"
+        ],
+        "answer": 2,
+        "explanation": "A DNA variant can be inherited. A scar or learned skill is acquired during life.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-s05",
+    "unit": "S05",
+    "title": "Ask whether a new substance forms",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 1198,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Ask whether a new substance forms",
+        "body": [
+          "A physical change changes form or state without changing the substance into a different substance. A chemical change produces different substances."
+        ],
+        "callout": "Melting ice is still water. Rusting iron forms a different material through a chemical reaction."
+      },
+      {
+        "kind": "resource",
+        "title": "Physical changes",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-science/lessons/changes-and-reactions/topics/physical-changes/",
+          "task": "Read the examples. Ask whether a new substance forms or whether the original substance changes form.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "Melting ice is still water. Rusting iron forms a different material through a chemical reaction.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which is a physical change?",
+        "choices": [
+          "Ice melting",
+          "Iron rusting",
+          "Wood burning"
+        ],
+        "answer": 0,
+        "explanation": "Melting changes water from solid to liquid without making a different substance.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-s06",
+    "unit": "S06",
+    "title": "Follow an energy change",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 1210,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Follow an energy change",
+        "body": [
+          "Energy can move between objects or change form. Motion is associated with kinetic energy. Stored energy, such as energy associated with height, is potential energy."
+        ],
+        "callout": "As a ball falls, gravitational potential energy decreases and kinetic energy increases, with some energy also transferred to the surroundings."
+      },
+      {
+        "kind": "resource",
+        "title": "Energy in everyday situations",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-science/lessons/energy-and-work/topics/what-is-energy/",
+          "task": "Read the explanation. Name an example of energy associated with motion and one of stored energy.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "As a ball falls, gravitational potential energy decreases and kinetic energy increases, with some energy also transferred to the surroundings.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which object has kinetic energy?",
+        "choices": [
+          "A book resting on a desk",
+          "A rolling ball",
+          "A stationary parked bicycle"
+        ],
+        "answer": 1,
+        "explanation": "The rolling ball is moving. Kinetic energy is energy of motion.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-s07",
+    "unit": "S07",
+    "title": "Think of Earth as interacting systems",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 1170,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Think of Earth as interacting systems",
+        "body": [
+          "Earth has a rigid outer layer divided into plates. These move slowly. Their interactions help explain patterns of earthquakes, volcanoes and mountains."
+        ],
+        "callout": "If earthquakes cluster along a line on a map, that pattern may help identify a plate boundary."
+      },
+      {
+        "kind": "resource",
+        "title": "Earth’s moving plates",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-science/lessons/geology/topics/tectonic-plates/",
+          "task": "Inspect the diagrams. Describe how movement at a boundary could help explain geological activity.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "If earthquakes cluster along a line on a map, that pattern may help identify a plate boundary.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which evidence would best help locate a plate boundary?",
+        "choices": [
+          "The colors on national flags",
+          "A list of city populations",
+          "A map of earthquake locations"
+        ],
+        "answer": 2,
+        "explanation": "Earthquakes often occur where plates interact. Their locations provide relevant physical evidence.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      },
+      {
+        "kind": "resource",
+        "title": "Choose your next review topic",
+        "body": [],
+        "resource": {
+          "provider": "Essential Education",
+          "url": "https://blog.essentialed.com/students/ged-study-guide-science",
+          "task": "Scan the subject guide’s topic overview. Pick one area that still feels unfamiliar, then return to that unit in this app. Use the public article; enrolling in a paid course is not needed.",
+          "stop": "Choose one topic, then stop. This is a review aid, not proof that you are ready to pass."
+        }
+      }
+    ]
+  },
+  {
+    "id": "guided-t01",
+    "unit": "T01",
+    "title": "Identify who made a source",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 932,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Identify who made a source",
+        "body": [
+          "A primary source comes from the time or event being studied, such as a letter, photograph or speech. A secondary source explains or interprets earlier material. Either kind still needs careful evaluation."
+        ],
+        "callout": "A worker’s diary from an event is primary evidence. A historian’s later account using that diary is a secondary source."
+      },
+      {
+        "kind": "resource",
+        "title": "Primary and secondary sources",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-social-studies/lessons/reading-resources-charts-and-graphs/topics/primary-and-secondary-sources/",
+          "task": "Classify the examples. Ask who created each source and how close they were to the event.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "A worker’s diary from an event is primary evidence. A historian’s later account using that diary is a secondary source.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which is a primary source for a historical march?",
+        "choices": [
+          "A photograph taken at the march",
+          "A textbook chapter written decades later",
+          "A recent encyclopedia summary"
+        ],
+        "answer": 0,
+        "explanation": "The photograph is a record from the event itself. That does not automatically make every interpretation of it accurate.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-t02",
+    "unit": "T02",
+    "title": "Read labels before numbers",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 958,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Read labels before numbers",
+        "body": [
+          "A graph’s title, labels, units and scale tell you what its numbers mean. Check whether it shows counts, percentages or another measurement before comparing values."
+        ],
+        "callout": "A bar marked 30 on an axis labeled thousands represents 30,000, not 30."
+      },
+      {
+        "kind": "resource",
+        "title": "Reading social studies graphs",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-social-studies/lessons/reading-resources-charts-and-graphs/topics/types-of-graphs/",
+          "task": "Inspect a graph. Read its labels and units aloud before making one comparison.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "A bar marked 30 on an axis labeled thousands represents 30,000, not 30.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "An axis is labeled “People, in thousands.” What does a bar at 12 represent?",
+        "choices": [
+          "120 people",
+          "12,000 people",
+          "12 people"
+        ],
+        "answer": 1,
+        "explanation": "Each unit stands for one thousand people: 12 × 1,000 = 12,000.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-t03",
+    "unit": "T03",
+    "title": "Separate the branches’ main jobs",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 999,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Separate the branches’ main jobs",
+        "body": [
+          "The federal government has three branches. Congress makes laws, the executive branch carries them out, and courts interpret laws and resolve cases. Checks and balances limit concentrated power."
+        ],
+        "callout": "Passing a bill is a legislative function. Applying a law to decide a case is a judicial function.",
+        "visual": {
+          "type": "branches"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Watch: separate the branches’ main jobs",
+        "body": [],
+        "resource": {
+          "provider": "Get Sum Math",
+          "url": "https://www.youtube.com/watch?v=z3qzmoMtd7U",
+          "task": "Pause at a question and identify the branch from its responsibility before hearing the answer.",
+          "stop": "Work through one example first. Continue the video only while it feels useful; you can return to it later.",
+          "videoId": "z3qzmoMtd7U",
+          "sourceTitle": "GED Social Studies – Branches of Government!"
+        }
+      },
+      {
+        "kind": "resource",
+        "title": "Practice with Get Sum Math",
+        "body": [],
+        "resource": {
+          "provider": "Get Sum Math",
+          "url": "https://www.getsummath.com/branches",
+          "task": "Try the first two questions on this page. Name the branch and its responsibility before checking the answer key.",
+          "stop": "One example is enough for this visit. Return here to check the central idea."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "Passing a bill is a legislative function. Applying a law to decide a case is a judicial function.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which branch is responsible for interpreting laws in court cases?",
+        "choices": [
+          "Legislative",
+          "Executive",
+          "Judicial"
+        ],
+        "answer": 2,
+        "explanation": "Courts belong to the judicial branch. Congress is legislative, and the president heads the executive branch.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-t04",
+    "unit": "T04",
+    "title": "Place a source in historical context",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 970,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Place a source in historical context",
+        "body": [
+          "Historical context means the circumstances surrounding a source. Ask when it was created, who created it and what problem or conflict the author was addressing."
+        ],
+        "callout": "A protest statement from the colonies should be read in relation to the dispute with British rule, rather than treated as a statement about every later conflict."
+      },
+      {
+        "kind": "resource",
+        "title": "A source in the American Revolution",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-social-studies/lessons/the-american-revolution-2/topics/an-important-declaration/",
+          "task": "Read the topic. Identify who wanted independence and the historical conflict surrounding the declaration.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "A protest statement from the colonies should be read in relation to the dispute with British rule, rather than treated as a statement about every later conflict.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which question best helps establish historical context?",
+        "choices": [
+          "What events were happening when this was written?",
+          "How many letters are in its title?",
+          "Do I like the font?"
+        ],
+        "answer": 0,
+        "explanation": "Events and circumstances at the time help explain the source’s purpose and meaning.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-t05",
+    "unit": "T05",
+    "title": "Understand supply and demand",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 1030,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Understand supply and demand",
+        "body": [
+          "Supply is how much sellers are willing and able to offer at different prices. Demand is how much buyers are willing and able to buy. Changes in either can affect market prices."
+        ],
+        "callout": "If more people want the same limited number of tickets, that increased demand can push the price upward."
+      },
+      {
+        "kind": "resource",
+        "title": "Supply and demand",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-social-studies/lessons/revolutions-that-changed-the-economy/topics/supply-and-demand-video-included/",
+          "task": "Read the explanation and watch its video if helpful. Predict what increased demand could do to price when supply stays unchanged.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "If more people want the same limited number of tickets, that increased demand can push the price upward.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "If demand rises while supply stays the same, what tends to happen to price?",
+        "choices": [
+          "It must fall to zero.",
+          "It tends to rise.",
+          "It can never change."
+        ],
+        "answer": 1,
+        "explanation": "With more buyers competing for the same supply, upward pressure on price is expected, other things equal.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      }
+    ]
+  },
+  {
+    "id": "guided-t06",
+    "unit": "T06",
+    "title": "Explain a migration decision",
+    "description": "Learn with a matched free lesson, practice the idea and check your understanding.",
+    "book": 1053,
+    "guided": true,
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Explain a migration decision",
+        "body": [
+          "Migration is movement from one place to another to live. Push factors encourage people to leave; pull factors attract people to a destination. A person can face both."
+        ],
+        "callout": "A lack of local jobs may push someone to leave. A job offer elsewhere may pull the person toward a new location."
+      },
+      {
+        "kind": "resource",
+        "title": "Why people migrate",
+        "body": [],
+        "resource": {
+          "provider": "USAHello",
+          "url": "https://classroom.usahello.org/classes/ged-social-studies/lessons/human-migration/topics/video-57-what-is-migration/",
+          "task": "Read the migration topic. Identify one reason to leave a place and one reason to choose a destination.",
+          "stop": "Complete just this topic and the task above, then return here. You do not need to finish the whole course now."
+        }
+      },
+      {
+        "kind": "learn",
+        "title": "Bring it back here",
+        "body": [
+          "Close or switch away from the course tab when you are ready. Now use the idea without the teacher’s help."
+        ],
+        "callout": "A lack of local jobs may push someone to leave. A job offer elsewhere may pull the person toward a new location.",
+        "after": "Explain the example in your own words. Then continue to a new question."
+      },
+      {
+        "kind": "quiz",
+        "title": "Check the idea",
+        "question": "Which is a pull factor?",
+        "choices": [
+          "Conflict in the place someone is leaving",
+          "A crop failure at home",
+          "A job opportunity at the destination"
+        ],
+        "answer": 2,
+        "explanation": "A pull factor attracts a person to a destination. The other choices are reasons to leave the starting place.",
+        "hint": "Return to the example and identify the rule or evidence it uses. You can also open the explanation below."
+      },
+      {
+        "kind": "resource",
+        "title": "Choose your next review topic",
+        "body": [],
+        "resource": {
+          "provider": "Essential Education",
+          "url": "https://blog.essentialed.com/students/ged-study-guide-social-studies",
+          "task": "Scan the subject guide’s topic overview. Pick one area that still feels unfamiliar, then return to that unit in this app. Use the public article; enrolling in a paid course is not needed.",
+          "stop": "Choose one topic, then stop. This is a review aid, not proof that you are ready to pass."
+        }
+      }
+    ]
+  }
+]

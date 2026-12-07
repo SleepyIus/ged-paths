@@ -1,62 +1,61 @@
 # GED Pathway
 
-A minimalist GED study app designed for phone use and learning from the basics. It is self-paced and has no required study schedule or notes sections.
+A minimalist, self-paced GED study app for phone use and learning from the basics. Choose any of the four subjects; each remembers its own position. There is no required schedule or notes section.
 
-Choose Math, Language Arts, Science or Social Studies on the Learn screen. Each subject remembers its own lesson position. Subjects can be studied in any order, and completing one subject's starter lessons does not automatically switch to another. Science and Social Studies currently offer their mapped topics and free classes while their in-app lessons are being authored.
+## Integrated learning paths
+
+Every one of the 41 curriculum units now has a guided entry session. The sequence introduces a key idea, assigns a matched video or free-course activity, brings the learner back to an example, and checks understanding in the app. Activities include a specific task and stopping point, rather than sending learners to a generic resource directory.
+
+- Eight original starter lessons plus 41 guided sessions.
+- 63 integrated activities, including 16 click-to-load YouTube videos.
+- 65 original practice questions with feedback and 15 original teaching illustrations.
+- Direct USAHello topic links, Light & Salt lessons and practice, and videos from Get Sum Math, The Organic Chemistry Tutor and Test Prep Champions.
+- A reading activity informed by labvfff’s community advice, and Essential Education subject guides at review points.
+- Activity completion and “Skip for now,” with unfinished activities available to revisit.
+- Highlighting, a movable reading bar, adjustable text, separate subject bookmarks and progress backup controls.
+
+These are focused entry sessions, **not a fully authored GED course**. Each session introduces one skill; the broader 41-unit plan and book references remain available for the rest of the coverage. Studied sessions and short quizzes do not establish mastery or predict a GED score. External activity completion is self-reported; opening a link or loading a video does not mark it finished.
 
 ## Use the app
 
-Download `index.html` and open it in a browser, or serve this folder with a static web server. The file contains the app, styles, curriculum and illustrations. External classes and videos need an internet connection.
-
-The first version includes:
-
-- Eight starter lessons covering counting, place value, comparison, the four operations and main ideas.
-- 24 practice questions with feedback and 11 original teaching illustrations.
-- Highlighting, a draggable reading bar and adjustable lesson text.
-- Browser-local progress with backup export/import controls.
-- A 41-unit pathway with prerequisites, book references and matched free resources.
-
-Later units are clearly labeled as planned content. The full GED course is not yet authored. Lesson checks do not predict a GED passing score.
+Download `index.html` and open it in a browser, or serve this folder with a static web server. App code, curriculum, practice and illustrations are in the file. Videos and external classes require internet access. YouTube loads only after the learner requests a video, with an ordinary watch link available as a fallback. Free classes open in a separate tab so the pathway keeps its place. USAHello can ask for a language on the first visit and offers a separate free account to save course progress.
 
 ## Edit and rebuild
 
-Node.js is required to rebuild; there are no package dependencies to install.
+Node.js is required; there are no package dependencies to install.
 
 ```sh
 node --check source/app.js
 node --check source/lessons.js
+node --check source/activities.js
 node --check source/subjects.js
 node build.mjs
 node checks.mjs
 node subject-checks.mjs
+node activity-checks.mjs
 ```
 
 The build writes identical standalone files to `index.html` and `dist/index.html`.
 
-- `source/index.html`: app shell and reading tools.
-- `source/styles.css`: responsive layout.
-- `source/app.js`: lesson flow, practice, progress and annotations.
-- `source/lessons.js`: authored starter lessons.
-- `source/subjects.js`: subject choice, independent bookmarks and legacy-progress migration.
-- `data/curriculum.json`: portable curriculum and resource map.
-- `validation.json`: completed browser checks and verification limits.
+- `source/app.js`: screens, activities, questions, progress and reading tools.
+- `source/lessons.js`: original starter lessons; IDs and step indices remain unchanged for saved answers and highlights.
+- `source/activities.js`: inserts guided sessions in curriculum order after each unit’s starter lessons.
+- `source/subjects.js`: subject choice and bookmark migration.
+- `data/guided-lessons.json`: teaching, source assignments and practice checks.
+- `data/curriculum.json`: broader unit plan, book alignment and additional resources.
+- `data/resource-review.json`: source URLs, video metadata and review limits.
+- `validation.json`: browser verification and known limits.
 
-To preview through a local server:
+For a local preview, run `python3 -m http.server 8000` and open `http://localhost:8000`.
 
-```sh
-python3 -m http.server 8000
-```
+## Sources and review
 
-Then open `http://localhost:8000`.
+Book alignment uses *Kaplan GED Test Prep 2022–2023* by Caren Van Slyke. References use PDF viewer pages. The book itself is not included. In-app teaching, examples, questions and illustrations are original.
 
-## Content and resources
-
-Book alignment uses *Kaplan GED Test Prep 2022–2023* by Caren Van Slyke. References use PDF viewer pages. The book itself is not included. Starter teaching, examples and illustrations are original.
-
-Resources include official GED guidance, USAHello, Light & Salt Learning, Essential Education and labvfff’s community index. Video candidates include The Organic Chemistry Tutor, Get Sum Math and Test Prep Champions. Candidate titles and creators were verified; full instructional review remains pending.
+Public course outlines and selected topic pages were reviewed to place activities. Light & Salt lesson pages supplied paired video links; video titles and creators were checked through YouTube’s oEmbed metadata. Videos have not been reviewed end to end, and the app does not claim timestamp-level assignments or exhaustive source coverage. Broader course pages and a reference shelf remain available for additional practice. Community advice is distinguished from official scoring guidance.
 
 ## Progress and privacy
 
-Progress and highlights stay in the current browser. They do not automatically synchronize across devices. Download a backup before moving browsers or clearing site data. The app has no analytics or server-side learner database.
+Progress and highlights stay in the current browser and do not automatically synchronize across devices. Export a backup before moving browsers or clearing site data. Existing starter progress is preserved; new activity statuses are included in backups. The app has no analytics or server-side learner database. Loading a video or visiting a linked course connects to that provider.
 
-Responsive browser checks covered 390px and 430px layouts and a desktop viewport. This is not a live iPhone Safari verification. Backup import/export controls still need a file-picker round-trip check.
+Browser checks covered 390px, 430px and desktop layouts, including enlarged activity text, embedded player loading, external-course handoff, resumed progress, skipped-activity review, subject switching, highlighting and reading-bar visibility. This is not a live iPhone Safari test. Full video playback and a browser file-picker backup round trip remain unverified; production backup sanitization and JSON round trips are checked programmatically.
