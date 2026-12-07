@@ -1,0 +1,2123 @@
+[
+  {
+    "id": "M01",
+    "title": "Whole numbers and operations",
+    "subject": "Mathematical Reasoning",
+    "objective": "Choose and use the four operations with whole numbers.",
+    "prerequisites": [],
+    "steps": [
+      "Count quantities and recognize zero",
+      "Read digits and place value",
+      "Compare and order numbers",
+      "Join quantities with addition",
+      "Separate and compare with subtraction",
+      "Make equal groups with multiplication",
+      "Share and group with division",
+      "Regroup in written calculations",
+      "Estimate and solve simple word problems with units"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/0-crucial-ged-basics/the-basic-operations",
+        "selection": "The Basic Operations",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Lessons 1, 5 and 6: whole numbers, multiplication and division.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      },
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.youtube.com/watch?v=tDf0k0ZJHa8",
+        "selection": "The Basic Operations, Crucial GED Math Basics, Lesson 1 (NEW!)",
+        "placement": "Candidate video for this unit; full content review before learner assignment.",
+        "verification": "Candidate: full instructional review and timestamps pending"
+      }
+    ],
+    "book": [
+      {
+        "title": "Compare and Order Numbers",
+        "start": 446,
+        "end": 450
+      },
+      {
+        "title": "Whole Number Operations",
+        "start": 451,
+        "end": 461
+      },
+      {
+        "title": "Word Problems",
+        "start": 469,
+        "end": 478
+      },
+      {
+        "title": "Distance and Cost",
+        "start": 478,
+        "end": 483
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "title": "Calculator confidence",
+    "subject": "Mathematical Reasoning",
+    "objective": "Enter a calculation and check that the display answers the question.",
+    "prerequisites": [
+      "M01"
+    ],
+    "steps": [
+      "Identify calculator keys and the display",
+      "Enter and check whole-number calculations",
+      "Clear and correct an entry",
+      "Use parentheses after learning order of operations",
+      "Use fraction and decimal entries after M03 and M04"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/0-crucial-ged-basics/using-the-ged-calculator",
+        "selection": "Using the GED Calculator",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Use the course calculator material alongside each matching number lesson.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      },
+      {
+        "provider": "Get Sum Math",
+        "url": "https://www.youtube.com/watch?v=KhRoFKWF0e0",
+        "selection": "FREE GED Math Calculator Course!",
+        "placement": "Candidate video for this unit; full content review before learner assignment.",
+        "verification": "Candidate: full instructional review and timestamps pending"
+      }
+    ],
+    "book": [
+      {
+        "title": "GED® Test Calculator Skills",
+        "start": 461,
+        "end": 469
+      },
+      {
+        "title": "Decimal and Fraction Calculator Skills",
+        "start": 542,
+        "end": 546
+      }
+    ]
+  },
+  {
+    "id": "M03",
+    "title": "Fractions from the beginning",
+    "subject": "Mathematical Reasoning",
+    "objective": "Explain a fraction and calculate with fractions and mixed numbers.",
+    "prerequisites": [
+      "M01"
+    ],
+    "steps": [
+      "Make equal parts of one whole",
+      "Name numerator and denominator",
+      "Locate fractions on a number line",
+      "Find factors and equivalent fractions",
+      "Simplify and compare fractions",
+      "Add and subtract like then unlike denominators",
+      "Multiply and divide fractions",
+      "Work with mixed numbers"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Lessons 2, 3, 7 and 12: fraction operations, denominators and factors.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      },
+      {
+        "provider": "The Organic Chemistry Tutor",
+        "url": "https://www.youtube.com/watch?v=3TklZi6MeJ4",
+        "selection": "Fractions",
+        "placement": "Candidate video for this unit; full content review before learner assignment.",
+        "verification": "Candidate: full instructional review and timestamps pending"
+      },
+      {
+        "provider": "The Organic Chemistry Tutor",
+        "url": "https://www.youtube.com/watch?v=GvLIEiqxS6s",
+        "selection": "Fractions Basic Introduction - Adding, Subtracting, Multiplying & Dividing Fractions",
+        "placement": "Candidate video for this unit; full content review before learner assignment.",
+        "verification": "Candidate: full instructional review and timestamps pending"
+      }
+    ],
+    "book": [
+      {
+        "title": "Fraction Basics",
+        "start": 512,
+        "end": 518
+      },
+      {
+        "title": "Fraction Operations",
+        "start": 518,
+        "end": 532
+      }
+    ]
+  },
+  {
+    "id": "M04",
+    "title": "Decimals and number forms",
+    "subject": "Mathematical Reasoning",
+    "objective": "Move between fractions and decimals and calculate accurately.",
+    "prerequisites": [
+      "M01",
+      "M03"
+    ],
+    "steps": [
+      "Extend place value to tenths and hundredths",
+      "Read and compare decimals",
+      "Add and subtract decimals",
+      "Multiply and divide decimals",
+      "Convert between fractions and decimals",
+      "Locate and order mixed representations"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Lesson 4: decimals; revisit fraction conversion in Lesson 3.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Decimal Basics",
+        "start": 492,
+        "end": 496
+      },
+      {
+        "title": "Decimal Operations",
+        "start": 496,
+        "end": 511
+      },
+      {
+        "title": "Fraction and Decimal Equivalencies",
+        "start": 532,
+        "end": 537
+      },
+      {
+        "title": "Decimals and Fractions on the Number Line",
+        "start": 538,
+        "end": 541
+      }
+    ]
+  },
+  {
+    "id": "M05",
+    "title": "Signed numbers and calculation rules",
+    "subject": "Mathematical Reasoning",
+    "objective": "Calculate with negative numbers, powers and grouping symbols.",
+    "prerequisites": [
+      "M03",
+      "M04"
+    ],
+    "steps": [
+      "Read positive and negative numbers",
+      "Add and subtract signed numbers",
+      "Multiply and divide signed numbers",
+      "Interpret powers and square roots",
+      "Use scientific notation",
+      "Apply order of operations",
+      "Understand absolute value as distance"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/0-crucial-ged-basics/order-of-operations",
+        "selection": "Order of Operations",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Lessons 9, 11, 13, 14 and 15: calculation order, absolute value, exponents and roots.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "The Number Line and Signed Numbers",
+        "start": 686,
+        "end": 694
+      },
+      {
+        "title": "Powers and Roots",
+        "start": 694,
+        "end": 699
+      },
+      {
+        "title": "Scientific Notation",
+        "start": 699,
+        "end": 703
+      },
+      {
+        "title": "Order of Operations",
+        "start": 703,
+        "end": 707
+      },
+      {
+        "title": "Absolute Value",
+        "start": 708,
+        "end": 711
+      }
+    ]
+  },
+  {
+    "id": "M06",
+    "title": "Ratios, rates and percentages",
+    "subject": "Mathematical Reasoning",
+    "objective": "Solve proportional and percent problems with meaningful units.",
+    "prerequisites": [
+      "M03",
+      "M04"
+    ],
+    "steps": [
+      "Compare quantities using ratios",
+      "Find a unit rate",
+      "Build equivalent ratios and proportions",
+      "Connect percent to parts per hundred",
+      "Find a part, whole or percent",
+      "Calculate change, discounts and simple interest",
+      "Check results with a calculator"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/4-data-analysis/intro-to-percents",
+        "selection": "Intro to Percents",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Lessons 18 and 19: rates, proportions and ratios.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Ratio and Proportion",
+        "start": 562,
+        "end": 573
+      },
+      {
+        "title": "Percents",
+        "start": 573,
+        "end": 578
+      },
+      {
+        "title": "Using the Percent Formula",
+        "start": 578,
+        "end": 588
+      },
+      {
+        "title": "Percent Calculator Skills",
+        "start": 588,
+        "end": 592
+      },
+      {
+        "title": "Simple Interest",
+        "start": 592,
+        "end": 596
+      },
+      {
+        "title": "Percent of Change",
+        "start": 597,
+        "end": 601
+      }
+    ]
+  },
+  {
+    "id": "M07",
+    "title": "Reading data and averages",
+    "subject": "Mathematical Reasoning",
+    "objective": "Read data displays and interpret common averages.",
+    "prerequisites": [
+      "M03",
+      "M04",
+      "M06"
+    ],
+    "steps": [
+      "Read table headings and units",
+      "Interpret pictographs, bar graphs and line graphs",
+      "Read circle graphs",
+      "Read line plots and histograms",
+      "Find mean, median, mode and range",
+      "Choose a useful summary and notice misleading scales"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/4-data-analysis/measures-of-central-tendency",
+        "selection": "Measures of Central Tendency",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Use the math course as needed; main aligned practice comes from the book and Light & Salt.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Tables and Pictographs",
+        "start": 611,
+        "end": 615
+      },
+      {
+        "title": "Bar and Line Graphs",
+        "start": 615,
+        "end": 623
+      },
+      {
+        "title": "Circle Graphs",
+        "start": 624,
+        "end": 627
+      },
+      {
+        "title": "Measures of Central Tendency",
+        "start": 627,
+        "end": 636
+      },
+      {
+        "title": "Line Plots",
+        "start": 636,
+        "end": 641
+      },
+      {
+        "title": "Histograms",
+        "start": 641,
+        "end": 647
+      }
+    ]
+  },
+  {
+    "id": "M08",
+    "title": "Probability and counting",
+    "subject": "Mathematical Reasoning",
+    "objective": "Count outcomes and compare simple probabilities.",
+    "prerequisites": [
+      "M03",
+      "M06",
+      "M07"
+    ],
+    "steps": [
+      "List possible outcomes",
+      "Express simple probability as a fraction",
+      "Use a table or tree to count",
+      "Distinguish ordered and unordered selections",
+      "Compare likelihoods in different number forms"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/4-data-analysis/simple-probability",
+        "selection": "Simple Probability",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Use the book and selected Light & Salt practice for this topic.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Probability",
+        "start": 647,
+        "end": 655
+      },
+      {
+        "title": "Combinations",
+        "start": 655,
+        "end": 663
+      },
+      {
+        "title": "Permutations",
+        "start": 663,
+        "end": 667
+      },
+      {
+        "title": "Compare Proportions in Different Formats",
+        "start": 667,
+        "end": 671
+      }
+    ]
+  },
+  {
+    "id": "M09",
+    "title": "Expressions and substitution",
+    "subject": "Mathematical Reasoning",
+    "objective": "Translate, read and evaluate an algebraic expression.",
+    "prerequisites": [
+      "M05"
+    ],
+    "steps": [
+      "Read letters as numbers that can vary",
+      "Translate words into expressions",
+      "Identify terms and coefficients",
+      "Substitute a given value",
+      "Evaluate with the correct order",
+      "Check a calculator entry"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/1-algebra-essentials/evaluating-algebraic-expressions",
+        "selection": "Evaluating Algebraic Expressions",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Lesson 8: like and unlike terms.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Algebraic Expressions",
+        "start": 711,
+        "end": 724
+      },
+      {
+        "title": "Expressions and Calculator Skills",
+        "start": 724,
+        "end": 728
+      }
+    ]
+  },
+  {
+    "id": "M10",
+    "title": "Equations and inequalities",
+    "subject": "Mathematical Reasoning",
+    "objective": "Solve linear equations and inequalities and interpret the solution.",
+    "prerequisites": [
+      "M09"
+    ],
+    "steps": [
+      "Treat equality as balance",
+      "Undo one operation then several",
+      "Solve equations with distribution and like terms",
+      "Translate a word problem into an equation",
+      "Represent an inequality",
+      "Reverse an inequality when multiplying or dividing by a negative",
+      "Check a solution in the original problem"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/1-algebra-essentials/solving-multi-step-equations",
+        "selection": "Solving Multi-Step Equations",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Lessons 10 and 20: solving equations and multi-step problems.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Equations",
+        "start": 763,
+        "end": 773
+      },
+      {
+        "title": "Equation Word Problems",
+        "start": 773,
+        "end": 778
+      },
+      {
+        "title": "Inequalities",
+        "start": 778,
+        "end": 783
+      },
+      {
+        "title": "Algebra Problem Solving",
+        "start": 789,
+        "end": 794
+      }
+    ]
+  },
+  {
+    "id": "M11",
+    "title": "Polynomial patterns",
+    "subject": "Mathematical Reasoning",
+    "objective": "Simplify and manipulate polynomial expressions.",
+    "prerequisites": [
+      "M09"
+    ],
+    "steps": [
+      "Identify polynomial terms and powers",
+      "Combine like terms",
+      "Add and subtract polynomials",
+      "Distribute and multiply",
+      "Divide simple polynomial expressions",
+      "Factor a common factor and simple quadratics"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/1-algebra-essentials/multiplying-polynomials-and-factoring-for-the-ged",
+        "selection": "Multiplying Polynomials and Factoring for the GED®",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Lessons 8 and 10: terms and factoring.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Understand Polynomials",
+        "start": 728,
+        "end": 732
+      },
+      {
+        "title": "Simplify Polynomials",
+        "start": 732,
+        "end": 736
+      },
+      {
+        "title": "Add and Subtract Polynomials",
+        "start": 736,
+        "end": 743
+      },
+      {
+        "title": "Multiply Polynomials",
+        "start": 744,
+        "end": 747
+      },
+      {
+        "title": "Divide Polynomials",
+        "start": 747,
+        "end": 753
+      }
+    ]
+  },
+  {
+    "id": "M12",
+    "title": "Coordinates, lines and slope",
+    "subject": "Mathematical Reasoning",
+    "objective": "Connect a table, line graph and linear equation.",
+    "prerequisites": [
+      "M05",
+      "M06",
+      "M10"
+    ],
+    "steps": [
+      "Locate ordered pairs",
+      "Build a table of values",
+      "Graph a line",
+      "Read slope as a rate of change",
+      "Calculate slope from points",
+      "Connect an equation to its graph",
+      "Write a line equation from given information"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/2-slope-lines/intro-to-slope",
+        "selection": "Intro to Slope",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Lesson 17: functions and slopes.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "The Coordinate Plane",
+        "start": 794,
+        "end": 801
+      },
+      {
+        "title": "Graphing a Line",
+        "start": 801,
+        "end": 806
+      },
+      {
+        "title": "Slope of a Line",
+        "start": 806,
+        "end": 813
+      },
+      {
+        "title": "Slope and Equations",
+        "start": 813,
+        "end": 825
+      }
+    ]
+  },
+  {
+    "id": "M13",
+    "title": "Two equations together",
+    "subject": "Mathematical Reasoning",
+    "objective": "Find and interpret the solution of two linear equations.",
+    "prerequisites": [
+      "M10",
+      "M12"
+    ],
+    "steps": [
+      "Understand a shared solution",
+      "Find the intersection of two lines",
+      "Use substitution or elimination",
+      "Interpret a break-even situation",
+      "Check in both equations"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Return to equation and slope lessons as support; book practice supplies systems coverage.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Systems of Linear Equations",
+        "start": 825,
+        "end": 832
+      }
+    ]
+  },
+  {
+    "id": "M14",
+    "title": "Functions and their meaning",
+    "subject": "Mathematical Reasoning",
+    "objective": "Interpret a function in symbols, tables, graphs and context.",
+    "prerequisites": [
+      "M09",
+      "M12"
+    ],
+    "steps": [
+      "Recognize input and output",
+      "Identify a function in a table or graph",
+      "Read function notation",
+      "Find outputs from a rule",
+      "Compare functions in different representations"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/2-slope-lines/identifying-functions",
+        "selection": "Identifying Functions",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Lesson 17: functions and slopes.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Patterns and Functions",
+        "start": 832,
+        "end": 838
+      },
+      {
+        "title": "Function Applications",
+        "start": 838,
+        "end": 843
+      },
+      {
+        "title": "Function Notation",
+        "start": 843,
+        "end": 847
+      }
+    ]
+  },
+  {
+    "id": "M15",
+    "title": "Quadratic equations",
+    "subject": "Mathematical Reasoning",
+    "objective": "Solve a quadratic equation and interpret its solutions.",
+    "prerequisites": [
+      "M02",
+      "M10",
+      "M11"
+    ],
+    "steps": [
+      "Recognize a squared variable",
+      "Set a quadratic equal to zero",
+      "Solve simple cases by factoring",
+      "Use the quadratic formula carefully",
+      "Check roots and reject impossible context values"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/1-algebra-essentials/solving-quadratic-equations-with-the-quadratic-formula",
+        "selection": "Solving Quadratic Equations with the Quadratic Formula",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Lesson 10 supplies factoring support; use the book and Light & Salt for quadratics.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Quadratic Equations",
+        "start": 784,
+        "end": 789
+      }
+    ]
+  },
+  {
+    "id": "M16",
+    "title": "Shapes, distance and area",
+    "subject": "Mathematical Reasoning",
+    "objective": "Choose and use formulas for plane figures and right triangles.",
+    "prerequisites": [
+      "M05",
+      "M09",
+      "M10"
+    ],
+    "steps": [
+      "Name shapes, angle facts and units",
+      "Distinguish perimeter from area",
+      "Use triangle and rectangle formulas",
+      "Work with circles and pi",
+      "Use the Pythagorean relationship",
+      "Solve for a missing dimension"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/3-ged-geometry/area-and-perimeter-with-formulas",
+        "selection": "Area and Perimeter with Formulas",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Lessons 15 and 16 support roots and dimensions; geometry coverage uses the book and Light & Salt.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Plane Figures",
+        "start": 857,
+        "end": 862
+      },
+      {
+        "title": "Triangles",
+        "start": 862,
+        "end": 867
+      },
+      {
+        "title": "Pythagorean Relationship",
+        "start": 868,
+        "end": 872
+      },
+      {
+        "title": "Perimeter and Area",
+        "start": 873,
+        "end": 877
+      },
+      {
+        "title": "Circles",
+        "start": 878,
+        "end": 882
+      }
+    ]
+  },
+  {
+    "id": "M17",
+    "title": "Solids and combined shapes",
+    "subject": "Mathematical Reasoning",
+    "objective": "Find volume, surface area and measures of composite figures.",
+    "prerequisites": [
+      "M02",
+      "M16"
+    ],
+    "steps": [
+      "Distinguish surface area and volume",
+      "Connect a solid to its net",
+      "Use formulas for common solids",
+      "Find missing dimensions",
+      "Split combined shapes into known shapes",
+      "Check units and calculator entries"
+    ],
+    "resources": [
+      {
+        "provider": "Light & Salt Learning",
+        "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/3-ged-geometry/volume-and-surface-area",
+        "selection": "Volume and Surface Area",
+        "placement": "Optional alternate explanation or appropriate beginner practice after teaching.",
+        "verification": "Exact topic link found on public course site; exercise-by-exercise review pending."
+      },
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-math/",
+        "selection": "Lesson 16: cubes, cube roots and volume.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Volume",
+        "start": 883,
+        "end": 893
+      },
+      {
+        "title": "Surface Area",
+        "start": 894,
+        "end": 904
+      },
+      {
+        "title": "Combined Figures",
+        "start": 905,
+        "end": 910
+      },
+      {
+        "title": "Geometry Calculator Skills",
+        "start": 910,
+        "end": 915
+      }
+    ]
+  },
+  {
+    "id": "R01",
+    "title": "Main ideas and evidence",
+    "subject": "Reasoning Through Language Arts",
+    "objective": "Identify a main idea and support a conclusion with text evidence.",
+    "prerequisites": [],
+    "steps": [
+      "Read a sentence for its meaning",
+      "Separate a topic from its main idea",
+      "Find details that support the idea",
+      "Summarize in new words",
+      "Infer only what the passage supports"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-language-arts/",
+        "selection": "Lessons 3 and 7: main ideas, themes, evidence and explanation.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      },
+      {
+        "provider": "Test Prep Champions",
+        "url": "https://www.youtube.com/watch?v=bc_J1Ujy9IU",
+        "selection": "Beginner Reading Comprehension Practice Questions for a Higher GED RLA Score",
+        "placement": "Candidate video for this unit; full content review before learner assignment.",
+        "verification": "Candidate: full instructional review and timestamps pending"
+      }
+    ],
+    "book": [
+      {
+        "title": "Main Ideas and Details",
+        "start": 144,
+        "end": 148
+      },
+      {
+        "title": "Restatement and Summary",
+        "start": 148,
+        "end": 152
+      },
+      {
+        "title": "Conclusions and Generalizations",
+        "start": 164,
+        "end": 172
+      }
+    ]
+  },
+  {
+    "id": "R02",
+    "title": "Meaning and text structure",
+    "subject": "Reasoning Through Language Arts",
+    "objective": "Explain how words and structure shape a passage.",
+    "prerequisites": [
+      "R01"
+    ],
+    "steps": [
+      "Use context to understand words",
+      "Apply an idea to a new example",
+      "Trace cause and effect",
+      "Compare and contrast ideas",
+      "Notice tone and point of view",
+      "Recognize sequence and text structure"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-language-arts/",
+        "selection": "Lessons 1, 2, 4 and 6: vocabulary, text analysis, structure and cause/effect.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Application of Ideas",
+        "start": 152,
+        "end": 156
+      },
+      {
+        "title": "Cause and Effect",
+        "start": 156,
+        "end": 160
+      },
+      {
+        "title": "Compare and Contrast",
+        "start": 160,
+        "end": 164
+      },
+      {
+        "title": "Word Choice",
+        "start": 172,
+        "end": 176
+      },
+      {
+        "title": "Writer’s Tone and Point of View",
+        "start": 176,
+        "end": 180
+      },
+      {
+        "title": "Text Structure",
+        "start": 180,
+        "end": 184
+      }
+    ]
+  },
+  {
+    "id": "R03",
+    "title": "Arguments and trustworthy support",
+    "subject": "Reasoning Through Language Arts",
+    "objective": "Evaluate a claim using the relevance and strength of its evidence.",
+    "prerequisites": [
+      "R01",
+      "R02"
+    ],
+    "steps": [
+      "Identify a purpose and claim",
+      "Distinguish evidence from opinion",
+      "Test whether evidence supports the claim",
+      "Recognize assumptions and weak reasoning",
+      "Compare credibility and relevance"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-language-arts/",
+        "selection": "Lessons 5 and 7: opinions, evidence and explanation.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Purpose of Text",
+        "start": 193,
+        "end": 197
+      },
+      {
+        "title": "Effectiveness of Argument",
+        "start": 197,
+        "end": 201
+      },
+      {
+        "title": "Validity of Arguments",
+        "start": 201,
+        "end": 205
+      }
+    ]
+  },
+  {
+    "id": "R04",
+    "title": "Reading sources together",
+    "subject": "Reasoning Through Language Arts",
+    "objective": "Compare two sources and connect prose with a graphic.",
+    "prerequisites": [
+      "R03"
+    ],
+    "steps": [
+      "Compare texts on one topic",
+      "Identify agreement and disagreement",
+      "Connect details across sources",
+      "Read a caption and simple chart",
+      "Check whether a graphic supports the text"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-language-arts/",
+        "selection": "Lessons 2 and 7 support analysis and evidence; use book paired-source practice.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Text Related by Theme or Topic",
+        "start": 205,
+        "end": 208
+      },
+      {
+        "title": "Texts with Opposing Arguments",
+        "start": 208,
+        "end": 212
+      },
+      {
+        "title": "Texts with Related Graphic Information",
+        "start": 212,
+        "end": 216
+      }
+    ]
+  },
+  {
+    "id": "R05",
+    "title": "Understanding fiction",
+    "subject": "Reasoning Through Language Arts",
+    "objective": "Interpret a story using specific textual evidence.",
+    "prerequisites": [
+      "R01",
+      "R02"
+    ],
+    "steps": [
+      "Follow plot and conflict",
+      "Infer from actions and dialogue",
+      "Explain character motivation",
+      "Distinguish theme from topic",
+      "Identify narrator and point of view",
+      "Interpret figurative language"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-language-arts/",
+        "selection": "Lessons 2 and 3: text analysis, themes and main ideas.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Plot Elements",
+        "start": 224,
+        "end": 228
+      },
+      {
+        "title": "Inferences",
+        "start": 229,
+        "end": 232
+      },
+      {
+        "title": "Character",
+        "start": 232,
+        "end": 236
+      },
+      {
+        "title": "Theme",
+        "start": 236,
+        "end": 240
+      },
+      {
+        "title": "Style and Point of View",
+        "start": 240,
+        "end": 244
+      },
+      {
+        "title": "Figurative Language",
+        "start": 244,
+        "end": 248
+      }
+    ]
+  },
+  {
+    "id": "R06",
+    "title": "Complete, clear sentences",
+    "subject": "Reasoning Through Language Arts",
+    "objective": "Write and recognize complete, correctly joined sentences.",
+    "prerequisites": [
+      "R01"
+    ],
+    "steps": [
+      "Find subject and predicate",
+      "Build a complete sentence",
+      "Join related ideas",
+      "Repair fragments, run-ons and comma splices",
+      "Place modifying and subordinate ideas clearly",
+      "Keep parallel structures consistent"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-language-arts/",
+        "selection": "Lesson 9: avoiding sentence run-ons and fragments.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Simple Sentences",
+        "start": 257,
+        "end": 261
+      },
+      {
+        "title": "Compound and Complex Sentences",
+        "start": 261,
+        "end": 268
+      },
+      {
+        "title": "Run-Ons and Comma Splices",
+        "start": 269,
+        "end": 272
+      },
+      {
+        "title": "Subordinate Ideas",
+        "start": 272,
+        "end": 276
+      },
+      {
+        "title": "Modify Ideas",
+        "start": 276,
+        "end": 280
+      },
+      {
+        "title": "Parallel Structure",
+        "start": 280,
+        "end": 283
+      }
+    ]
+  },
+  {
+    "id": "R07",
+    "title": "Grammar that preserves meaning",
+    "subject": "Reasoning Through Language Arts",
+    "objective": "Correct agreement and verb errors in context.",
+    "prerequisites": [
+      "R06"
+    ],
+    "steps": [
+      "Match nouns and pronouns",
+      "Use clear pronoun references",
+      "Choose the correct verb form and tense",
+      "Maintain consistent tense",
+      "Match subjects and verbs"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-language-arts/",
+        "selection": "Lesson 8: verb tenses; book lessons supply agreement practice.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Noun and Pronoun Agreement",
+        "start": 378,
+        "end": 386
+      },
+      {
+        "title": "Verb Forms and Tenses",
+        "start": 386,
+        "end": 394
+      },
+      {
+        "title": "Subject-Verb Agreement",
+        "start": 394,
+        "end": 401
+      }
+    ]
+  },
+  {
+    "id": "R08",
+    "title": "Punctuation and word choices",
+    "subject": "Reasoning Through Language Arts",
+    "objective": "Apply mechanics accurately in everyday and academic sentences.",
+    "prerequisites": [
+      "R06"
+    ],
+    "steps": [
+      "Use commas where sentence structure needs them",
+      "Apply capitalization",
+      "Distinguish possessives from contractions",
+      "Choose between commonly confused words"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-language-arts/",
+        "selection": "Lessons 10 and 11: capitalization and punctuation.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Comma Use",
+        "start": 409,
+        "end": 417
+      },
+      {
+        "title": "Capitalization",
+        "start": 417,
+        "end": 421
+      },
+      {
+        "title": "Possessives and Contractions",
+        "start": 421,
+        "end": 424
+      },
+      {
+        "title": "Homonyms",
+        "start": 424,
+        "end": 429
+      }
+    ]
+  },
+  {
+    "id": "R09",
+    "title": "Connected paragraphs",
+    "subject": "Reasoning Through Language Arts",
+    "objective": "Organize related ideas into a coherent paragraph.",
+    "prerequisites": [
+      "R03",
+      "R06"
+    ],
+    "steps": [
+      "Give a paragraph one main purpose",
+      "Choose relevant supporting ideas",
+      "Put sentences in logical order",
+      "Use transitions that match the relationship",
+      "Connect paragraphs to an overall point"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-language-arts/",
+        "selection": "Lesson 14: transition words and phrases.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Organize Ideas into Paragraphs",
+        "start": 290,
+        "end": 298
+      },
+      {
+        "title": "Use Logical Order and Relevant Ideas",
+        "start": 298,
+        "end": 302
+      },
+      {
+        "title": "Relate Sentences and Paragraphs",
+        "start": 302,
+        "end": 306
+      }
+    ]
+  },
+  {
+    "id": "R10",
+    "title": "The evidence-based essay",
+    "subject": "Reasoning Through Language Arts",
+    "objective": "Write a complete argument about the strength of source evidence.",
+    "prerequisites": [
+      "R04",
+      "R07",
+      "R08",
+      "R09"
+    ],
+    "steps": [
+      "Understand the prompt and source arguments",
+      "Compare assumptions and evidence",
+      "State which argument is better supported",
+      "Choose evidence and explain how it supports the judgment",
+      "Build an introduction, body and conclusion",
+      "Draft a complete response",
+      "Revise meaning, organization and correctness"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-language-arts/",
+        "selection": "Lessons 12 and 13: preparing to write and the parts of an essay.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Unpack the Writing Prompt",
+        "start": 315,
+        "end": 319
+      },
+      {
+        "title": "Identify a Writer’s Arguments and Assumptions",
+        "start": 319,
+        "end": 323
+      },
+      {
+        "title": "Develop a Thesis Statement",
+        "start": 323,
+        "end": 326
+      },
+      {
+        "title": "Collect Supporting Evidence",
+        "start": 326,
+        "end": 331
+      },
+      {
+        "title": "Plan Your Response",
+        "start": 331,
+        "end": 337
+      },
+      {
+        "title": "Draft Your Response",
+        "start": 337,
+        "end": 345
+      },
+      {
+        "title": "Revise and Edit Your Response",
+        "start": 345,
+        "end": 352
+      }
+    ]
+  },
+  {
+    "id": "R11",
+    "title": "Revision and mixed reading practice",
+    "subject": "Reasoning Through Language Arts",
+    "objective": "Improve a draft and transfer reading skills to unfamiliar texts.",
+    "prerequisites": [
+      "R10",
+      "R05"
+    ],
+    "steps": [
+      "Strengthen unclear sentences",
+      "Improve paragraph order",
+      "Choose precise words",
+      "Recheck source evidence",
+      "Edit an entire response",
+      "Combine reading and editing in mixed practice"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-language-arts/",
+        "selection": "Revisit the matching writing lessons only when an error points to them.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Strengthen Sentences",
+        "start": 359,
+        "end": 363
+      },
+      {
+        "title": "Improve Organization",
+        "start": 363,
+        "end": 366
+      },
+      {
+        "title": "Word Choice",
+        "start": 366,
+        "end": 369
+      }
+    ]
+  },
+  {
+    "id": "S01",
+    "title": "How scientific evidence works",
+    "subject": "Science",
+    "objective": "Evaluate an investigation and its evidence.",
+    "prerequisites": [
+      "R01",
+      "M01"
+    ],
+    "steps": [
+      "Read a scientific claim and its evidence",
+      "Ask a testable question",
+      "Identify changed, measured and controlled variables",
+      "Use a comparison group",
+      "Interpret results and limitations",
+      "Distinguish association from cause",
+      "Explain a conclusion using data"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-science/",
+        "selection": "Lessons 1 and 2: scientific method and using data.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      },
+      {
+        "provider": "Get Sum Math",
+        "url": "https://www.youtube.com/watch?v=xNNfuyYN4U0",
+        "selection": "Master 4 GED Science Experiments!",
+        "placement": "Candidate video for this unit; full content review before learner assignment.",
+        "verification": "Candidate: full instructional review and timestamps pending"
+      }
+    ],
+    "book": [
+      {
+        "title": "Comprehend Scientific Presentations",
+        "start": 1093,
+        "end": 1097
+      },
+      {
+        "title": "Use the Scientific Method",
+        "start": 1097,
+        "end": 1105
+      },
+      {
+        "title": "Reason with Scientific Information",
+        "start": 1105,
+        "end": 1109
+      },
+      {
+        "title": "Express and Apply Scientific Information",
+        "start": 1109,
+        "end": 1114
+      }
+    ]
+  },
+  {
+    "id": "S02",
+    "title": "Scientific data and formulas",
+    "subject": "Science",
+    "objective": "Use data and provided formulas to answer a science question.",
+    "prerequisites": [
+      "S01",
+      "M07",
+      "M08",
+      "M09",
+      "M10"
+    ],
+    "steps": [
+      "Read graphs, units and measurement scales",
+      "Summarize data with averages",
+      "Interpret probability and sample variation",
+      "Substitute into a given formula",
+      "Rearrange a simple formula",
+      "Check units and the reasonableness of results"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-science/",
+        "selection": "Lessons 3 and 18: statistics, units and formulas.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Use Statistics and Probability",
+        "start": 1114,
+        "end": 1118
+      },
+      {
+        "title": "Apply Scientific Formulas",
+        "start": 1118,
+        "end": 1121
+      }
+    ]
+  },
+  {
+    "id": "S03",
+    "title": "Cells, organisms and the body",
+    "subject": "Science",
+    "objective": "Explain basic living systems using diagrams and evidence.",
+    "prerequisites": [
+      "S01"
+    ],
+    "steps": [
+      "Connect cell structures with their functions",
+      "Follow matter and energy in cell processes",
+      "Relate tissues, organs and body systems",
+      "Use body-system examples to interpret scientific evidence"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-science/",
+        "selection": "Lessons 4 and 5: cells and human biology.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Cell Structures and Functions",
+        "start": 1130,
+        "end": 1133
+      },
+      {
+        "title": "Cell Processes and Energy",
+        "start": 1134,
+        "end": 1137
+      },
+      {
+        "title": "Human Body Systems",
+        "start": 1137,
+        "end": 1141
+      },
+      {
+        "title": "Health Issues",
+        "start": 1141,
+        "end": 1145
+      }
+    ]
+  },
+  {
+    "id": "S04",
+    "title": "Heredity, evolution and ecosystems",
+    "subject": "Science",
+    "objective": "Use models and data to reason about inheritance and ecosystems.",
+    "prerequisites": [
+      "S03",
+      "M08"
+    ],
+    "steps": [
+      "Connect DNA, genes and chromosomes",
+      "Model simple inheritance",
+      "Use probability in inheritance",
+      "Explain variation and natural selection",
+      "Trace energy in food webs",
+      "Explain population and ecosystem changes from evidence"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-science/",
+        "selection": "Lessons 6 through 9: heredity, evolution, ecology and ecosystems.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Reproduction and Heredity",
+        "start": 1145,
+        "end": 1149
+      },
+      {
+        "title": "Modern Genetics",
+        "start": 1149,
+        "end": 1153
+      },
+      {
+        "title": "Evolution and Natural Selection",
+        "start": 1153,
+        "end": 1157
+      },
+      {
+        "title": "Organization of Ecosystems",
+        "start": 1157,
+        "end": 1161
+      }
+    ]
+  },
+  {
+    "id": "S05",
+    "title": "Matter and chemical change",
+    "subject": "Science",
+    "objective": "Interpret models of matter and chemical reactions.",
+    "prerequisites": [
+      "S01",
+      "M01"
+    ],
+    "steps": [
+      "Distinguish atoms and molecules",
+      "Read a simple particle model",
+      "Compare states and properties of matter",
+      "Distinguish physical and chemical change",
+      "Interpret a simple reaction and conservation of matter"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-science/",
+        "selection": "Lessons 13 through 15: atoms, reactions and chemical equations.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Atoms and Molecules",
+        "start": 1198,
+        "end": 1202
+      },
+      {
+        "title": "Properties and States of Matter",
+        "start": 1202,
+        "end": 1206
+      },
+      {
+        "title": "Chemical Reactions",
+        "start": 1206,
+        "end": 1210
+      }
+    ]
+  },
+  {
+    "id": "S06",
+    "title": "Energy, motion and electricity",
+    "subject": "Science",
+    "objective": "Use diagrams, graphs and formulas to reason about physical systems.",
+    "prerequisites": [
+      "S02",
+      "S05"
+    ],
+    "steps": [
+      "Recognize energy forms and transfers",
+      "Relate force, mass and motion",
+      "Read a motion graph",
+      "Use a supplied work or energy formula",
+      "Interpret simple circuits and magnetic interactions"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-science/",
+        "selection": "Lessons 16 through 18: forces, energy, units and formulas.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "The Nature of Energy",
+        "start": 1210,
+        "end": 1214
+      },
+      {
+        "title": "Motion and Forces",
+        "start": 1214,
+        "end": 1218
+      },
+      {
+        "title": "Electricity and Magnetism",
+        "start": 1218,
+        "end": 1222
+      }
+    ]
+  },
+  {
+    "id": "S07",
+    "title": "Earth and space systems",
+    "subject": "Science",
+    "objective": "Use models and data to explain Earth and space patterns.",
+    "prerequisites": [
+      "S01",
+      "M07"
+    ],
+    "steps": [
+      "Read Earth layers and surface-process diagrams",
+      "Trace resources through Earth systems",
+      "Distinguish weather from climate",
+      "Explain Earth-Sun-Moon patterns",
+      "Interpret evidence about the solar system and universe"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-science/",
+        "selection": "Lessons 10 through 12: geology, atmosphere and the solar system.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Structure of Earth",
+        "start": 1170,
+        "end": 1174
+      },
+      {
+        "title": "Earth’s Resources",
+        "start": 1174,
+        "end": 1178
+      },
+      {
+        "title": "Weather and Climate",
+        "start": 1178,
+        "end": 1182
+      },
+      {
+        "title": "Earth in the Solar System",
+        "start": 1182,
+        "end": 1186
+      },
+      {
+        "title": "The Expanding Universe",
+        "start": 1186,
+        "end": 1191
+      }
+    ]
+  },
+  {
+    "id": "T01",
+    "title": "Reading social studies sources",
+    "subject": "Social Studies",
+    "objective": "Interpret a social studies source and evaluate its evidence.",
+    "prerequisites": [
+      "R01",
+      "R02",
+      "R03"
+    ],
+    "steps": [
+      "Find a source central idea",
+      "Use context for unfamiliar terms",
+      "Identify purpose and point of view",
+      "Distinguish primary and secondary sources",
+      "Evaluate reasoning and evidence",
+      "Compare documents, images and maps"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-social-studies/",
+        "selection": "Lesson 1: reading resources, charts and graphs.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Determine Central Idea and Draw Conclusions",
+        "start": 932,
+        "end": 936
+      },
+      {
+        "title": "Interpret Words and Ideas",
+        "start": 936,
+        "end": 940
+      },
+      {
+        "title": "Analyze Author’s Purpose and Point of View",
+        "start": 940,
+        "end": 944
+      },
+      {
+        "title": "Evaluate Author’s Reasoning and Evidence",
+        "start": 944,
+        "end": 949
+      },
+      {
+        "title": "Analyze Relationships Between Materials",
+        "start": 949,
+        "end": 957
+      }
+    ]
+  },
+  {
+    "id": "T02",
+    "title": "Social studies data",
+    "subject": "Social Studies",
+    "objective": "Read social data and judge whether it supports a claim.",
+    "prerequisites": [
+      "T01",
+      "M07"
+    ],
+    "steps": [
+      "Read titles, keys and axes",
+      "Interpret trends and comparisons",
+      "Use averages and proportions",
+      "Connect a chart to a written claim",
+      "Recognize what a display cannot establish"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-social-studies/",
+        "selection": "Lesson 1: chart and graph topics.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Interpret Data and Statistics",
+        "start": 958,
+        "end": 962
+      }
+    ]
+  },
+  {
+    "id": "T03",
+    "title": "Civics and government",
+    "subject": "Social Studies",
+    "objective": "Apply basic civics concepts to documents and situations.",
+    "prerequisites": [
+      "T01"
+    ],
+    "steps": [
+      "Connect founding principles with their context",
+      "Understand constitutional structure",
+      "Distinguish branches and levels of government",
+      "Explain checks and balances",
+      "Read electoral information",
+      "Connect rights, responsibilities and civic participation"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-social-studies/",
+        "selection": "Lessons 13 through 15: government, citizenship and government types.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      },
+      {
+        "provider": "Get Sum Math",
+        "url": "https://www.youtube.com/watch?v=z3qzmoMtd7U",
+        "selection": "GED Social Studies - Branches of Government!",
+        "placement": "Candidate video for this unit; full content review before learner assignment.",
+        "verification": "Candidate: full instructional review and timestamps pending"
+      }
+    ],
+    "book": [
+      {
+        "title": "Historic Basis for U.S. System",
+        "start": 999,
+        "end": 1003
+      },
+      {
+        "title": "Constitutional Government",
+        "start": 1003,
+        "end": 1007
+      },
+      {
+        "title": "Levels and Branches of Government",
+        "start": 1007,
+        "end": 1011
+      },
+      {
+        "title": "The Electoral System",
+        "start": 1011,
+        "end": 1015
+      },
+      {
+        "title": "The Role of the Citizen",
+        "start": 1016,
+        "end": 1020
+      }
+    ]
+  },
+  {
+    "id": "T04",
+    "title": "U.S. history through sources",
+    "subject": "Social Studies",
+    "objective": "Use historical context to interpret sources and relationships.",
+    "prerequisites": [
+      "T01",
+      "T03"
+    ],
+    "steps": [
+      "Read a timeline and connect cause to consequence",
+      "Study colonization and the Revolution through sources",
+      "Connect expansion, slavery, war and Reconstruction",
+      "Examine industrialization, immigration and reform",
+      "Read sources on world conflicts, the Cold War and civil rights"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-social-studies/",
+        "selection": "Lessons 2 through 8: U.S. history topics.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Exploration, Colonialism, and the American Revolution",
+        "start": 970,
+        "end": 974
+      },
+      {
+        "title": "Westward Expansion, the Civil War, and Reconstruction",
+        "start": 975,
+        "end": 979
+      },
+      {
+        "title": "Industrialization, Immigration, and the Progressive Era",
+        "start": 979,
+        "end": 983
+      },
+      {
+        "title": "The United States as an Emerging World Power",
+        "start": 983,
+        "end": 987
+      },
+      {
+        "title": "The Cold War and the Civil Rights Era",
+        "start": 987,
+        "end": 991
+      }
+    ]
+  },
+  {
+    "id": "T05",
+    "title": "Economics in everyday decisions",
+    "subject": "Social Studies",
+    "objective": "Apply basic economic ideas to texts, charts and situations.",
+    "prerequisites": [
+      "T01",
+      "T02",
+      "M06"
+    ],
+    "steps": [
+      "Explain scarcity and opportunity cost",
+      "Read supply and demand examples",
+      "Compare economic systems",
+      "Interpret government economic roles",
+      "Read labor and consumer data"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-social-studies/",
+        "selection": "Use the economics section of the social studies class; the book supplies the exact topic sequence.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Basic Economics Concepts",
+        "start": 1030,
+        "end": 1034
+      },
+      {
+        "title": "The U.S. Economic System",
+        "start": 1034,
+        "end": 1038
+      },
+      {
+        "title": "The Economy and the U.S. Government",
+        "start": 1038,
+        "end": 1042
+      },
+      {
+        "title": "Labor and Consumer Issues",
+        "start": 1042,
+        "end": 1046
+      }
+    ]
+  },
+  {
+    "id": "T06",
+    "title": "Geography and a connected world",
+    "subject": "Social Studies",
+    "objective": "Use maps and sources to explain human and environmental patterns.",
+    "prerequisites": [
+      "T01",
+      "T02"
+    ],
+    "steps": [
+      "Read maps, scales and keys",
+      "Connect settlement with geography",
+      "Trace changing states, revolutions and borders",
+      "Examine migration, exploration and conflict",
+      "Explain human-environment relationships",
+      "Compare resource choices using evidence"
+    ],
+    "resources": [
+      {
+        "provider": "USAHello",
+        "url": "https://classroom.usahello.org/classes/ged-social-studies/",
+        "selection": "Lessons 9 through 12: civilizations, migration, borders and environment.",
+        "placement": "Use the matching topic after its explanation; do not complete the entire class again.",
+        "verification": "Public course outline reviewed; exact course lesson identified."
+      }
+    ],
+    "book": [
+      {
+        "title": "Early Civilizations",
+        "start": 1053,
+        "end": 1057
+      },
+      {
+        "title": "Feudalism to Nation States",
+        "start": 1057,
+        "end": 1062
+      },
+      {
+        "title": "The Age of Revolutions",
+        "start": 1062,
+        "end": 1066
+      },
+      {
+        "title": "Exploration, Colonialism, and Wars",
+        "start": 1066,
+        "end": 1070
+      },
+      {
+        "title": "Humans and the Environment",
+        "start": 1070,
+        "end": 1074
+      },
+      {
+        "title": "Using Resources Wisely",
+        "start": 1075,
+        "end": 1079
+      }
+    ]
+  }
+]

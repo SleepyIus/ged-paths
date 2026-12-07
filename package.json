@@ -1,0 +1,11 @@
+{
+  "name": "ged-pathway",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A self-paced GED learning app with foundational lessons and a mapped curriculum.",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node --check source/app.js && node --check source/lessons.js",
+    "test": "node checks.mjs"
+  }
+}

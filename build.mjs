@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const dir=path.dirname(fileURLToPath(import.meta.url));
+const read=p=>fs.readFileSync(path.join(dir,p),'utf8');
+const units=JSON.parse(read('data/curriculum.json'));
+const payload=JSON.stringify(units).replaceAll('<','\\u003c');
+const html=read('source/index.html').replace('/* APP_STYLES */',read('source/styles.css')).replace('/* APP_DATA */',`window.GED_UNITS=${payload};\n${read('source/lessons.js')}`).replace('/* APP_CODE */',read('source/app.js'));
+fs.mkdirSync(path.join(dir,'dist'),{recursive:true});fs.writeFileSync(path.join(dir,'dist/index.html'),html);
+fs.writeFileSync(path.join(dir,'index.html'),html);
+console.log(`Built self-contained HTML: ${Buffer.byteLength(html)} bytes; ${units.length} mapped units.`);

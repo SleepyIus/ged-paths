@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f9f8">
+<meta name="description" content="A calm, self-paced GED learning pathway. Start with the basics, learn one idea at a time, and use free classes for extra help.">
+<title>GED Pathway</title>
+<style>/* APP_STYLES */</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to lesson</a>
+<header class="site-header"><a class="brand" href="#/home" aria-label="GED Pathway home"><span class="brand-symbol" aria-hidden="true">g.</span><span>GED <strong>Pathway</strong></span></a><button class="tool-button" id="tools-toggle" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16M8 3v6M16 9v6M10 15v6"/></svg>Reading tools</button></header>
+<main id="main" tabindex="-1"></main>
+<nav class="primary-nav" aria-label="Main navigation"><a href="#/home" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c4-1 6-1 8 1 2-2 4-2 8-1v14c-4-1-6-1-8 1-2-2-4-2-8-1zM12 6v14"/></svg>Learn</a><a href="#/pathway" data-nav="pathway"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M9 6h6a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6"/></svg>Pathway</a><a href="#/resources" data-nav="resources"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4zM8 7h8M8 11h6"/></svg>Resources</a></nav>
+<dialog id="tools-dialog" aria-labelledby="tools-title"><div class="dialog-head"><h2 id="tools-title">Reading tools</h2><button class="icon-button" data-close="tools-dialog" aria-label="Close reading tools">×</button></div><p class="muted">Make this space comfortable for you.</p><div class="setting"><div><h3>Highlight</h3><p>Turn on, then tap a paragraph. Tap it again to remove the highlight.</p></div><button id="highlight-toggle" class="switch" role="switch" aria-checked="false" aria-label="Highlight mode"><span></span></button></div><div class="setting"><div><h3>Reading bar</h3><p>A guide inside lessons. Drag its handle up or down.</p></div><button id="guide-toggle" class="switch" role="switch" aria-checked="false" aria-label="Reading bar"><span></span></button></div><div class="setting size-setting"><div><h3>Text size</h3><p>Your preference stays on this browser.</p></div><div class="segmented" aria-label="Text size"><button id="size-down" aria-label="Decrease text size">A−</button><output id="size-value" aria-live="polite">100%</output><button id="size-up" aria-label="Increase text size">A+</button></div></div><p class="small muted">You can also select a phrase inside a lesson and choose Highlight. Progress and highlights save on this browser, not across devices.</p><details class="data-details"><summary>Your saved progress</summary><p class="small">Download a backup to move your progress and highlights to another browser.</p><div class="button-row"><button class="secondary" id="export-progress">Export</button><label class="secondary file-label">Import<input type="file" id="import-progress" accept="application/json,.json"></label></div><p id="import-result" class="small" role="status"></p></details><button class="primary full" data-close="tools-dialog">Done</button></dialog>
+<div id="reading-guide" hidden><div class="guide-stripe"></div><div id="guide-handle" tabindex="0" role="slider" aria-label="Reading bar position" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40" aria-describedby="guide-help"><span aria-hidden="true">⠿</span></div><span id="guide-help" class="sr-only">Drag to move. Use Up and Down arrow keys to move the guide. Escape hides it.</span></div>
+<div id="selection-toolbar" role="toolbar" aria-label="Selected text" hidden><button id="save-selection">Highlight</button><button id="clear-selection">Remove</button><button id="dismiss-selection" aria-label="Dismiss highlight controls">×</button></div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<noscript><p class="noscript">This learning app needs JavaScript turned on. Your PDF guides are also available separately.</p></noscript>
+<script>/* APP_DATA */</script>
+<script>/* APP_CODE */</script>
+</body></html>

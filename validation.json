@@ -1,0 +1,26 @@
+{
+  "release": "GED Pathway initial web app",
+  "date": "2026-12-06",
+  "scope": "Eight authored starter lessons plus the 41-unit curriculum and matched resources.",
+  "browser_checks": [
+    "430 x 932 viewport: lesson reading, navigation and no horizontal overflow",
+    "390 x 844 viewport: place-value illustration and no horizontal overflow",
+    "1280 x 900 viewport: desktop home layout",
+    "130% lesson text: no horizontal overflow at 430px",
+    "Wrong-answer feedback, retry, explanation disclosure and correct-answer feedback",
+    "Complete a starter lesson and advance the home next-step card",
+    "Paragraph highlighting persists after reload",
+    "Selected-word highlighting saves through the text toolbar",
+    "Reading bar works with pointer drag and keyboard arrows",
+    "Reading-bar position and text-size preference persist after reload",
+    "Pathway subject disclosure, planned-unit state and resource disclosure",
+    "No browser console errors during tested flows"
+  ],
+  "limits": [
+    "Responsive browser checks are not a live iPhone Safari test.",
+    "Eight starter lessons are authored; the remaining curriculum is planned content, clearly labeled in the app.",
+    "Candidate video metadata was verified during synthesis; full instructional review remains pending.",
+    "Progress is browser-local; it is not automatically synchronized across devices.",
+    "Backup import/export controls are implemented but not yet exercised through a file-picker round trip."
+  ]
+}
