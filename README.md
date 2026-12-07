@@ -2,6 +2,8 @@
 
 A minimalist GED study app designed for phone use and learning from the basics. It is self-paced and has no required study schedule or notes sections.
 
+Choose Math, Language Arts, Science or Social Studies on the Learn screen. Each subject remembers its own lesson position. Subjects can be studied in any order, and completing one subject's starter lessons does not automatically switch to another. Science and Social Studies currently offer their mapped topics and free classes while their in-app lessons are being authored.
+
 ## Use the app
 
 Download `index.html` and open it in a browser, or serve this folder with a static web server. The file contains the app, styles, curriculum and illustrations. External classes and videos need an internet connection.
@@ -23,8 +25,10 @@ Node.js is required to rebuild; there are no package dependencies to install.
 ```sh
 node --check source/app.js
 node --check source/lessons.js
+node --check source/subjects.js
 node build.mjs
 node checks.mjs
+node subject-checks.mjs
 ```
 
 The build writes identical standalone files to `index.html` and `dist/index.html`.
@@ -33,6 +37,7 @@ The build writes identical standalone files to `index.html` and `dist/index.html
 - `source/styles.css`: responsive layout.
 - `source/app.js`: lesson flow, practice, progress and annotations.
 - `source/lessons.js`: authored starter lessons.
+- `source/subjects.js`: subject choice, independent bookmarks and legacy-progress migration.
 - `data/curriculum.json`: portable curriculum and resource map.
 - `validation.json`: completed browser checks and verification limits.
 

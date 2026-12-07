@@ -1,9 +1,10 @@
 (() => {
 'use strict';
 const lessons=window.GED_LESSONS, units=window.GED_UNITS;
+const subjectFlow=window.GED_SUBJECT_FLOW, subjects=subjectFlow.subjects;
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KEY='ged-pathway:v1';
-const blank=()=>({version:1,completed:[],last:null,answers:{},highlights:{},settings:{size:100,guide:false,guidePosition:40}});
+const blank=()=>({version:1,completed:[],last:null,selectedSubject:null,lastBySubject:{},answers:{},highlights:{},settings:{size:100,guide:false,guidePosition:40}});
 let storageOK=true, state=blank(), highlightMode=false, currentScreen='', pendingSelection=null, toastTimer, selectionTimer;
 const lessonById=id=>lessons.find(l=>l.id===id), unitById=id=>units.find(u=>u.id===id);
 const screenValid=key=>{const [id,step]=key.split('/');return !!lessonById(id)&&/^\d+$/.test(step)&&Number(step)<lessonById(id).steps.length;};
@@ -12,6 +13,7 @@ function clean(raw){
  const next=blank();
  next.completed=[...new Set((Array.isArray(raw.completed)?raw.completed:[]).filter(id=>lessonById(id)))];
  if(raw.last&&lessonById(raw.last.id)&&Number.isInteger(raw.last.step))next.last={id:raw.last.id,step:Math.max(0,Math.min(raw.last.step,lessonById(raw.last.id).steps.length))};
+ Object.assign(next,subjectFlow.restore(raw,lessons));
  for(const [key,val] of Object.entries(raw.answers||{})){
   if(!screenValid(key))continue;
   const [id,n]=key.split('/'),s=lessonById(id).steps[Number(n)];
@@ -34,22 +36,35 @@ try{const stored=localStorage.getItem(KEY);if(stored)state=clean(JSON.parse(stor
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state));storageOK=true;}catch{storageOK=false;notify('Browser storage is unavailable. Export your progress to keep it.');}}
 function notify(message){clearTimeout(toastTimer);$('#toast').textContent=message;$('#toast').hidden=false;toastTimer=setTimeout(()=>{$('#toast').hidden=true;},4500);}
 function go(hash){if(location.hash===hash)render();else location.hash=hash;}
-function nextLesson(){if(state.last&&!state.completed.includes(state.last.id))return lessonById(state.last.id);return lessons.find(l=>!state.completed.includes(l.id));}
+function nextLesson(code=state.selectedSubject,excludeId){return subjectFlow.next(state,lessons,code,excludeId);}
+function rememberLesson(l,step){state.last={id:l.id,step};state.lastBySubject[l.unit[0]]={id:l.id,step};state.selectedSubject=l.unit[0];save();}
+function subjectCourse(code){return unitById(subjectFlow.subject(code)?.firstUnit)?.resources.find(r=>r.provider==='USAHello')?.url;}
 const done=id=>state.completed.includes(id);
 const external=(url,label,cls='text-link')=>`<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}<span class="sr-only"> (opens in a new tab)</span></a>`;
 function home(){
- const next=nextLesson(),started=next&&state.last?.id===next.id,step=started?Math.min(state.last.step,next.steps.length-1):0;
- return `<div class="home-layout"><section class="home-intro"><p class="eyebrow">Your GED, one step at a time</p><h1>A small start.<br>A clearer path.</h1><p class="lede">Build from the basics, at your own pace. There’s just one next step to focus on.</p><div class="home-foot"><div><span>${state.completed.length}</span>starter lessons studied</div><div><span>Your pace</span>no schedule to catch up with</div></div></section><section class="next-card" aria-labelledby="next-title"><span class="pill">${next?(started?'Continue learning':'Start here'):'Starter lessons studied'}</span><h2 id="next-title">${next?esc(next.title):'Keep your foundation fresh'}</h2><p class="muted">${next?esc(next.description):'Revisit a lesson or explore the next topics and free classes in your pathway.'}</p>${next?`<a class="primary full" href="#/lesson/${next.id}/${step}">${started?'Continue lesson':'Begin lesson'}</a><p class="lesson-meta">${next.unit==='R01'?'Reading':'Math'} foundations · one idea at a time</p>`:'<a class="primary full" href="#/pathway">Explore the pathway</a>'}</section></div><div class="calm-line"><span class="seed" aria-hidden="true"></span><p>Read a little. See an example. Try it yourself.<br>You can pause anywhere and come back.</p></div><p class="small muted">${storageOK?'Your place saves automatically on this browser.':'Storage is unavailable. Use Reading tools to export a progress backup.'}</p>`;
+ const selected=subjectFlow.subject(state.selectedSubject),next=nextLesson(),saved=state.lastBySubject[state.selectedSubject];
+ const started=next&&saved?.id===next.id,step=started?Math.min(saved.step,next.steps.length-1):0;
+ const available=selected?lessons.filter(l=>l.unit[0]===selected.id):[];
+ const picker=`<fieldset class="subject-picker"><legend>Pick a subject</legend><div class="subject-options">${subjects.map(s=>`<button class="subject-option" data-subject="${s.id}" aria-pressed="${s.id===state.selectedSubject}">${esc(s.name)}</button>`).join('')}</div></fieldset>`;
+ let card='';
+ if(selected){
+  const title=next?next.title:available.length?`${selected.name} starter lessons studied`:`Start with ${selected.name}`;
+  const description=next?next.description:available.length?'Review a lesson or explore more topics in this subject.':'The free class and topic pathway are ready. In-app lessons for this subject are being prepared.';
+  const action=next?`<a class="primary full" href="#/lesson/${next.id}/${step}">${started?'Continue lesson':'Begin lesson'}</a>`:available.length?`<a class="primary full" href="#/pathway/${selected.id}">Explore ${esc(selected.name)}</a>`:external(subjectCourse(selected.id),`Open free ${selected.name} class`,'primary full');
+  card=`<section class="next-card" aria-labelledby="next-title"><span class="pill">${esc(selected.name)}</span><h2 id="next-title">${esc(title)}</h2><p class="muted">${esc(description)}</p>${action}<a class="text-link subject-path-link" href="#/pathway/${selected.id}">See the ${esc(selected.name)} pathway</a></section>`;
+ }
+ return `<div class="home-layout ${selected?'':'awaiting-subject'}"><section class="home-intro"><p class="eyebrow">Your GED, your choice</p><h1>What would you<br>like to study?</h1><p class="lede">Start with any subject. Switch whenever you want; your place in each subject stays saved.</p>${picker}</section>${card}</div><div class="calm-line"><span class="seed" aria-hidden="true"></span><p>Read a little. See an example. Try it yourself.<br>You choose the subject and the pace.</p></div><p class="small muted">${storageOK?'Your progress saves automatically on this browser.':'Storage is unavailable. Use Reading tools to export a progress backup.'}</p>`;
 }
-function pathway(){
- const subjects=[['M','Math','Numbers, patterns and problem solving'],['R','Language Arts','Reading for meaning and writing clearly'],['S','Science','Investigations, evidence and data'],['T','Social Studies','Sources, government and the world']];
- return `<div class="narrow"><div class="page-intro"><p class="eyebrow">The bigger picture</p><h1>Your learning pathway</h1><p class="lede">Choose a subject to look ahead. The starter lessons teach the first concepts; later units have a plan and matched resources.</p></div>${subjects.map(([code,name,desc])=>`<details class="subject"><summary><span>${name}<small>${desc}</small></span></summary><div class="unit-list">${units.filter(u=>u.id[0]===code).map(u=>{const ready=lessons.filter(l=>l.unit===u.id);return `<a class="unit-link" href="#/unit/${u.id}"><div class="unit-code">${u.id}</div><span><strong>${esc(u.title)}</strong><small class="${ready.length?'ready':''}">${ready.length?`${ready.length} starter lesson${ready.length===1?'':'s'} ready`:'Lesson plan & resources'}</small></span></a>`;}).join('')}</div></details>`).join('')}<p class="small muted">Start with math and reading. Science and social studies build on these foundations. A unit can hold several short lessons.</p></div>`;
+function pathway(preferred){
+ if(subjectFlow.subject(preferred)){state.selectedSubject=preferred;save();}
+ return `<div class="narrow"><div class="page-intro"><p class="eyebrow">The bigger picture</p><h1>Your learning pathway</h1><p class="lede">Choose any subject. The starter lessons teach the first concepts; later units have a plan and matched resources.</p><a class="text-link" href="#/home">Choose what to study now</a></div>${subjects.map(({id:code,name,description:desc})=>`<details class="subject" ${code===state.selectedSubject?'open':''}><summary><span>${name}<small>${desc}</small></span></summary><div class="unit-list">${units.filter(u=>u.id[0]===code).map(u=>{const ready=lessons.filter(l=>l.unit===u.id);return `<a class="unit-link" href="#/unit/${u.id}"><div class="unit-code">${u.id}</div><span><strong>${esc(u.title)}</strong><small class="${ready.length?'ready':''}">${ready.length?`${ready.length} starter lesson${ready.length===1?'':'s'} ready`:'Lesson plan & resources'}</small></span></a>`;}).join('')}</div></details>`).join('')}<p class="small muted">You can study the subjects in any order. Helpful foundations are there to revisit when you need them.</p></div>`;
 }
 function unitPage(id){
  const u=unitById(id);if(!u)return home();
+ const subject=subjectFlow.subject(u.id[0]);state.selectedSubject=subject.id;save();
  const available=lessons.filter(l=>l.unit===id);
- return `<div class="narrow"><a class="back-link" href="#/pathway">Back to pathway</a><div class="page-intro"><p class="eyebrow">${esc(u.subject)} · ${u.id}</p><h1>${esc(u.title)}</h1><p class="lede">${esc(u.objective)}</p></div>${available.length?`<div class="lesson-list">${available.map(l=>`<a class="lesson-link" href="#/lesson/${l.id}/0"><span class="lesson-dot" aria-hidden="true">${done(l.id)?'✓':'·'}</span><span><strong>${esc(l.title)}</strong><small>${done(l.id)?'Studied · revisit any time':esc(l.description)}</small></span></a>`).join('')}</div><p class="small muted">These starter lessons cover the first concepts. The remaining skills below will be added as full lessons.</p>`:`<div class="detail-box"><h3>Full lessons are being prepared</h3><p class="small muted">You can explore the skills and use the matched free resources below. For guided teaching now, begin with the starter lessons.</p><a class="text-link" href="#/unit/M01">Open math starter lessons</a></div>`}
- ${u.prerequisites.length?`<details class="detail-box"><summary>Helpful foundations</summary>${u.prerequisites.map(key=>`<a class="source-link" href="#/unit/${key}">${esc(unitById(key)?.title||key)}</a>`).join('')}</details>`:''}
+ return `<div class="narrow"><a class="back-link" href="#/pathway/${subject.id}">Back to ${esc(subject.name)}</a><div class="page-intro"><p class="eyebrow">${esc(u.subject)} · ${u.id}</p><h1>${esc(u.title)}</h1><p class="lede">${esc(u.objective)}</p></div>${available.length?`<div class="lesson-list">${available.map(l=>`<a class="lesson-link" href="#/lesson/${l.id}/0"><span class="lesson-dot" aria-hidden="true">${done(l.id)?'✓':'·'}</span><span><strong>${esc(l.title)}</strong><small>${done(l.id)?'Studied · revisit any time':esc(l.description)}</small></span></a>`).join('')}</div><p class="small muted">These starter lessons cover the first concepts. The remaining skills below will be added as full lessons.</p>`:`<div class="detail-box"><h3>Full lessons are being prepared</h3><p class="small muted">Start with the free ${esc(subject.name)} class or explore this unit’s matched resources below.</p>${external(subjectCourse(subject.id),`Open free ${subject.name} class`)}<br><a class="text-link" href="#/pathway/${subject.id}">Explore ${esc(subject.name)} topics</a></div>`}
+ ${u.prerequisites.length?`<details class="detail-box"><summary>Helpful foundations</summary><p class="small muted">Optional review when you need it. You can start this unit in any order.</p>${u.prerequisites.map(key=>`<a class="source-link" href="#/unit/${key}">${esc(unitById(key)?.title||key)}</a>`).join('')}</details>`:''}
  <details class="detail-box"><summary>Skills in this unit</summary><ul>${u.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></details>
  <details class="detail-box"><summary>Free classes and extra help</summary><p class="small muted">Choose the resource that matches the skill you need. You do not need to complete several full courses.</p>${u.resources.map(r=>`${external(r.url,r.provider,'source-link')}<p class="small muted">${esc(r.selection)}${r.verification.includes('Candidate')?' · Video candidate; full teaching review is pending.':''}</p>`).join('')}</details>
  <details class="detail-box"><summary>Where it fits in your book</summary><p class="small muted">Kaplan GED Test Prep 2022–2023. These are PDF viewer pages, not printed page numbers. Boundary pages can contain adjacent topics.</p>${u.book.map(b=>`<p class="small"><strong>${esc(b.title)}</strong><br>PDF pages ${b.start}–${b.end}</p>`).join('')}</details></div>`;
@@ -91,7 +106,7 @@ function lessonPage(id,index){
  index=Math.max(0,Math.min(Number.isFinite(index)?index:0,l.steps.length));
  if(index===l.steps.length)return finishPage(l);
  const s=l.steps[index],key=`${id}/${index}`,answer=state.answers[key];
- currentScreen=key;state.last={id,step:index};save();
+ currentScreen=key;rememberLesson(l,index);
  let blockNo=0;const block=(html,cls='')=>`<p data-block="b${blockNo++}"${cls?` class="${cls}"`:''}>${html}</p>`;
  let content='';
  if(s.passage)content+=block(s.passage,'passage');
@@ -106,13 +121,14 @@ function lessonPage(id,index){
 }
 function finishPage(l){
  currentScreen='';
- const next=lessons.find(x=>x.id!==l.id&&!done(x.id));
- return `<div class="narrow"><div class="reading-card"><div class="finish-icon" aria-hidden="true">✓</div><p class="eyebrow">${done(l.id)?'Lesson studied':'Lesson overview'}</p><h1>${esc(l.title)}</h1><p class="completed-summary">${esc(l.description)} Explain the idea in your own words, then try it again another time.</p><p class="muted small">A studied lesson records your progress. It does not predict a GED score.</p><div class="lesson-list">${next?`<a class="primary full" href="#/lesson/${next.id}/0">Next: ${esc(next.title)}</a>`:'<a class="primary full" href="#/pathway">Explore the pathway</a>'}<a class="secondary full" href="#/lesson/${l.id}/0">Review this lesson</a></div><a class="text-link" href="#/home">Return to Learn</a></div><p class="book-ref">Book alignment: Kaplan GED Test Prep 2022–2023, PDF viewer page ${l.book}. This starter lesson teaches the first concept; later skills remain in the unit plan.</p></div>`;
+ const subject=subjectFlow.subject(l.unit[0]),next=nextLesson(subject.id,l.id);
+ state.selectedSubject=subject.id;save();
+ return `<div class="narrow"><div class="reading-card"><div class="finish-icon" aria-hidden="true">✓</div><p class="eyebrow">${done(l.id)?'Lesson studied':'Lesson overview'}</p><h1>${esc(l.title)}</h1><p class="completed-summary">${esc(l.description)} Explain the idea in your own words, then try it again another time.</p><p class="muted small">A studied lesson records your progress. It does not predict a GED score.</p><div class="lesson-list">${next?`<a class="primary full" href="#/lesson/${next.id}/0">Next: ${esc(next.title)}</a>`:`<a class="primary full" href="#/pathway/${subject.id}">Explore ${esc(subject.name)}</a>`}<a class="secondary full" href="#/lesson/${l.id}/0">Review this lesson</a></div><a class="text-link" href="#/home">Choose another subject</a></div><p class="book-ref">Book alignment: Kaplan GED Test Prep 2022–2023, PDF viewer page ${l.book}. This starter lesson teaches the first concept; later skills remain in the unit plan.</p></div>`;
 }
 function route(){const parts=(location.hash||'#/home').slice(2).split('/');return {page:parts[0],id:parts[1],step:Number.parseInt(parts[2],10)||0};}
 function render(options={}){
  const r=route();currentScreen='';pendingSelection=null;$('#selection-toolbar').hidden=true;
- let html=r.page==='pathway'?pathway():r.page==='resources'?resources():r.page==='unit'?unitPage(r.id):r.page==='lesson'?lessonPage(r.id,r.step):home();
+ let html=r.page==='pathway'?pathway(r.id):r.page==='resources'?resources():r.page==='unit'?unitPage(r.id):r.page==='lesson'?lessonPage(r.id,r.step):home();
  $('#main').innerHTML=html;
  const active=r.page==='resources'?'resources':['pathway','unit'].includes(r.page)?'pathway':'home';
  document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
@@ -124,10 +140,12 @@ function render(options={}){
 }
 $('#main').addEventListener('click',e=>{
  const r=route(),l=lessonById(r.id),key=currentScreen;
+ const subjectButton=e.target.closest('[data-subject]');
+ if(subjectButton&&subjectFlow.subject(subjectButton.dataset.subject)){state.selectedSubject=subjectButton.dataset.subject;save();render({keepScroll:true});$(`[data-subject="${state.selectedSubject}"]`).focus({preventScroll:true});$('.next-card')?.scrollIntoView({block:'nearest',behavior:'auto'});return;}
  const choice=e.target.closest('[data-choice]');
  if(choice&&l){state.answers[key]={selected:Number(choice.dataset.choice),checked:false};save();render({keepScroll:true});$('.choice[aria-pressed="true"]')?.focus({preventScroll:true});return;}
  if(e.target.closest('#check-answer')&&state.answers[key]){state.answers[key].checked=true;save();render({keepScroll:true});const feedback=$('.answer-feedback');feedback?.setAttribute('tabindex','-1');feedback?.focus({preventScroll:true});feedback?.scrollIntoView({block:'nearest',behavior:'auto'});return;}
- if(e.target.closest('#next-step')&&l){if(r.step===l.steps.length-1){if(!done(l.id))state.completed.push(l.id);state.last={id:l.id,step:l.steps.length};save();}go(`#/lesson/${l.id}/${r.step+1}`);return;}
+ if(e.target.closest('#next-step')&&l){if(r.step===l.steps.length-1){if(!done(l.id))state.completed.push(l.id);rememberLesson(l,l.steps.length);}go(`#/lesson/${l.id}/${r.step+1}`);return;}
  if(e.target.closest('#previous-step')&&l){go(r.step>0?`#/lesson/${l.id}/${r.step-1}`:`#/unit/${l.unit}`);return;}
  if(e.target.closest('#stop-highlighting')){highlightMode=false;render({keepScroll:true});return;}
  const b=e.target.closest('[data-block]');
@@ -212,7 +230,10 @@ $('#import-progress').addEventListener('change',async e=>{
   const incoming=clean(JSON.parse(await file.text()));
   state.completed=[...new Set([...state.completed,...incoming.completed])];state.answers={...state.answers,...incoming.answers};
   for(const [key,records] of Object.entries(incoming.highlights)){const existing=state.highlights[key]||[];state.highlights[key]=[...existing.filter(a=>!records.some(b=>a.block===b.block&&a.start<b.end&&b.start<a.end)),...records];}
-  if(incoming.last)state.last=incoming.last;state.settings=incoming.settings;save();render({keepScroll:true});$('#import-result').textContent='Backup imported. Studied lessons were combined with your current progress.';
+  if(incoming.last)state.last=incoming.last;
+  state.lastBySubject={...state.lastBySubject,...incoming.lastBySubject};
+  state.selectedSubject=incoming.selectedSubject??state.selectedSubject;
+  state.settings=incoming.settings;save();render({keepScroll:true});$('#import-result').textContent='Backup imported. Studied lessons and subject bookmarks were combined with your current progress.';
  }catch(err){$('#import-result').textContent=err instanceof SyntaxError?'This file is not a readable GED Pathway backup.':err.message;}
  e.target.value='';
 });

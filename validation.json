@@ -22,5 +22,18 @@
     "Candidate video metadata was verified during synthesis; full instructional review remains pending.",
     "Progress is browser-local; it is not automatically synchronized across devices.",
     "Backup import/export controls are implemented but not yet exercised through a file-picker round trip."
-  ]
+  ],
+  "subject_choice_update": {
+    "checks": [
+      "First visit offers four subjects without a default math lesson",
+      "Language Arts and Math keep independent bookmarks across switching and reload",
+      "Science and Social Studies open their own free classes and subject pathways",
+      "Unfinished Science unit offers Science resources rather than a Math redirect",
+      "Completing Language Arts stays within Language Arts",
+      "390px and 430px layouts inspected without horizontal overflow",
+      "Existing progress migration and same-subject navigation regression checks passed",
+      "No console errors in tested flows"
+    ],
+    "automated_command": "node subject-checks.mjs"
+  }
 }
