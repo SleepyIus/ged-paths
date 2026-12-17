@@ -93,7 +93,8 @@ const resourceIndex=read('RESOURCES.md');
 const allLinks=new Set(),allVideos=new Set(),mediaBySubject={};
 const metadata=new Map(resourceList.youtube.map(v=>[v.id,v]));
 const asText=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll("'","&#39;");
-let supplements=0;
+let supplements=0,companions=0;
+const pairedBySubject={M:0,R:0,S:0,T:0};
 const oldApp={window:{}};
 vm.runInNewContext(data.replace(/^window\.GED_MEDIA=.*$/m,''),oldApp);
 assert(!oldApp.window.GED_MEDIA);
@@ -103,7 +104,15 @@ for(const [i,l] of lessons.entries()){
  const before=l.steps.map(({support,...step})=>step);
  assert.equal(JSON.stringify(before),JSON.stringify(old.steps),'Preserve all legacy steps and text '+l.id);
  const extras=l.steps.flatMap(s=>[s.resource,s.support].filter(Boolean));
- assert.equal(extras.filter(r=>r.videoId).length,1,l.id+' must have one video');
+ assert.equal(extras.filter(r=>r.videoId).length,1,l.id+' must have one main video');
+ if(l.companion){
+  const clip=l.companion;
+  assert(clip.videoId&&nonempty(clip.focus)&&clip.example.length===2&&clip.example.every(nonempty),l.id);
+  assert([undefined,true].includes(clip.first));
+  extras.push(clip);
+  companions++;
+  pairedBySubject[l.unit[0]]++;
+ }
  assert(extras.some(r=>!r.videoId&&!['Essential Education'].includes(r.provider)&&!r.provider.startsWith('labvfff')),l.id+' needs free practice');
  const stats=mediaBySubject[l.unit[0]]??={videos:0,other:0};
  for(const r of extras){
@@ -117,13 +126,25 @@ for(const [i,l] of lessons.entries()){
   assert(!allVideos.has(r.videoId));
   assert(/^[a-zA-Z0-9_-]{11}$/.test(r.videoId));
   allVideos.add(r.videoId);
-  assert.equal(new URL(r.url).searchParams.get('v'),r.videoId);
+  const params=new URL(r.url).searchParams;
+  assert.equal(params.get('v'),r.videoId);
+  assert.equal(params.get('t'),r.start?r.start+'s':null);
+  if(r.start!=null)assert(Number.isInteger(r.start)&&r.start>0);
+  if(r.end!=null)assert(Number.isInteger(r.end)&&r.end>(r.start||0));
   assert.equal(metadata.get(r.videoId)?.title,r.sourceTitle);
   assert.equal(metadata.get(r.videoId)?.creator,r.provider);
  }
 }
-assert.equal(allVideos.size,209);
-assert.equal(allLinks.size,424);
+assert.equal(companions,55);
+assert.deepEqual(pairedBySubject,{M:15,R:9,S:11,T:20});
+assert.equal(allVideos.size,264);
+assert.equal(allLinks.size,479);
+assert.equal(lessons.find(l=>l.id==='guided-r10').steps[0].support.videoId,'J_LSXzgePRY');
+assert.equal(lessons.find(l=>l.id==='k-t-c03-l01').steps[0].support.videoId,'Ca_kI948JUA');
+assert(html.includes('https://www.epa.gov/ozone-layer-protection/frequently-asked-questions-about-ozone-layer'));
+for(const retired of ['wWKTy1NlxZE','dgr2eeW9rOA','frequently-asked-questions-about-the-ozone-layer']){
+ assert(!html.includes(retired)&&!resourceIndex.includes(retired));
+}
 assert.deepEqual([...allLinks].sort(),resourceList.sources);
 assert.equal(allVideos.size,metadata.size);
 assert.equal(JSON.stringify(app.GED_MEDIA),JSON.stringify(JSON.parse(read('data/lesson-media.json'))));
@@ -148,6 +169,22 @@ for(const [code,total] of Object.entries(expected)){
    assert(app.screen.includes('id="next-step"'));
    assert(!app.screen.includes('class="course-index"'));
    assert(!app.screen.includes('class="key-answer"'));
+   if(l.companion&&(s.support?.videoId||s.resource?.videoId)){
+    const companion=l.companion,primary=s.support||s.resource;
+    const [first,last]=companion.first?[companion,primary]:[primary,companion];
+    assert(!app.screen.includes('<iframe'));
+    assert.equal((app.screen.match(/data-switch-clip=/g)||[]).length,2);
+    assert.equal((app.screen.match(/class="video-part"/g)||[]).length,2);
+    assert.equal((app.screen.match(/class="clip-example"/g)||[]).length,1);
+    for(const v of [first,last]){
+     assert(app.screen.includes(asText(v.task)));
+     assert(app.screen.includes('href="'+asText(v.url)+'"'));
+    }
+    assert(app.screen.indexOf(asText(first.url))<app.screen.indexOf(asText(last.url)));
+    for(const text of companion.example)assert(app.screen.includes(asText(text)));
+    const blocks=Array.from(app.screen.matchAll(/data-block="(b\d+)"/g),m=>m[1]);
+    assert.equal(new Set(blocks).size,blocks.length);
+   }
    if(s.support){
     supplements++;
     assert.equal(s.kind,'learn');
@@ -201,7 +238,7 @@ for(const [code,total] of Object.entries(expected)){
 assert.equal(keys,209);
 assert.equal(activities,100);
 assert.equal(supplements,324);
-assert.equal(supplements+activities,allLinks.size);
+assert.equal(supplements+activities+companions,allLinks.size);
 console.log(JSON.stringify({mediaBySubject,uniqueVideos:allVideos.size,uniqueOtherLinks:allLinks.size-allVideos.size,unchangedLessonSteps:true}));
 assert.equal(questions,445);
 assert.equal(app.saved.completed.length,209);

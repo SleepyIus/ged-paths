@@ -34,7 +34,7 @@
    if(i<0)i=steps.map(s=>s.kind).lastIndexOf('learn');
    steps[i]={...steps[i],support:media.practice};
   }
-  return {...l,steps};
+  return {...l,steps,companion:media.companion};
  }
  window.GED_LESSONS=window.GED_UNITS.flatMap(u=>[
   ...starters.filter(l=>l.unit===u.id),

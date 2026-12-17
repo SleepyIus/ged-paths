@@ -153,6 +153,18 @@
       "sourceTitle": "Checking ordered pair solutions to equations example 1 | Algebra I | Khan Academy",
       "url": "https://www.youtube.com/watch?v=qk69pR91R00",
       "task": "Substitute both coordinates into the equation. In a system, repeat this check for the other equation."
+    },
+    "companion": {
+      "videoId": "SkMNREAMNvc",
+      "provider": "Khan Academy",
+      "sourceTitle": "Checking solutions to systems of equations example | Algebra I | Khan Academy",
+      "url": "https://www.youtube.com/watch?v=SkMNREAMNvc",
+      "task": "Follow one pair through the two equations. Watch what happens when only the first check passes.",
+      "focus": "Check both equations",
+      "example": [
+        "Test (5, 2) in x + y = 7 and x − y = 3. Both checks pass because 5 + 2 = 7 and 5 − 2 = 3.",
+        "The pair (4, 3) also adds to 7. But 4 − 3 = 1, so this pair fails the second check."
+      ]
     }
   },
   "guided-r02": {
@@ -229,11 +241,13 @@
   },
   "guided-r10": {
     "video": {
-      "videoId": "dgr2eeW9rOA",
-      "provider": "Test Prep Champions",
-      "sourceTitle": "How to Setup Your GED RLA Essay for the Extended Response Section [Fast Lesson]",
-      "url": "https://www.youtube.com/watch?v=dgr2eeW9rOA",
-      "task": "Notice where the response states which argument is stronger and how the writer supports that judgment."
+      "videoId": "J_LSXzgePRY",
+      "provider": "ProLiteracy",
+      "sourceTitle": "Video 2, How to Determine Which Position is Best Supported",
+      "url": "https://www.youtube.com/watch?v=J_LSXzgePRY&t=59s",
+      "task": "Look for one specific detail the author gives as evidence. Why would it be stronger than an unsupported opinion?",
+      "start": 59,
+      "end": 119
     }
   },
   "guided-r11": {
@@ -357,6 +371,20 @@
       "title": "Order numbers",
       "url": "https://www.getsummath.com/order",
       "task": "Pick a set of numbers. Rewrite them in matching units and put them in order."
+    },
+    "companion": {
+      "videoId": "jvp0mtr1kFM",
+      "provider": "Khan Academy",
+      "sourceTitle": "Examples rounding to the nearest 10 and 100 | 3rd grade | Khan Academy",
+      "url": "https://www.youtube.com/watch?v=jvp0mtr1kFM&t=58s",
+      "task": "Watch how the tens digit helps you choose between two hundreds.",
+      "start": 58,
+      "end": 111,
+      "focus": "Round to hundreds",
+      "example": [
+        "For 672, the tens digit is 7. That puts 672 past the halfway mark of 650, so it rounds to 700.",
+        "Now take 670 ≤ n < 673. The left end counts, the right end does not. The whole numbers are 670, 671 and 672."
+      ]
     }
   },
   "k-m-c01-l02": {
@@ -372,6 +400,20 @@
       "title": "Subtraction by regrouping",
       "url": "https://www.mathsisfun.com/numbers/subtraction-regrouping.html",
       "task": "Follow one subtraction across a zero. Where does the extra ten come from?"
+    },
+    "companion": {
+      "videoId": "LGqBQrUYua4",
+      "provider": "mathantics",
+      "sourceTitle": "Math Antics - Long Division",
+      "url": "https://www.youtube.com/watch?v=LGqBQrUYua4&t=119s",
+      "task": "Look for the leftover amount. See how it joins the next digit when you bring it down.",
+      "start": 119,
+      "end": 303,
+      "focus": "Divide with a remainder",
+      "example": [
+        "To subtract 28 from 53, trade one ten for 10 ones. Now 13 − 8 = 5 ones and 4 − 2 = 2 tens. You have 25.",
+        "Pack 25 into groups of 4. Six groups use 24, leaving 1. Check by multiplying back and adding the remainder. 6 × 4 + 1 = 25."
+      ]
     }
   },
   "k-m-c01-l04": {
@@ -390,6 +432,20 @@
       "sourceTitle": "GED Math: Rate Word Problems",
       "url": "https://www.youtube.com/watch?v=h57XJeq5hLE",
       "task": "Name the two units in the rate. How does the total change if you travel twice as far?"
+    },
+    "companion": {
+      "videoId": "dHVK7IeLGT8",
+      "provider": "corbettmaths",
+      "sourceTitle": "Speed, Distance, Time - Corbettmaths",
+      "url": "https://www.youtube.com/watch?v=dHVK7IeLGT8&t=139s",
+      "task": "Notice why the teacher multiplies miles per hour by hours.",
+      "start": 139,
+      "end": 164,
+      "focus": "Find distance from speed",
+      "example": [
+        "A van averages 36 miles per hour for 1 hour 30 minutes. Half an hour is 0.5 hour, so the trip takes 1.5 hours.",
+        "36 × 1.5 = 54 miles. At 20 cents a mile, that trip costs 54 × $0.20 = $10.80."
+      ]
     }
   },
   "k-m-c01-l03": {
@@ -414,6 +470,18 @@
       "title": "Practice entering fractions",
       "url": "https://gedpilot.com/ged-labs/calculator-practice",
       "task": "Look for the fraction example. Enter it on the practice keypad, then compare with the key sequence. Its layout differs from the TI-30XS."
+    },
+    "companion": {
+      "videoId": "iY7Gq5CBQnw",
+      "provider": "Light & Salt Learning",
+      "sourceTitle": "GED Math: Mixed Numbers in the GED Calculator (0.6, #18-20)",
+      "url": "https://www.youtube.com/watch?v=iY7Gq5CBQnw",
+      "task": "Watch the calculator display change from a mixed number to a decimal with the same value.",
+      "focus": "Switch between fractions and decimals",
+      "example": [
+        "Try 2 1/4 + 0.5. In MathPrint mode, enter 2, then press 2nd and the n/d key for the mixed number. Enter 1, down arrow, 4. Move right to leave the fraction.",
+        "Press +, 0, the decimal point, 5, then Enter. The total is 2.75, which is also 11/4 or 2 3/4. Check by adding 2.25 and 0.5."
+      ]
     }
   },
   "k-m-c02-l03": {
@@ -429,6 +497,20 @@
       "title": "Parts of a whole",
       "url": "https://www.mathsisfun.com/fractions.html",
       "task": "Choose one picture. Count the total equal parts and the shaded parts, then name the fraction."
+    },
+    "companion": {
+      "videoId": "qk2oP6FZ6HA",
+      "provider": "mathantics",
+      "sourceTitle": "Math Antics - Mixed Numbers",
+      "url": "https://www.youtube.com/watch?v=qk2oP6FZ6HA&t=620s",
+      "task": "Listen for the two jobs of the quotient and the remainder.",
+      "start": 620,
+      "end": 711,
+      "focus": "Turn a fraction into a mixed number",
+      "example": [
+        "For 17/5, divide 17 by 5. Three full groups use 15, with 2 fifths left. That gives 3 2/5.",
+        "Reverse it by counting fifths. Three wholes give 15 fifths. Add 2 more to get 17/5."
+      ]
     }
   },
   "k-m-c02-l04": {
@@ -452,6 +534,20 @@
       "title": "Decimal place value",
       "url": "https://www.mathsisfun.com/decimals.html",
       "task": "Read one decimal aloud and explain how much each digit is worth."
+    },
+    "companion": {
+      "videoId": "IcmAxkEImtI",
+      "provider": "Khan Academy",
+      "sourceTitle": "Rounding to the nearest tenth and hundredth",
+      "url": "https://www.youtube.com/watch?v=IcmAxkEImtI&t=89s",
+      "task": "Find the hundredths place first. Which digit decides whether to round it up?",
+      "start": 89,
+      "end": 175,
+      "focus": "Round a decimal",
+      "example": [
+        "Round 3.478 to hundredths. The 7 is in the hundredths place. Look one digit farther right. The 8 means round up to 3.48.",
+        "If the number were 3.471, the 1 would leave the 7 alone. The rounded value would be 3.47."
+      ]
     }
   },
   "k-m-c02-l02": {
@@ -482,6 +578,20 @@
       "title": "Fractions as decimals",
       "url": "https://www.mathsisfun.com/converting-fractions-decimals.html",
       "task": "Turn a fraction into a decimal by division and check your result against the example."
+    },
+    "companion": {
+      "videoId": "qesj2jpktaE",
+      "provider": "Math with Mr. J",
+      "sourceTitle": "Converting Decimals to Fractions (Tenths, Hundredths, and Thousandths)",
+      "url": "https://www.youtube.com/watch?v=qesj2jpktaE&t=76s",
+      "task": "Use the last decimal place to decide whether the denominator is 10, 100 or 1,000.",
+      "start": 76,
+      "end": 112,
+      "focus": "Write a decimal as a fraction",
+      "example": [
+        "The 5 in 0.45 is in the hundredths place. Read the number as 45 hundredths and write 45/100.",
+        "Divide both parts by 5 to get 9/20. Divide 9 by 20 to check that it equals 0.45."
+      ]
     }
   },
   "k-m-c02-l06": {
@@ -497,6 +607,18 @@
       "title": "Match points on a number line",
       "url": "https://www.mathsisfun.com/numbers/decimal-percent-fraction-line.html",
       "task": "Find one half. Read the decimal and percent at the same position."
+    },
+    "companion": {
+      "videoId": "uC09taczvOo",
+      "provider": "Khan Academy",
+      "sourceTitle": "Decimals and fractions on a number line | Decimals | Pre-Algebra | Khan Academy",
+      "url": "https://www.youtube.com/watch?v=uC09taczvOo",
+      "task": "See how a single mark can carry a fraction label and a decimal label.",
+      "focus": "Put both forms on one line",
+      "example": [
+        "Divide the distance from 2 to 3 into four equal steps. Each step is 1/4, or 0.25.",
+        "The first mark after 2 is both 2 1/4 and 2.25. Two more steps bring you to 2 3/4, or 2.75."
+      ]
     }
   },
   "k-m-c05-l01": {
@@ -647,6 +769,37 @@
       "sourceTitle": "Reading pictographs | Applying mathematical reasoning | Pre-Algebra | Khan Academy",
       "url": "https://www.youtube.com/watch?v=qrVvpYt3Vl0",
       "task": "Check the key first. How many items does one symbol represent?"
+    },
+    "companion": {
+      "videoId": "MarqSlyz-lU",
+      "provider": "Khan Academy",
+      "sourceTitle": "Interpreting two-way tables | Data and modeling | 8th grade | Khan Academy",
+      "url": "https://www.youtube.com/watch?v=MarqSlyz-lU",
+      "task": "Pick a column heading, then follow it down to the row you need. Check what the numbers measure.",
+      "focus": "Read a row and a column",
+      "example": [
+        "A bus table lists Monday and Tuesday across the top. The South row shows 12 and 16. Follow the South row to the Tuesday column. The entry is 16 riders.",
+        "If each bus picture stands for 4 riders, those 16 riders would take 16 ÷ 4 = 4 pictures."
+      ],
+      "table": {
+        "headers": [
+          "Route",
+          "Mon",
+          "Tue"
+        ],
+        "rows": [
+          [
+            "North",
+            "8",
+            "20"
+          ],
+          [
+            "South",
+            "12",
+            "16"
+          ]
+        ]
+      }
     }
   },
   "k-m-c04-l02": {
@@ -779,6 +932,20 @@
       "sourceTitle": "GED Math – Algebraic Statements!",
       "url": "https://www.youtube.com/watch?v=mNN2yIQ3DGI",
       "task": "Listen for the words that tell you which quantity comes first in a subtraction."
+    },
+    "companion": {
+      "videoId": "zvaxUJOv6jM",
+      "provider": "Math with Mr. J",
+      "sourceTitle": "GCF and LCM Explained | Greatest Common Factor & Least Common Multiple | Math with Mr. J",
+      "url": "https://www.youtube.com/watch?v=zvaxUJOv6jM&t=265s",
+      "task": "Notice which whole numbers divide both amounts evenly. Pick the largest one.",
+      "start": 265,
+      "end": 318,
+      "focus": "Find a common factor",
+      "example": [
+        "Simplify 3x + 2x to 5x by counting how many copies of x you have. Keep unlike terms separate.",
+        "For 8 and 12, the largest shared factor is 4. It makes 4 equal sets of 2 and 3. For the first shared multiple, list 8, 16, 24 and 12, 24. Both lists reach 24."
+      ]
     }
   },
   "k-m-c05-l07": {
@@ -911,6 +1078,19 @@
       "sourceTitle": "Graph Lines EASILY for GED!",
       "url": "https://www.youtube.com/watch?v=-BIvtKImUH8",
       "task": "Find two points that belong to the line. Check that each pair satisfies the equation."
+    },
+    "companion": {
+      "videoId": "640cW72kYRo",
+      "provider": "GoTutor Math",
+      "sourceTitle": "How to Determine Whether an Ordered Pair is a Solution to a Linear Equation in Two Variables",
+      "url": "https://www.youtube.com/watch?v=640cW72kYRo",
+      "task": "Replace x and y with the two coordinates. Check whether both sides give the same number.",
+      "end": 106,
+      "focus": "Test a point on a line",
+      "example": [
+        "For y = 3x − 2, try (2, 4). The right side gives 3 × 2 − 2 = 4, which matches y.",
+        "Now try (3, 7). The right side gives 9 − 2 = 7. Both points fit, so you can draw the line through them."
+      ]
     }
   },
   "k-m-c06-l08": {
@@ -959,6 +1139,38 @@
       "title": "Which relation is a function?",
       "url": "https://www.getsummath.com/determine-functions",
       "task": "Test one relation for repeated inputs and compare their outputs."
+    },
+    "companion": {
+      "videoId": "Y9oW96dhzg0",
+      "provider": "Khan Academy",
+      "sourceTitle": "Input & output tables: identifying the rule | 4th grade math (TX TEKS) | Khan Academy",
+      "url": "https://www.youtube.com/watch?v=Y9oW96dhzg0",
+      "task": "Check the proposed rule against every row before you accept it.",
+      "focus": "Find the input rule",
+      "example": [
+        "The inputs 1, 2, 3 give outputs 6, 10, 14. Each step adds 4. Try multiplying the input by 4, then adding 2.",
+        "Check all three. The results are 4 + 2, 8 + 2 and 12 + 2. Under this rule, input 4 gives 18."
+      ],
+      "table": {
+        "headers": [
+          "Input",
+          "Output"
+        ],
+        "rows": [
+          [
+            "1",
+            "6"
+          ],
+          [
+            "2",
+            "10"
+          ],
+          [
+            "3",
+            "14"
+          ]
+        ]
+      }
     }
   },
   "k-m-c06-l12": {
@@ -983,6 +1195,40 @@
       "title": "Evaluate a function",
       "url": "https://www.mathsisfun.com/algebra/functions-evaluating.html",
       "task": "Choose a function. Substitute one input and compare your output with the example."
+    },
+    "companion": {
+      "videoId": "DrEXTC6mIO8",
+      "provider": "The Organic Chemistry Tutor",
+      "sourceTitle": "Functions - Vertical Line Test, Ordered Pairs, Tables, Domain and Range",
+      "url": "https://www.youtube.com/watch?v=DrEXTC6mIO8&t=280s",
+      "task": "Separate the input coordinates from the output coordinates. Each list has its own name.",
+      "start": 280,
+      "end": 338,
+      "focus": "Find the domain and range",
+      "example": [
+        "For f(x) = 6/(x − 2), an input of 2 would make the denominator zero. Exclude it because division by zero is undefined.",
+        "For inputs 3, 4 and 5 the outputs are 6, 3 and 2. The range for these three rows is {2, 3, 6}."
+      ],
+      "table": {
+        "headers": [
+          "Input x",
+          "Output f(x)"
+        ],
+        "rows": [
+          [
+            "3",
+            "6"
+          ],
+          [
+            "4",
+            "3"
+          ],
+          [
+            "5",
+            "2"
+          ]
+        ]
+      }
     }
   },
   "k-m-c06-l04": {
@@ -1052,6 +1298,20 @@
       "title": "Area and perimeter",
       "url": "https://www.gedmathcrashcourse.com/ged-math-crash-course/3-ged-geometry/area-and-perimeter-by-definition",
       "task": "Compare counting units around an edge with counting squares inside it."
+    },
+    "companion": {
+      "videoId": "h_vqf9rCGco",
+      "provider": "New Minds Learning Center",
+      "sourceTitle": "Best Perimeter of Irregular Shapes With Missing Sides",
+      "url": "https://www.youtube.com/watch?v=h_vqf9rCGco&t=290s",
+      "task": "Trace the boundary once and add each side as you pass it.",
+      "start": 290,
+      "end": 340,
+      "focus": "Measure the outside edge",
+      "example": [
+        "A rectangular rug is 5 feet long and 3 feet wide. To edge it with trim, add 5 + 3 + 5 + 3 = 16 feet.",
+        "To cover the floor, multiply 5 × 3 = 15 square feet. The units tell you which quantity you found."
+      ]
     }
   },
   "k-m-c07-l05": {
@@ -1154,6 +1414,18 @@
       "title": "Inductive reasoning",
       "url": "https://www.mometrix.com/academy/inductive-and-deductive-reasoning/",
       "task": "Find one general rule drawn from examples. Think of a possible exception."
+    },
+    "companion": {
+      "videoId": "_su9SQ5GbnU",
+      "provider": "The Magic Of Math",
+      "sourceTitle": "Bias & Randomness in a Sample Population | Grade 7 Math | 7.SP.A.1 💚💙",
+      "url": "https://www.youtube.com/watch?v=_su9SQ5GbnU",
+      "task": "Compare the samples of gas stations. Which group best represents the entire state?",
+      "focus": "Check who was included",
+      "example": [
+        "Three people at the early bus stop say buses should run earlier. That tells you what those riders want.",
+        "A claim about all riders needs a wider sample. Include different stops and times, then select riders at random."
+      ]
     }
   },
   "k-r-c01-l03": {
@@ -1229,6 +1501,20 @@
       "title": "A writer’s position",
       "url": "https://www.mometrix.com/academy/authors-position/",
       "task": "Find one adjective that reveals the writer’s view. Try its opposite."
+    },
+    "companion": {
+      "videoId": "Hkx0nieiuuI",
+      "provider": "Chorus Educational K-12 Content",
+      "sourceTitle": "Identifying an Author's Point of View or Purpose in Texts",
+      "url": "https://www.youtube.com/watch?v=Hkx0nieiuuI&t=68s",
+      "task": "Listen for the words that reveal how the author feels about logging.",
+      "start": 68,
+      "end": 96,
+      "focus": "Find the writer’s position",
+      "example": [
+        "“The council wisely kept the old trees.” The word “wisely” expresses approval. The writer supports the decision.",
+        "Change “wisely” to “stubbornly” and the writer sounds critical. The council took the same action in both sentences."
+      ]
     }
   },
   "k-r-c01-l09": {
@@ -1306,13 +1592,28 @@
       "provider": "Mometrix Academy",
       "sourceTitle": "Argumentative Writing",
       "url": "https://www.youtube.com/watch?v=yA5yIXCX4iA",
-      "task": "Listen for the opposing claim and how the writer answers it."
+      "task": "After comparing both sides, notice how a writer can acknowledge and answer an objection."
     },
     "practice": {
       "provider": "USAHello",
       "title": "Two arguments about changing the clocks",
       "url": "https://classroom.usahello.org/classes/ged-language-arts/lessons/points-of-view/topics/sample-question/",
       "task": "Compare one detail from each side about energy use. Which one gives stronger support?"
+    },
+    "companion": {
+      "videoId": "r4lFvKNgxNo",
+      "provider": "Ava Blackford",
+      "sourceTitle": "8th Grade-RI 8.9 Analyzing Conflicting Information (iReady)",
+      "url": "https://www.youtube.com/watch?v=r4lFvKNgxNo&t=600s",
+      "task": "Find a feature both reviewers mention. Then identify a judgment they disagree about.",
+      "start": 600,
+      "end": 770,
+      "focus": "Compare two reviews",
+      "example": [
+        "One writer says, “The new bus costs more, but the shorter trip is worth it.” Another says, “The trip is faster, but the higher fare puts it out of reach.”",
+        "Both agree the bus is faster and costs more. They disagree about whether the time saved justifies the price."
+      ],
+      "first": true
     }
   },
   "k-r-c02-l06": {
@@ -1375,13 +1676,28 @@
       "provider": "Mometrix Academy",
       "sourceTitle": "Themes in Literature",
       "url": "https://www.youtube.com/watch?v=-TInpLd3rb8",
-      "task": "Turn a one-word topic into a sentence about life."
+      "task": "Listen for a theme expressed as a full sentence. What does the story suggest about a topic such as love or family?"
     },
     "practice": {
       "provider": "Mometrix Academy",
       "title": "Main ideas in a story",
       "url": "https://www.mometrix.com/academy/main-ideas-in-a-story/",
       "task": "Try the practice passage. State the main event, then suggest a lesson it might teach."
+    },
+    "companion": {
+      "videoId": "MAu3e5GZo4k",
+      "provider": "Khan Academy",
+      "sourceTitle": "Understanding theme | Reading | Khan Academy",
+      "url": "https://www.youtube.com/watch?v=MAu3e5GZo4k&t=37s",
+      "task": "Listen for the idea a reader can take from a story and apply in another situation.",
+      "start": 37,
+      "end": 88,
+      "focus": "State a story’s message",
+      "example": [
+        "A runner slows down to help an injured rival, losing a chance to win. “Kindness” names the topic.",
+        "A full theme could be “Helping someone can matter more than winning.” The runner’s choice supports that message."
+      ],
+      "first": true
     }
   },
   "k-r-c03-l05": {
@@ -1397,6 +1713,20 @@
       "title": "Finding the narrator",
       "url": "https://www.mometrix.com/academy/the-narrator/",
       "task": "Retell one moment using “I” and decide what information the speaker would have to leave out."
+    },
+    "companion": {
+      "videoId": "0yPg251YQbE",
+      "provider": "Teacherdaybooklearning",
+      "sourceTitle": "How to Control Pace with Sentence Length: Short vs Long Sentences | Year 7 Narrative Writing",
+      "url": "https://www.youtube.com/watch?v=0yPg251YQbE&t=177s",
+      "task": "Notice what happens when the writer breaks a chase into short sentences.",
+      "start": 177,
+      "end": 243,
+      "focus": "Hear the pace change",
+      "example": [
+        "Read this slowly. “As the gate creaked open, Jay glanced back and started running.”",
+        "Now read “The gate creaked. Jay looked back. He ran.” The actions come in quick beats. The shorter sentences make the moment feel urgent."
+      ]
     }
   },
   "k-r-c03-l06": {
@@ -1457,6 +1787,20 @@
       "title": "Fixing sentence errors",
       "url": "https://owl.purdue.edu/owl_exercises/sentence_structure/sentence_clauses/identifying_independent_and_dependent_clauses_exercise.html",
       "task": "Repair the first comma splice two ways. Try a period, then a joining word after the comma."
+    },
+    "companion": {
+      "videoId": "Fh45mhVsZrU",
+      "provider": "Khan Academy",
+      "sourceTitle": "Run-ons and comma splices | Syntax | Khan Academy",
+      "url": "https://www.youtube.com/watch?v=Fh45mhVsZrU&t=80s",
+      "task": "Watch how a comma can join two complete thoughts incorrectly.",
+      "start": 80,
+      "end": 158,
+      "focus": "Fix a comma splice",
+      "example": [
+        "“The light changed, we crossed.” Each side could stand alone, so a comma by itself leaves a splice.",
+        "Add a joining word to show the result. “The light changed, so we crossed.” A period between the two thoughts also works."
+      ]
     }
   },
   "k-r-c04-l04": {
@@ -1532,6 +1876,21 @@
       "title": "Consistent verb tense",
       "url": "https://owl.purdue.edu/owl_exercises/grammar_exercises/tense_consistency/tense_consistency_exercise_1.html",
       "task": "Read the first three sentences. Decide which tense changes reflect an actual change in time."
+    },
+    "companion": {
+      "videoId": "LkyCYeDdvgI",
+      "provider": "Woodward English",
+      "sourceTitle": "Past Simple Tense in English - Regular and Irregular Verbs Grammar lesson",
+      "url": "https://www.youtube.com/watch?v=LkyCYeDdvgI&t=730s",
+      "task": "Listen for the past form of “go.” Compare it with a regular verb that takes an ending.",
+      "start": 730,
+      "end": 785,
+      "focus": "Form the simple past",
+      "example": [
+        "“Yesterday I walked to the shop and bought milk.” Walk becomes walked by adding -ed. Buy changes to bought.",
+        "Both actions are finished. For an earlier action, use past perfect. “I had bought milk before the shop closed.”"
+      ],
+      "first": true
     }
   },
   "k-r-c08-l03": {
@@ -1607,6 +1966,20 @@
       "title": "Accept or except",
       "url": "https://owl.purdue.edu/owl_exercises/spelling_exercises/accept_except/accept_except_spelling_exercise.html",
       "task": "Try the first three blanks. Decide whether the sentence means to receive something or leave it out."
+    },
+    "companion": {
+      "videoId": "5pfZ3dyG1cg",
+      "provider": "Khan Academy",
+      "sourceTitle": "Affect and effect | Frequently confused words | Usage | Grammar",
+      "url": "https://www.youtube.com/watch?v=5pfZ3dyG1cg&t=17s",
+      "task": "Which word usually names the action, and which usually names the result?",
+      "start": 17,
+      "end": 99,
+      "focus": "Choose affect or effect",
+      "example": [
+        "“Rain may affect the crowd.” Affect means influence. “The effect was a smaller crowd.” Effect names the result.",
+        "“All except Kim accept the offer.” Except leaves Kim out. Accept means agree to take something."
+      ]
     }
   },
   "k-r-c05-l01": {
@@ -1682,6 +2055,19 @@
       "title": "Stated and unstated ideas",
       "url": "https://www.mometrix.com/academy/explicit-and-implicit-information/",
       "task": "Find an implied idea. Say what the reader must assume to accept it."
+    },
+    "companion": {
+      "videoId": "daGnisJRjvw",
+      "provider": "TolentinoTeaching (Resources for English Teachers)",
+      "sourceTitle": "Logic Challenge: Identify the Assumptions",
+      "url": "https://www.youtube.com/watch?v=daGnisJRjvw",
+      "task": "Listen for the missing link between a reason and a conclusion.",
+      "end": 100,
+      "focus": "Find the hidden assumption",
+      "example": [
+        "“The library added chairs, so more people must be reading there.” The writer assumes that people use the new chairs to read.",
+        "The chairs could sit empty. A count of readers before and after the change would test the claim."
+      ]
     }
   },
   "k-r-c06-l03": {
@@ -1819,7 +2205,22 @@
       "provider": "Amoeba Sisters",
       "sourceTitle": "Experimental Design Review [Helpful for Biology Labs]: Before the Bell Biology",
       "url": "https://www.youtube.com/watch?v=_TL8LUxHkTg",
-      "task": "Pick one experiment. Identify the variable being changed, what gets measured and what stays the same."
+      "task": "Now try the experiment on screen. Pause before the explanation and name what changes, what gets measured and what stays the same."
+    },
+    "companion": {
+      "videoId": "3nAETHZTObk",
+      "provider": "Amoeba Sisters",
+      "sourceTitle": "Nature of Science",
+      "url": "https://www.youtube.com/watch?v=3nAETHZTObk&t=44s",
+      "task": "Start with the observation and question. Listen for an explanation an experiment could test.",
+      "start": 44,
+      "end": 85,
+      "focus": "Make a testable prediction",
+      "example": [
+        "A cyclist suspects that extra weight slows a bike. At the same pedaling power, a loaded basket should increase the time needed to climb a hill.",
+        "Time repeated trips with and without the load on the same route, using the same bike and steady effort. Compare the average times. A shorter time with the load would challenge the prediction."
+      ],
+      "first": true
     }
   },
   "k-s-c01-l03": {
@@ -1859,6 +2260,20 @@
       "sourceTitle": "GED Science – Probabilities!",
       "url": "https://www.youtube.com/watch?v=wAOepJvpnj0",
       "task": "Identify what counts as a success and which trials belong in the total."
+    },
+    "companion": {
+      "videoId": "gPLIiEXAE0Q",
+      "provider": "easyMaths",
+      "sourceTitle": "Outliers: how to spot them & choose the best measure of center 🔍 | Mission Data Ep.2",
+      "url": "https://www.youtube.com/watch?v=gPLIiEXAE0Q&t=13s",
+      "task": "Look at how the unusually high age changes the average and the middle value.",
+      "start": 13,
+      "end": 152,
+      "focus": "Compare the mean and median",
+      "example": [
+        "Four readings are 2, 3, 3 and 20. Their sum is 28, so the mean is 28 ÷ 4 = 7. The two middle readings are both 3, so the median is 3.",
+        "The unusually high 20 pulls the mean up. The median is closer to most of the readings."
+      ]
     }
   },
   "k-s-c01-l06": {
@@ -1934,6 +2349,20 @@
       "title": "Body repair and defense",
       "url": "https://askabiologist.asu.edu/explore/when-body-attacked",
       "task": "Read “Invader Alert.” What happens first when a paper cut breaks the skin?"
+    },
+    "companion": {
+      "videoId": "znnp-Ivj2ek",
+      "provider": "TED-Ed",
+      "sourceTitle": "What causes antibiotic resistance? - Kevin Wu",
+      "url": "https://www.youtube.com/watch?v=znnp-Ivj2ek&t=104s",
+      "task": "Watch which bacteria survive exposure and why they can become more common.",
+      "start": 104,
+      "end": 159,
+      "focus": "Understand antibiotic resistance",
+      "example": [
+        "Compare equal-sized groups. In one group, 4 cases among 50 people means 8 per 100. In another, 6 among 150 means 4 per 100. The first rate is higher.",
+        "When an antibiotic kills susceptible bacteria, resistant ones can survive and multiply. A rise in case counts alone cannot establish resistance."
+      ]
     }
   },
   "k-s-c02-l05": {
@@ -2018,6 +2447,20 @@
       "title": "States of matter",
       "url": "https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics_en.html",
       "task": "Open States. Pick one substance and switch between solid and gas. Watch the spacing."
+    },
+    "companion": {
+      "videoId": "nRSJ8w8FrDw",
+      "provider": "Flipping Physics",
+      "sourceTitle": "Weight and Mass are Not the Same",
+      "url": "https://www.youtube.com/watch?v=nRSJ8w8FrDw&t=219s",
+      "task": "Follow the same person from Earth to the Moon. Which measurement changes with gravity?",
+      "start": 219,
+      "end": 255,
+      "focus": "Separate mass from weight",
+      "example": [
+        "Seal 5 g of sugar with 95 g of water. After the sugar dissolves, it is spread through the water. The solution still has a mass of 100 g.",
+        "Take the sealed container to the Moon. Its mass stays the same. Its weight decreases because the Moon pulls on it less strongly."
+      ]
     }
   },
   "k-s-c04-l03": {
@@ -2033,6 +2476,19 @@
       "title": "Chemical equations",
       "url": "https://www.getsummath.com/chemical",
       "task": "Pick one equation and count each element on both sides."
+    },
+    "companion": {
+      "videoId": "eJXL0IrbtqE",
+      "provider": "FuseSchool - Global Education",
+      "sourceTitle": "What Are Endothermic & Exothermic Reactions | Chemistry | FuseSchool",
+      "url": "https://www.youtube.com/watch?v=eJXL0IrbtqE",
+      "task": "Choose the reaction as your starting point. Does energy enter it or leave it?",
+      "end": 77,
+      "focus": "Follow the heat",
+      "example": [
+        "In a sealed container, 12 g of one reactant combines completely with 8 g of another. The products together have a mass of 20 g, even if some are gas.",
+        "If the reaction absorbs heat from nearby water, the water cools. That reaction is endothermic. A reaction that releases heat is exothermic."
+      ]
     }
   },
   "k-s-c04-l04": {
@@ -2048,6 +2504,20 @@
       "title": "Energy Skate Park",
       "url": "https://phet.colorado.edu/sims/html/energy-skate-park-basics/latest/energy-skate-park-basics_en.html",
       "task": "Place the skater high on the track. Where is the skater moving fastest?"
+    },
+    "companion": {
+      "videoId": "BtHLmxvP7o0",
+      "provider": "Flipping Physics",
+      "sourceTitle": "Introduction to Power",
+      "url": "https://www.youtube.com/watch?v=BtHLmxvP7o0&t=133s",
+      "task": "Listen for the time unit that turns a quantity of work into a rate.",
+      "start": 133,
+      "end": 192,
+      "focus": "Calculate power",
+      "example": [
+        "A motor does 240 joules of work in 8 seconds. Power is work divided by time. 240 ÷ 8 = 30 joules per second, or 30 watts.",
+        "Doing that same work in 4 seconds takes 60 watts on average. Half the time requires twice the power."
+      ]
     }
   },
   "k-s-c04-l05": {
@@ -2063,6 +2533,19 @@
       "title": "Forces and motion",
       "url": "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_en.html",
       "task": "Open Net Force. Put equal pullers on each side, then add one more to a side. What changes?"
+    },
+    "companion": {
+      "videoId": "O5G4uHe-qc4",
+      "provider": "Khan Academy",
+      "sourceTitle": "Newton's second law calculations | Physics | Khan Academy",
+      "url": "https://www.youtube.com/watch?v=O5G4uHe-qc4",
+      "task": "Look for the net force after the opposing forces are combined. How does mass enter the equation?",
+      "end": 178,
+      "focus": "Connect force and acceleration",
+      "example": [
+        "A 4 kg cart accelerates east at 3 m/s². Net force equals mass times acceleration. That is 4 × 3 = 12 newtons east.",
+        "Momentum uses velocity instead. At 5 m/s east, the cart has 4 × 5 = 20 kg·m/s east. Double its speed in the same direction and momentum doubles."
+      ]
     }
   },
   "k-s-c04-l06": {
@@ -2078,6 +2561,19 @@
       "title": "Magnets and electromagnets",
       "url": "https://phet.colorado.edu/sims/html/magnets-and-electromagnets/latest/magnets-and-electromagnets_en.html",
       "task": "Open Electromagnet. Reverse the battery voltage and watch the compass needle."
+    },
+    "companion": {
+      "videoId": "LsJ-egSSmj8",
+      "provider": "Save My Exams",
+      "sourceTitle": "The A.C. Generator: GCSE Physics (AQA)",
+      "url": "https://www.youtube.com/watch?v=LsJ-egSSmj8",
+      "task": "Watch the coil turn in the magnetic field. Notice when the current changes direction.",
+      "end": 56,
+      "focus": "See how a generator works",
+      "example": [
+        "Two negative charges repel. A positive and a negative charge attract. An electric current is a flow of charge.",
+        "In a generator, a turbine can turn a coil in a magnetic field. This creates a voltage. With a complete circuit, the current reverses every half turn. Its graph crosses zero repeatedly."
+      ]
     }
   },
   "k-s-c03-l01": {
@@ -2108,6 +2604,20 @@
       "title": "Sources of energy",
       "url": "https://www.eia.gov/kids/what-is-energy/sources-of-energy.php",
       "task": "Find one renewable source and one nonrenewable source. What limits the supply of each?"
+    },
+    "companion": {
+      "videoId": "uKG5pgO3Z9o",
+      "provider": "CSU Spur",
+      "sourceTitle": "Sustainability: What is Reduce, Reuse, Recycle? How can we reduce waste and help the Earth?",
+      "url": "https://www.youtube.com/watch?v=uKG5pgO3Z9o&t=294s",
+      "task": "Look for an object that gets a new job instead of being thrown away.",
+      "start": 294,
+      "end": 336,
+      "focus": "Reuse a material",
+      "example": [
+        "If a well draws 900 liters a day while nature replaces 750, storage falls by 150 liters each day, assuming no other flows.",
+        "Reusing water for a suitable second job can reduce new withdrawals. Reusing a metal shelf also reduces demand for newly mined material."
+      ]
     }
   },
   "k-s-c03-l03": {
@@ -2116,7 +2626,7 @@
       "provider": "UNESCO",
       "sourceTitle": "Weather versus Climate",
       "url": "https://www.youtube.com/watch?v=51bupp7D9vw",
-      "task": "Listen for how time separates weather observations from climate patterns."
+      "task": "Read the two examples on screen. How is a forecast for tomorrow different from a 30-year average?"
     },
     "practice": {
       "provider": "NASA",
@@ -2138,6 +2648,20 @@
       "title": "About the planets",
       "url": "https://science.nasa.gov/solar-system/planets/",
       "task": "Compare the inner and outer planets. What do the four inner planets have in common?"
+    },
+    "companion": {
+      "videoId": "2lSnnH12tJ4",
+      "provider": "Khan Academy",
+      "sourceTitle": "Seasons | Earth and space science | Khan Academy",
+      "url": "https://www.youtube.com/watch?v=2lSnnH12tJ4&t=192s",
+      "task": "Watch the tilt of Earth’s axis. Which half receives more direct sunlight?",
+      "start": 192,
+      "end": 244,
+      "focus": "Explain the seasons",
+      "example": [
+        "When the Northern Hemisphere tilts toward the Sun, it has longer days and more direct sunlight. At the same time, the Southern Hemisphere has winter.",
+        "The Moon has phases for a different reason. Sunlight lights up half the Moon. As it orbits Earth, we see different amounts of that lit half. A crescent shows only a thin slice."
+      ]
     }
   },
   "k-s-c03-l05": {
@@ -2168,6 +2692,20 @@
       "title": "Drawing conclusions",
       "url": "https://www.getsummath.com/sstest",
       "task": "Try one passage question. Point to the detail that supports your answer before you check it."
+    },
+    "companion": {
+      "videoId": "5qMyAqDVgMc",
+      "provider": "History Skills",
+      "sourceTitle": "How to interpret implicit meaning",
+      "url": "https://www.youtube.com/watch?v=5qMyAqDVgMc&t=126s",
+      "task": "Listen for the clues about the general. What judgment does the writer leave for you to infer?",
+      "start": 126,
+      "end": 220,
+      "focus": "Draw a conclusion from a source",
+      "example": [
+        "Imagine a diary from 1910. “The new trolley stops at my door. I can now finish my shift and still reach the evening class.” The main idea is that the trolley changed the writer’s routine.",
+        "It is reasonable to infer that getting to class was harder before. The phrase “can now” is the clue. One diary cannot tell us how every worker traveled."
+      ]
     }
   },
   "k-t-c01-l02": {
@@ -2183,6 +2721,20 @@
       "title": "Words and phrases",
       "url": "https://www.getsummath.com/word",
       "task": "Try the first question. Replace the phrase with your choice and see if the sentence still makes sense."
+    },
+    "companion": {
+      "videoId": "WyfGRbNTVa0",
+      "provider": "Ms. Andy",
+      "sourceTitle": "The 5 Types of Text Structure| Comparing Text Structures| Informational Texts| Reading Grades 3-5",
+      "url": "https://www.youtube.com/watch?v=WyfGRbNTVa0&t=129s",
+      "task": "Use the dates to follow the sequence. Then listen for words that explain why something happened.",
+      "start": 129,
+      "end": 261,
+      "focus": "Separate order from cause",
+      "example": [
+        "A town opened a rail station in 1882. Its market grew in 1884. The dates show what came first.",
+        "A shopkeeper wrote that trains brought more shoppers. That gives a possible reason for growth. Compare visitor counts to test the explanation."
+      ]
     }
   },
   "k-t-c01-l03": {
@@ -2192,6 +2744,20 @@
       "sourceTitle": "GED Social Studies: Look at the Source FIRST",
       "url": "https://www.youtube.com/watch?v=XR78r2FxTJ0",
       "task": "Before reading the passage, ask who created it and what that person might want."
+    },
+    "companion": {
+      "videoId": "95FQZhtpwcs",
+      "provider": "History Skills",
+      "sourceTitle": "How do you know if a historical source is biased?",
+      "url": "https://www.youtube.com/watch?v=95FQZhtpwcs&t=97s",
+      "task": "Look for unusually positive or negative words. What reaction does the writer want?",
+      "start": 97,
+      "end": 209,
+      "focus": "Spot bias in a source",
+      "example": [
+        "A mill owner calls a new factory “a glorious gift to our town.” “Glorious” praises it. The owner has a reason to win public support.",
+        "You can check the opening date in a newspaper. To judge the claim about benefits, look for wages and working hours in other records."
+      ]
     }
   },
   "k-t-c01-l04": {
@@ -2237,15 +2803,30 @@
       "title": "Mean, median and mode",
       "url": "https://www.getsummath.com/meansocial",
       "task": "Choose one set of numbers. Identify which average the question asks for before calculating it."
+    },
+    "companion": {
+      "videoId": "0AC2SF4dLPU",
+      "provider": "colino",
+      "sourceTitle": "Percentage points vs percent: how to find the change",
+      "url": "https://www.youtube.com/watch?v=0AC2SF4dLPU",
+      "task": "Notice when to subtract the two rates and when to divide by the original rate.",
+      "end": 57,
+      "focus": "Compare percentage changes",
+      "example": [
+        "Two equally sized groups have response rates of 20% and 30%. Their average is (20 + 30) ÷ 2 = 25%. For unequal groups, use total responses divided by total people.",
+        "A rise from 20% to 30% is 10 percentage points. Relative to the starting rate, the increase is 10 ÷ 20 = 0.5, or 50%."
+      ]
     }
   },
   "k-t-c03-l01": {
     "video": {
-      "videoId": "wWKTy1NlxZE",
-      "provider": "BBC Bitesize for Teachers",
-      "sourceTitle": "Magna Carta | The Story of Britain | BBC Teach",
-      "url": "https://www.youtube.com/watch?v=wWKTy1NlxZE",
-      "task": "Listen for a decision the king could no longer make entirely on his own."
+      "videoId": "Ca_kI948JUA",
+      "provider": "Tom Richey",
+      "sourceTitle": "Magna Carta, English Bill of Rights, and American Government",
+      "url": "https://www.youtube.com/watch?v=Ca_kI948JUA&t=201s",
+      "task": "Notice how Magna Carta limited the king’s power. When could he need consent to raise money?",
+      "start": 201,
+      "end": 305
     },
     "practice": {
       "provider": "OpenStax",
@@ -2261,6 +2842,19 @@
       "sourceTitle": "Why is the US Constitution so hard to amend? - Peter Paccone",
       "url": "https://www.youtube.com/watch?v=FwREAW4SlVY",
       "task": "Notice the difference between proposing an amendment and ratifying it."
+    },
+    "companion": {
+      "videoId": "EIgoC1w491A",
+      "provider": "Americana Corner",
+      "sourceTitle": "The First Amendment and Freedom to Assemble and Petition",
+      "url": "https://www.youtube.com/watch?v=EIgoC1w491A&t=74s",
+      "task": "Find the example of asking government officials to address a problem.",
+      "start": 74,
+      "focus": "Use the right to petition",
+      "example": [
+        "Neighbors sign a letter asking the city to repair a dangerous crossing. Asking officials to act is an example of the First Amendment right to petition.",
+        "They can also gather peacefully to discuss the crossing. That illustrates freedom of assembly. The city can still disagree with their proposed repair."
+      ]
     }
   },
   "k-t-c03-l03": {
@@ -2276,6 +2870,20 @@
       "title": "Checks and balances",
       "url": "https://bensguide.gpo.gov/j-check-balance",
       "task": "Find the veto example. Which two branches can challenge each other over a bill?"
+    },
+    "companion": {
+      "videoId": "J0gosGXSgsI",
+      "provider": "CrashCourse",
+      "sourceTitle": "Federalism: Crash Course Government and Politics #4",
+      "url": "https://www.youtube.com/watch?v=J0gosGXSgsI&t=38s",
+      "task": "Listen for one federal responsibility and one state responsibility.",
+      "start": 38,
+      "end": 97,
+      "focus": "Sort powers by level",
+      "example": [
+        "The federal government runs the postal service. A state issues driver’s licenses. A city might collect household trash under authority granted by the state.",
+        "Both states and the federal government can collect taxes. That makes taxation a shared power. Asking which level acts is different from asking which branch acts."
+      ]
     }
   },
   "k-t-c03-l04": {
@@ -2291,6 +2899,20 @@
       "title": "Choosing a president",
       "url": "https://openstax.org/books/american-government-3e/pages/12-2-the-presidential-election-process",
       "task": "Read the opening of “Selecting the Candidate.” What does a primary help a party decide?"
+    },
+    "companion": {
+      "videoId": "85NM1-FQrn0",
+      "provider": "Khan Academy",
+      "sourceTitle": "Scientific polling introduction",
+      "url": "https://www.youtube.com/watch?v=85NM1-FQrn0&t=22s",
+      "task": "Compare a random sample with interviews outside a party office. Who might be missed?",
+      "start": 22,
+      "end": 94,
+      "focus": "Spot a biased poll",
+      "example": [
+        "A campaign asks 100 volunteers if they support its candidate. Even if 95 agree, that describes the volunteers. A random sample of voters would better represent the district.",
+        "If one candidate bought 60 ads and another bought 30, the first bought twice as many. Vote totals are needed to see who won."
+      ]
     }
   },
   "k-t-c03-l05": {
@@ -2321,6 +2943,20 @@
       "title": "The Stamp Act",
       "url": "https://openstax.org/books/us-history/pages/5-2-the-stamp-act-and-the-sons-and-daughters-of-liberty",
       "task": "Find one item taxed under the Stamp Act and one reason colonists opposed it."
+    },
+    "companion": {
+      "videoId": "NfFRNgyQebE",
+      "provider": "Khan Academy",
+      "sourceTitle": "The Articles of Confederation | Period 3: 1754-1800 | AP US History | Khan Academy",
+      "url": "https://www.youtube.com/watch?v=NfFRNgyQebE&t=230s",
+      "task": "Listen for the power Congress lacked under the Articles of Confederation.",
+      "start": 230,
+      "end": 275,
+      "focus": "See why Congress struggled to raise money",
+      "example": [
+        "European powers sought trade routes and resources in lands already inhabited by Indigenous peoples. Investors could share the costs and potential profits of a colonial trading venture.",
+        "After independence, Congress under the Articles depended on the states for funds. If states refused to pay, Congress could struggle to pay debts because it could not tax individuals directly."
+      ]
     }
   },
   "k-t-c02-l02": {
@@ -2330,6 +2966,20 @@
       "sourceTitle": "Reconstruction and 1876: Crash Course US History #22",
       "url": "https://www.youtube.com/watch?v=nowsS7pMApI",
       "task": "Identify one political right gained during Reconstruction and one challenge to it."
+    },
+    "companion": {
+      "videoId": "apc4uZetQEE",
+      "provider": "Bill of Rights Institute",
+      "sourceTitle": "Emancipation Proclamation | Primary Source Essentials",
+      "url": "https://www.youtube.com/watch?v=apc4uZetQEE&t=115s",
+      "task": "Listen for why the border states were outside the proclamation’s scope.",
+      "start": 115,
+      "end": 159,
+      "focus": "Identify who the proclamation covered",
+      "example": [
+        "As settlement moved west, admitting a free state or a slave state could change the balance of power in the Senate. That made admission a national dispute.",
+        "The Emancipation Proclamation applied in 1863 to designated areas in rebellion. It excluded loyal slaveholding border states. The Thirteenth Amendment later abolished slavery nationwide, with an exception for punishment after conviction."
+      ]
     }
   },
   "k-t-c02-l03": {
@@ -2360,6 +3010,20 @@
       "title": "The Spanish-American War",
       "url": "https://openstax.org/books/us-history/pages/22-2-the-spanish-american-war-and-overseas-empire",
       "task": "Find “Establishing Peace and Creating an Empire.” Which territory changed hands after the war?"
+    },
+    "companion": {
+      "videoId": "6bMq9Ek6jnA",
+      "provider": "CrashCourse",
+      "sourceTitle": "The New Deal: Crash Course US History #34",
+      "url": "https://www.youtube.com/watch?v=6bMq9Ek6jnA&t=289s",
+      "task": "Find the connection between building public projects and creating jobs.",
+      "start": 289,
+      "end": 337,
+      "focus": "Recognize New Deal public works",
+      "example": [
+        "A 1930s notice recruiting workers to build a public park points to Depression-era job relief. A December 1941 headline about the attack on Pearl Harbor points to U.S. entry into World War II.",
+        "A different clue helps identify a system of government. Banning rival parties and silencing newspapers are signs of authoritarian rule."
+      ]
     }
   },
   "k-t-c02-l05": {
@@ -2369,6 +3033,20 @@
       "sourceTitle": "USA vs USSR Fight! The Cold War: Crash Course World History #39",
       "url": "https://www.youtube.com/watch?v=y9HjvHZfCUI",
       "task": "Notice one way the U.S. and Soviet Union competed for influence after World War II."
+    },
+    "companion": {
+      "videoId": "S64zRnnn4Po",
+      "provider": "CrashCourse",
+      "sourceTitle": "Civil Rights and the 1950s: Crash Course US History #39",
+      "url": "https://www.youtube.com/watch?v=S64zRnnn4Po&t=316s",
+      "task": "Notice how a school case and a bus boycott challenged segregation in different ways.",
+      "start": 316,
+      "end": 572,
+      "focus": "Compare a court ruling and a boycott",
+      "example": [
+        "In Brown v. Board of Education, the Supreme Court ruled that racial segregation in public schools was unconstitutional. Families used the courts to challenge the law.",
+        "In Montgomery, Black residents refused to ride segregated buses. Compare fare revenue before and during the boycott to look for evidence of economic pressure."
+      ]
     }
   },
   "k-t-c04-l01": {
@@ -2384,6 +3062,20 @@
       "title": "Supply and demand",
       "url": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
       "task": "Find the gasoline graph in Figure 3.4. What price makes the two quantities equal?"
+    },
+    "companion": {
+      "videoId": "MVJ5v1DRbYs",
+      "provider": "The Finance Storyteller",
+      "sourceTitle": "Opportunity cost explained",
+      "url": "https://www.youtube.com/watch?v=MVJ5v1DRbYs&t=274s",
+      "task": "Watch what the creator gives up to make one more video.",
+      "start": 274,
+      "end": 332,
+      "focus": "Identify the next best alternative",
+      "example": [
+        "A bakery can use one oven slot for a bread order earning $35 or a cake order earning $50 in profit. Choosing cake means giving up $35. That is the opportunity cost.",
+        "If the bakery sells a case of loaves to a shop for resale, that is wholesale. When the shop sells one loaf to a customer, that is retail."
+      ]
     }
   },
   "k-t-c04-l02": {
@@ -2399,6 +3091,20 @@
       "title": "Economic systems",
       "url": "https://openstax.org/books/principles-economics-3e/pages/1-4-how-to-organize-economies-an-overview-of-economic-systems",
       "task": "Read the first comparison of economies. Who makes production decisions in a command economy?"
+    },
+    "companion": {
+      "videoId": "JW7IQ45_up8",
+      "provider": "Jacob Clifford",
+      "sourceTitle": "Inflation and CPI Practice- Macro 2.4",
+      "url": "https://www.youtube.com/watch?v=JW7IQ45_up8&t=222s",
+      "task": "Follow the same basket of goods from the base year to the comparison year.",
+      "start": 222,
+      "end": 358,
+      "focus": "Calculate a price index",
+      "example": [
+        "A basket cost $80 in the base year and $92 this year. The new index is 92 ÷ 80 × 100 = 115. Prices rose 15% from the base year.",
+        "Rising production and employment across many industries suggest expansion. A market dominated by a few large firms is an oligopoly. These describe the economy’s direction and a market’s structure."
+      ]
     }
   },
   "k-t-c04-l03": {
@@ -2414,6 +3120,20 @@
       "title": "Deficits and debt",
       "url": "https://openstax.org/books/principles-economics-3e/pages/30-3-federal-deficits-and-the-national-debt",
       "task": "Look at Figure 30.7. Use the zero line to find one period with a surplus."
+    },
+    "companion": {
+      "videoId": "otmgFQHbaDo",
+      "provider": "CrashCourse",
+      "sourceTitle": "Fiscal Policy and Stimulus: Crash Course Economics #8",
+      "url": "https://www.youtube.com/watch?v=otmgFQHbaDo&t=168s",
+      "task": "Listen for the two tools the government uses to influence spending across the economy.",
+      "start": 168,
+      "end": 235,
+      "focus": "Recognize fiscal policy",
+      "example": [
+        "Congress can cut taxes or raise public spending to encourage demand. Those decisions are fiscal policy. If spending exceeds revenue for the year, the difference is a deficit.",
+        "A business that advertises an optional fee but charges everyone raises a consumer protection issue. Compare the advertisement with receipts to test that claim."
+      ]
     }
   },
   "k-t-c04-l04": {
@@ -2429,6 +3149,19 @@
       "title": "Unions and wages",
       "url": "https://openstax.org/books/principles-economics-3e/pages/14-3-market-power-on-the-supply-side-of-labor-markets-unions",
       "task": "Read the opening explanation of collective bargaining. Who negotiates, and whose interests do they represent?"
+    },
+    "companion": {
+      "videoId": "T6i5Cd3Mdvg",
+      "provider": "MathHelp.com",
+      "sourceTitle": "Unit Price - MathHelp.com - Pre Algebra Help",
+      "url": "https://www.youtube.com/watch?v=T6i5Cd3Mdvg&t=17s",
+      "task": "Notice why the cost is divided by the number of items.",
+      "start": 17,
+      "focus": "Find a unit price",
+      "example": [
+        "A 10-ounce box costs $3.00. Divide 3 by 10 to get $0.30 per ounce. A 16-ounce box costs $4.00, or $0.25 per ounce.",
+        "The larger box costs $1 more at checkout, yet each ounce costs 5 cents less. Compare the same unit before deciding."
+      ]
     }
   },
   "k-t-c05-l01": {
@@ -2459,6 +3192,20 @@
       "title": "The rise of feudal society",
       "url": "https://openstax.org/books/world-history-volume-1/pages/13-1-the-post-roman-west-in-the-early-middle-ages",
       "task": "Find the section on feudal society. What did a vassal owe a lord in return for land?"
+    },
+    "companion": {
+      "videoId": "0b76jyFUcU8",
+      "provider": "Tom Richey",
+      "sourceTitle": "Feudalism in Medieval Europe (What is Feudalism?)",
+      "url": "https://www.youtube.com/watch?v=0b76jyFUcU8&t=223s",
+      "task": "Listen for what a vassal receives and what the lord expects in return.",
+      "start": 223,
+      "end": 267,
+      "focus": "Connect land and service",
+      "example": [
+        "A lord grants a vassal the use of land. The vassal promises loyalty and military service. Power rests partly on personal ties between local rulers and followers.",
+        "Over time, some monarchs collected taxes and built armies under central control. This reduced their dependence on local lords and helped more unified states develop."
+      ]
     }
   },
   "k-t-c05-l03": {
@@ -2474,6 +3221,20 @@
       "title": "Revolutions and independence",
       "url": "https://openstax.org/books/world-history-volume-2/pages/7-3-revolutions-america-france-and-haiti",
       "task": "Go to “The Haitian Revolution.” What change did people seek beyond independence from France?"
+    },
+    "companion": {
+      "videoId": "5A_o-nU5s2U",
+      "provider": "CrashCourse",
+      "sourceTitle": "Haitian Revolutions: Crash Course World History #30",
+      "url": "https://www.youtube.com/watch?v=5A_o-nU5s2U&t=374s",
+      "task": "Trace how the fight against slavery in the French colony became a struggle for independence.",
+      "start": 374,
+      "end": 515,
+      "focus": "Compare freedom and independence",
+      "example": [
+        "American revolutionaries sought independence from Britain. The French Revolution challenged royal authority and inherited privilege within France.",
+        "In Haiti, enslaved people fought to end slavery. Revolutionaries also fought French rule to secure independence. Freedom from enslavement and independence from a colonial power were distinct goals."
+      ]
     }
   },
   "k-t-c05-l04": {
@@ -2489,6 +3250,20 @@
       "title": "Alliances before World War I",
       "url": "https://openstax.org/books/world-history-volume-2/pages/11-1-alliances-expansion-and-conflict",
       "task": "In “Treaties and Alliances,” find two countries that agreed to support each other. Why did they join forces?"
+    },
+    "companion": {
+      "videoId": "o1IFePaNENQ",
+      "provider": "Khan Academy",
+      "sourceTitle": "Paris Peace Conference and Treaty of Versailles | The 20th century | World history | Khan Academy",
+      "url": "https://www.youtube.com/watch?v=o1IFePaNENQ&t=211s",
+      "task": "Listen for the meaning of reparations. What was Germany required to provide?",
+      "start": 211,
+      "end": 258,
+      "focus": "Understand the peace settlement",
+      "example": [
+        "An armistice stopped the fighting on the Western Front in November 1918. The Treaty of Versailles in 1919 set peace terms for Germany, including reparations for damage.",
+        "In World War II, the United States, Britain and the Soviet Union fought as Allies against Axis powers including Germany, Italy and Japan. The United States and Soviet Union became rivals after the war."
+      ]
     }
   },
   "k-t-c05-l05": {
@@ -2504,6 +3279,20 @@
       "title": "The growth of cities",
       "url": "https://openstax.org/books/introduction-sociology-3e/pages/20-2-urbanization",
       "task": "Read the first paragraph of “The Growth of Cities.” Pick one condition that helps a city develop and explain why."
+    },
+    "companion": {
+      "videoId": "4ddGfpHq-EM",
+      "provider": "U.S. Census Bureau",
+      "sourceTitle": "DATA GEMS: Births, Deaths, Migration - How We Estimate the Population in the United States",
+      "url": "https://www.youtube.com/watch?v=4ddGfpHq-EM&t=20s",
+      "task": "Sort births, deaths and moves into increases and decreases.",
+      "start": 20,
+      "end": 82,
+      "focus": "Calculate population change",
+      "example": [
+        "A town starts with 2,000 people. There are 45 births and 30 deaths, a gain of 15. Then 70 people move in and 90 leave, a loss of 20.",
+        "Combine the changes. 15 − 20 = −5. The new population is 2,000 − 5 = 1,995."
+      ]
     }
   },
   "k-t-c05-l06": {
@@ -2519,6 +3308,36 @@
       "title": "Protecting habitats",
       "url": "https://openstax.org/books/biology-2e/pages/47-4-preserving-biodiversity",
       "task": "Find “Preserve Design.” How might the size of a protected area affect the number of species it supports?"
+    },
+    "companion": {
+      "videoId": "k6jUaaQNY28",
+      "provider": "Khan Academy",
+      "sourceTitle": "Introduction to sustainability| Land and water use| AP Environmental science| Khan Academy",
+      "url": "https://www.youtube.com/watch?v=k6jUaaQNY28&t=252s",
+      "task": "Watch what happens when fish are removed faster than the population can recover.",
+      "start": 252,
+      "end": 332,
+      "focus": "Decide how much to harvest",
+      "example": [
+        "If a forest gains 300 trees and loses 360 to logging, it shrinks by 60 trees. With no other losses, harvesting at most 300 would keep the tree count from falling.",
+        "Two towns share a river. Before approving an upstream dam, compare electricity gains with downstream water needs, fish habitat and flow in dry months."
+      ]
+    }
+  },
+  "guided-s01": {
+    "companion": {
+      "videoId": "J9kCgWAuB0Y",
+      "provider": "BioMan Biology",
+      "sourceTitle": "Variables in Science: Independent, Dependent and Controlled!",
+      "url": "https://www.youtube.com/watch?v=J9kCgWAuB0Y",
+      "task": "In the squid example, separate what the researcher changes, measures and keeps the same.",
+      "end": 121,
+      "focus": "Name all three variables",
+      "example": [
+        "Two groups of seedlings get 4 or 8 hours of light each day. The researcher changes light exposure. This is the independent variable.",
+        "Height after ten days is the measured outcome, or dependent variable. Keep plant type, water, soil and pot size the same. These are controlled variables."
+      ],
+      "first": true
     }
   }
 }

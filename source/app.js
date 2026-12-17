@@ -168,27 +168,57 @@ function bookDetails(l){
  return `<details class="book-details"><summary>${l.sources?'Book pages and sources':'In your Kaplan book'}</summary><p>GED Test Prep 2022–2023 · Chapter ${l.chapter} · Lesson ${l.number}</p><p>${esc(l.title)} · PDF pages ${l.book}–${l.end}</p>${(l.sources||[]).map(source=>external(source.url,source.title,'source-link')).join('')}</details>`;
 }
 // Supplements use the current step so old bookmarks, answers and highlights stay valid.
-function mediaPanel(r,block){
+// The extra clip lives inside the existing step. Keep the original prompt's
+// highlight ID even when we show a new demonstration before the old video.
+function videoOrder(main,extra){
+ return !extra?[main]:extra.first?[extra,main]:[main,extra];
+}
+function videoTime(seconds){
+ return Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
+}
+function videoLesson(main,extra,block,standalone=false){
+ const originalPrompt=block(esc(main.task));
+ const clips=videoOrder(main,extra);
+ const parts=clips.map((clip,i)=>{
+  const timing=clip.end?videoTime(clip.start||0)+'–'+videoTime(clip.end):
+   clip.start?'From '+videoTime(clip.start):'';
+  const heading=clip.focus||clip.sourceTitle;
+  const provider=clip.provider==='mathantics'?'Math Antics':clip.provider;
+  const label=[extra?'Video '+(i+1)+' of 2':'',provider,timing].filter(Boolean).join(' · ');
+  const prompt=clip===main?originalPrompt:`<p data-block="b300">${esc(clip.task)}</p>`;
+  const load=standalone?`<button class="video-load full" data-video="${esc(clip.videoId)}">Load video</button>`:'';
+  const next=extra?.first?'Next video':'Next · '+(extra?.focus||'');
+  const change=extra?`<button type="button" class="clip-change" data-switch-clip="${1-i}">${i?'← First video':esc(next)+' →'}</button>`:'';
+  return `<div class="video-part" data-part="${i}" ${i?'hidden':''}>
+   <p class="clip-label">${esc(label)}</p>
+   <h2 tabindex="-1">${esc(heading)}</h2>${prompt}
+   <div class="video-slot">${load}</div>
+   <div class="clip-actions">${external(clip.url,'Open on YouTube','activity-link')}${change}</div>
+  </div>`;
+ });
+ const example=extra?`<div class="clip-example"><h3>Worked example</h3>${dataTable(extra.table)}
+  ${extra.example.map((line,i)=>`<p data-block="b${301+i}">${esc(line)}</p>`).join('')}</div>`:'';
+ return `<div class="video-lesson">${parts.join('')}${example}</div>`;
+}
+function mediaPanel(r,block,extra){
  if(!r)return '';
  const video=!!r.videoId;
  const icon=video?'<path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/>':'<path d="M12 6q-5-3-10-1v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/>';
  const action=video?'Watch a video':'Try free practice';
- const title=video?r.sourceTitle:r.title;
  const provider=r.provider==='mathantics'?'Math Antics':r.provider;
- const link=video?'Open on YouTube':'Open free activity';
+ const caption=video&&extra?'Two videos and a worked example':provider;
+ const body=video?videoLesson(r,extra,block):`<h2>${esc(r.title)}</h2>${block(esc(r.task))}
+  ${external(r.url,'Open free activity','activity-link')}
+  <p class="small muted">Opens in a new tab. Come back here when you’re ready.</p>`;
  return `<details class="study-extra" data-media="${video?'video':'practice'}">
  <summary><span class="extra-icon"><svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg></span>
- <span>${action}<small>${esc(provider)}</small></span></summary>
- <div class="extra-body">
- <h2>${esc(title)}</h2>${block(esc(r.task))}
- ${video?'<div class="video-slot"></div>':''}
- ${external(r.url,link,'activity-link')}
- ${video?'':'<p class="small muted">Opens in a new tab. Come back here when you’re ready.</p>'}
- </div></details>`;
+ <span>${action}<small>${esc(caption)}</small></span></summary>
+ <div class="extra-body">${body}</div></details>`;
 }
 function loadVideo(slot,resource){
  const frame=document.createElement('iframe');
- frame.src='https://www.youtube-nocookie.com/embed/'+resource.videoId+'?playsinline=1&rel=0';
+ frame.src='https://www.youtube-nocookie.com/embed/'+resource.videoId+'?playsinline=1&rel=0'
+  +(resource.start?'&start='+resource.start:'')+(resource.end?'&end='+resource.end:'');
  frame.title=resource.sourceTitle||resource.title;
  frame.allow='accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen';
  frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
@@ -199,16 +229,22 @@ function loadVideo(slot,resource){
 $('#main').addEventListener('toggle',event=>{
  const panel=event.target;
  if(panel.dataset.media!=='video')return;
- const slot=panel.querySelector('.video-slot');
- if(!panel.open){slot.replaceChildren();return;}
- const r=route(),resource=lessonById(r.id)?.steps[r.step]?.support;
- if(r.page==='lesson'&&resource?.videoId)loadVideo(slot,resource);
+ if(!panel.open){panel.querySelectorAll('iframe').forEach(frame=>frame.remove());return;}
+ const r=route(),lesson=lessonById(r.id),main=lesson?.steps[r.step]?.support;
+ if(r.page!=='lesson'||!main?.videoId)return;
+ const part=panel.querySelector('.video-part:not([hidden])');
+ const clip=videoOrder(main,lesson.companion)[Number(part.dataset.part)];
+ loadVideo(part.querySelector('.video-slot'),clip);
 },true);
-function resourceHTML(s,key,block){
+function resourceHTML(s,key,block,extra){
  const r=s.resource,status=state.activities[key];
- let content=`<p class="activity-provider">${esc(r.provider)}</p>${r.sourceTitle?`<p class="small muted">${esc(r.sourceTitle)}</p>`:''}${block(esc(r.task))}`;
- if(r.videoId)content+=`<div class="video-slot"><button class="video-load full" data-video="${esc(r.videoId)}">Load video</button></div>${external(r.url,'Open on YouTube')}`;
- else content+=external(r.url,r.provider.startsWith('labvfff')?'Read the community advice':r.provider==='Essential Education'?'Open the study guide':'Open the free lesson','secondary full activity-open');
+ let content='';
+ if(r.videoId&&extra)content=videoLesson(r,extra,block,true);
+ else{
+  content=`<p class="activity-provider">${esc(r.provider)}</p>${r.sourceTitle?`<p class="small muted">${esc(r.sourceTitle)}</p>`:''}${block(esc(r.task))}`;
+  if(r.videoId)content+=`<div class="video-slot"><button class="video-load full" data-video="${esc(r.videoId)}">Load video</button></div>${external(r.url,'Open on YouTube')}`;
+  else content+=external(r.url,r.provider.startsWith('labvfff')?'Read the community advice':r.provider==='Essential Education'?'Open the study guide':'Open the free lesson','secondary full activity-open');
+ }
  content+=`<div class="callout">${block(esc(r.stop))}</div>`;
  // Keep the existing third highlight block for older lessons.
  if(!r.videoId)content+=block('Opens in a new tab. You can skip this and keep learning here.','small muted');
@@ -241,14 +277,14 @@ function lessonPage(id,index){
  if(s.equation)content+=block(esc(s.equation),'equation');
  if(s.after)content+=block(s.after);
  if(s.callout)content+=`<div class="callout">${block(s.callout)}</div>`;
- if(s.kind==='resource')content+=resourceHTML(s,key,block);
- if(s.support)content+=mediaPanel(s.support,block);
+ if(s.kind==='resource')content+=resourceHTML(s,key,block,l.companion);
+ if(s.support)content+=mediaPanel(s.support,block,l.companion);
  if(s.kind==='quiz')content+=`${block(esc(s.question))}<div class="choice-list" role="group" aria-label="Choose an answer">${s.choices.map((choice,i)=>`<button class="choice" data-choice="${i}" aria-pressed="${answer?.selected===i}"><span class="letter" aria-hidden="true">${String.fromCharCode(65+i)}</span><span>${esc(choice)}</span></button>`).join('')}</div>`;
  const lastQuiz=s.kind==='quiz'&&l.steps[index+1]?.kind!=='quiz';
  const label=lastQuiz?(questions(l).length===1?'Check answer':'Check answers'):s.kind==='resource'&&state.activities[key]!=='done'?'I’ve finished':index===l.steps.length-1?'Finish lesson':'Continue';
  const eyebrow=s.kind==='quiz'?'Try it yourself':s.kind==='resource'?(s.resource.videoId?'Optional video':'Optional activity'):s.example?'See it in action':l.kaplan?(index?l.title:'Chapter '+l.chapter+' · Lesson '+l.number):l.guided?'Introduction':'Foundations';
  return `<div class="reading-shell">${progressHeader(l,index+1)}
- ${highlightMode?'<div class="highlight-hint"><span>Tap a paragraph to highlight it.</span><button id="stop-highlighting">Done</button></div>':''}
+ <div class="highlight-hint" ${highlightMode?'':'hidden'}><span>Tap a paragraph to highlight it.</span><button id="stop-highlighting">Done</button></div>
  <article class="reading-card"><p class="eyebrow">${esc(eyebrow)}</p><h1>${esc(s.title)}</h1><div class="reading-content">${content}</div></article>
  <div class="lesson-actions">${index?`<button class="secondary" id="previous-step">Previous</button>`:''}<button class="primary" id="next-step" ${s.kind==='quiz'&&!answer?'disabled':''}>${label}</button></div>
  ${s.kind==='resource'&&state.activities[key]!=='done'?'<button class="text-link skip-activity" id="skip-activity">Skip for now</button>':''}
@@ -321,9 +357,26 @@ $('#main').addEventListener('click',e=>{
  const r=route(),l=lessonById(r.id),key=currentScreen;
  // A second tap can arrive after the hash changes but before its screen is painted.
  if(r.page==='lesson'&&l&&key!==l.id+'/'+r.step&&e.target.closest('button'))return;
- const video=e.target.closest('[data-video]');
- if(video&&l?.steps[r.step]?.resource?.videoId===video.dataset.video){
-  loadVideo(video.parentElement,l.steps[r.step].resource).focus();return;
+ const video=e.target.closest('[data-video]'),swap=e.target.closest('[data-switch-clip]');
+ if((video||swap)&&r.page==='lesson'&&l){
+  const step=l.steps[r.step],main=step?.support||step?.resource;
+  if(!main?.videoId)return;
+  const clips=videoOrder(main,l.companion);
+  if(swap){
+   const panel=swap.closest('.video-lesson'),idx=Number(swap.dataset.switchClip);
+   const parts=panel.querySelectorAll('.video-part'),next=parts[idx];
+   if(!next||!clips[idx])return;
+   panel.querySelectorAll('iframe').forEach(frame=>frame.remove());
+   parts.forEach(part=>{part.hidden=part!==next;});
+   loadVideo(next.querySelector('.video-slot'),clips[idx]);
+   const heading=next.querySelector('h2');
+   heading.focus({preventScroll:true});
+   next.scrollIntoView({block:'start'});
+  }else{
+   const clip=clips.find(c=>c.videoId===video.dataset.video);
+   if(clip)loadVideo(video.parentElement,clip).focus();
+  }
+  return;
  }
  const choice=e.target.closest('[data-choice]');
  if(choice&&l&&r.page==='lesson'){state.answers[key]={selected:Number(choice.dataset.choice),checked:false};save();render({keepScroll:true});$('.choice[aria-pressed="true"]')?.focus({preventScroll:true});return;}
@@ -353,7 +406,7 @@ $('#main').addEventListener('click',e=>{
   return;
  }
  if(e.target.closest('#previous-step')&&l&&r.page==='lesson'){go('#/lesson/'+l.id+'/'+Math.max(0,r.step-1));return;}
- if(e.target.closest('#stop-highlighting')){highlightMode=false;render({keepScroll:true});return;}
+ if(e.target.closest('#stop-highlighting')){setHighlightMode(false);return;}
  const b=e.target.closest('[data-block]');
  if(highlightMode&&b&&key&&!e.target.closest('button,a')){
   const id=b.dataset.block,text=b.textContent,records=state.highlights[key]||[];
@@ -383,7 +436,7 @@ function selectedEntries(){
  const range=sel.getRangeAt(0);if(!card.contains(range.startContainer)||!card.contains(range.endContainer)||range.toString().length>10000)return [];
  const result=[];
  for(const block of card.querySelectorAll('[data-block]')){
-  if(!range.intersectsNode(block))continue;
+  if(block.closest('[hidden]')||!range.intersectsNode(block))continue;
   let start=0,end=block.textContent.length;
   if(block.contains(range.startContainer)){const before=document.createRange();before.selectNodeContents(block);before.setEnd(range.startContainer,range.startOffset);start=before.toString().length;}
   if(block.contains(range.endContainer)){const before=document.createRange();before.selectNodeContents(block);before.setEnd(range.endContainer,range.endOffset);end=before.toString().length;}
@@ -412,7 +465,15 @@ function syncTools(){
 }
 $('#tools-toggle').addEventListener('click',()=>{syncTools();$('#tools-dialog').showModal();});
 document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>{$('#'+b.dataset.close).close();}));
-$('#highlight-toggle').addEventListener('click',()=>{highlightMode=!highlightMode;render({keepScroll:true});if(highlightMode){$('#tools-dialog').close();notify(currentScreen?'Tap a paragraph to highlight it.':'Open a lesson, then tap a paragraph to highlight.');}});
+// Toggling the highlighter must not replace the player or close a lesson panel.
+function setHighlightMode(active){
+ highlightMode=active;
+ document.body.classList.toggle('highlight-mode',active);
+ const hint=$('#main .highlight-hint');
+ if(hint)hint.hidden=!active;
+ syncTools();
+}
+$('#highlight-toggle').addEventListener('click',()=>{setHighlightMode(!highlightMode);if(highlightMode){$('#tools-dialog').close();notify(currentScreen?'Tap a paragraph to highlight it.':'Open a lesson, then tap a paragraph to highlight.');}});
 $('#guide-toggle').addEventListener('click',()=>{state.settings.guide=!state.settings.guide;save();syncTools();});
 for(const [id,amount] of [['size-up',10],['size-down',-10]])$('#'+id).addEventListener('click',()=>{state.settings.size=Math.max(100,Math.min(130,state.settings.size+amount));save();document.documentElement.style.setProperty('--scale',state.settings.size/100);syncTools();});
 let drag=null;

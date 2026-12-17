@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "edition": "Kaplan GED Test Prep 2022–2023, Caren Van Slyke",
   "bookAlignment": {
     "method": "Compared every numbered lesson in the supplied PDF outline against subject, chapter, lesson number, title and starting PDF page. Compared ranges to the curriculum map. See COVERAGE.md.",
@@ -20,19 +20,30 @@
     "totalQuestions": 445,
     "illustrations": 34,
     "workedExampleTables": 24,
-    "activities": 424,
-    "videoActivities": 209,
+    "activities": 479,
+    "videoActivities": 264,
     "nonVideoActivities": 215,
     "existingStandaloneActivities": 100,
-    "inlinePanels": 324
+    "inlinePanels": 324,
+    "primaryVideos": 209,
+    "companionVideos": 55,
+    "companionExamples": 55,
+    "companionTables": 3,
+    "companionVideosBySubject": {
+      "math": 15,
+      "languageArts": 9,
+      "science": 11,
+      "socialStudies": 20
+    }
   },
   "automated": [
     "Built-in production scripts exercised with an in-memory DOM stub across 1,188 content screens, 209 answer keys and all completion transitions",
     "Verified question sets, answer-key structure, wrong-answer review, blocked empty answers, skipped and completed activities and same-subject links",
     "Verified legacy data, per-subject bookmarks, progress backup round trips, prior completion of all six Social Studies introductions and incomplete review gaps",
     "Standalone index and dist copies match",
-    "Confirmed one distinct video and at least one separate free activity per lesson, unique URLs, intact legacy step contents, matching video metadata and a complete resource index",
-    "Matched all 209 YouTube IDs against public oEmbed titles and creators. Checked course pages and provider outlines. USAHello restricts some direct requests."
+    "Confirmed one main video and at least one free activity per lesson, 55 distinct second videos and examples, unique URLs, start times, original step indices and the generated resource index",
+    "Checked 57 new YouTube IDs against oEmbed titles and creators, public embedding flags and English caption passages. Confirmed both legacy video IDs and the old EPA URL are absent.",
+    "Verified 215 free activity destinations. 175 returned successful responses and all 40 USAHello links were confirmed in a browser. The separate EPA FAQ returned HTTP 200 at its corrected address."
   ],
   "browser": [
     "430 × 932 layout, all four subject entry screens, direct lesson list, subject switching and resume",
@@ -40,10 +51,12 @@
     "390 × 844 layout with 130% text, reading bar and highlight after reload",
     "Math Pythagorean worked example, illustration and Light & Salt step",
     "Played the Minnesota Historical Society source-identification video and the Khan Academy main-ideas video. Confirmed no iframe before opening and removal when closed.",
-    "Checked centered play buttons in 430 and 390 CSS pixel frames at normal browser scaling. Verified the optional Get Sum Math exercise link and transition to question one."
+    "Checked centered play buttons in 430 and 390 CSS pixel frames at normal browser scaling. Verified the optional Get Sum Math exercise link and transition to question one.",
+    "Checked the video controls on all 57 revised lessons at 430 × 932 and 13 examples at 390 × 844 with 130% text and reading bar. These layout tests used a placeholder inside the iframe. Checked switching, stopping, continuing and highlight persistence.",
+    "Separately played embedded ProLiteracy, Tom Richey and History Skills videos on the locally served app."
   ],
   "limits": [
-    "Testing used desktop and phone-sized browser frames. Physical iOS Safari, all 209 videos end to end and the native backup file picker were not tested.",
+    "Checks used phone-sized desktop browser frames. Physical iOS Safari, every third-party exercise, all 264 videos end to end and the native backup file picker were not tested.",
     "Checks establish lesson alignment and behavior. They do not certify every explanation or predict a GED score.",
     "Third-party resource availability may vary. The original Kaplan text, exam forms and full question banks are not redistributed."
   ]

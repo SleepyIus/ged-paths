@@ -105,3 +105,21 @@ main{overflow-wrap:anywhere}
  .extra-body .video-slot{width:calc(100% + 24px);margin-inline:-12px}
 }
 @media print{.study-extra:not([open]){display:none}}
+
+/* A clip switch changes only the player, leaving the lesson step intact. */
+.video-part{scroll-margin-top:12px}
+.video-part h2{margin:0 0 9px;font:650 1em/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:normal}
+.video-part h2:focus{outline:none}
+.reading-content .clip-label{font-size:.875em;color:var(--muted);margin:0 0 6px}
+.clip-actions{display:flex;justify-content:space-between;align-items:center;gap:4px 12px;flex-wrap:wrap}
+.clip-actions .activity-link{min-height:46px;font-size:.9em}
+.clip-actions .clip-change{min-height:46px;padding:6px 12px;border-radius:10px;color:var(--accent-dark);background:var(--tint);font-size:.92em;font-weight:650}
+.clip-actions [data-switch-clip="0"]{background:transparent;padding-inline:0;font-size:.88em;text-decoration:underline}
+.clip-example{margin-top:14px;padding-top:13px;border-top:1px solid var(--line)}
+.clip-example h3{color:var(--accent-dark);font-size:1em;margin-bottom:8px}
+.clip-example .example-table{margin:10px 0}
+@media(max-width:520px){
+ .clip-actions [data-switch-clip="1"]{order:-1;width:100%;margin-top:9px}
+ .clip-actions .activity-link{margin-inline:auto}
+ .clip-example{margin-top:2px}
+}

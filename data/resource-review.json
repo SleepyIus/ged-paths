@@ -1,7 +1,7 @@
 {
-  "checked": "2026-12-16",
-  "method": "Confirmed titles and creators through YouTube oEmbed. Checked activity destinations with provider pages and course outlines. External links require internet access. Playback, availability and third-party account requirements can change. Videos have not been watched end to end.",
-  "scope": "One distinct video per lesson plus free lessons, exercises, simulations and reference activities. Includes foundations and introductions.",
+  "checked": "2026-12-17",
+  "method": "Compared video prompts, teaching and practice with caption passages or on-screen examples. Checked the 55 companion clips and both replacements against English transcripts, YouTube metadata and embedding availability. Verified access to all 215 free destinations. Playback and availability may change. Videos were not watched in full.",
+  "scope": "209 primary videos plus 55 topic-specific companion videos. Each of the 209 lessons still has a free learning activity. Optional companion clips share the existing lesson screen.",
   "youtube": [
     {
       "id": "tDf0k0ZJHa8",
@@ -784,11 +784,6 @@
       "creator": "Get Sum Math"
     },
     {
-      "id": "wWKTy1NlxZE",
-      "title": "Magna Carta | The Story of Britain | BBC Teach",
-      "creator": "BBC Bitesize for Teachers"
-    },
-    {
       "id": "FwREAW4SlVY",
       "title": "Why is the US Constitution so hard to amend? - Peter Paccone",
       "creator": "TED-Ed"
@@ -984,11 +979,6 @@
       "creator": "Tech meets Rhet: English Composition Resources"
     },
     {
-      "id": "dgr2eeW9rOA",
-      "title": "How to Setup Your GED RLA Essay for the Extended Response Section [Fast Lesson]",
-      "creator": "Test Prep Champions"
-    },
-    {
       "id": "lixry5wNok4",
       "title": "The Final Draft: Revising, Editing, Proofreading - What's the Difference?",
       "creator": "Write to the Top"
@@ -1047,6 +1037,291 @@
       "id": "cV4zCTZV7EM",
       "title": "Push and Pull factors as drivers of migration",
       "creator": "Geography Lessons"
+    },
+    {
+      "id": "J_LSXzgePRY",
+      "title": "Video 2, How to Determine Which Position is Best Supported",
+      "creator": "ProLiteracy"
+    },
+    {
+      "id": "Ca_kI948JUA",
+      "title": "Magna Carta, English Bill of Rights, and American Government",
+      "creator": "Tom Richey"
+    },
+    {
+      "id": "jvp0mtr1kFM",
+      "title": "Examples rounding to the nearest 10 and 100 | 3rd grade | Khan Academy",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "LGqBQrUYua4",
+      "title": "Math Antics - Long Division",
+      "creator": "mathantics"
+    },
+    {
+      "id": "dHVK7IeLGT8",
+      "title": "Speed, Distance, Time - Corbettmaths",
+      "creator": "corbettmaths"
+    },
+    {
+      "id": "iY7Gq5CBQnw",
+      "title": "GED Math: Mixed Numbers in the GED Calculator (0.6, #18-20)",
+      "creator": "Light & Salt Learning"
+    },
+    {
+      "id": "qk2oP6FZ6HA",
+      "title": "Math Antics - Mixed Numbers",
+      "creator": "mathantics"
+    },
+    {
+      "id": "IcmAxkEImtI",
+      "title": "Rounding to the nearest tenth and hundredth",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "qesj2jpktaE",
+      "title": "Converting Decimals to Fractions (Tenths, Hundredths, and Thousandths)",
+      "creator": "Math with Mr. J"
+    },
+    {
+      "id": "uC09taczvOo",
+      "title": "Decimals and fractions on a number line | Decimals | Pre-Algebra | Khan Academy",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "MarqSlyz-lU",
+      "title": "Interpreting two-way tables | Data and modeling | 8th grade | Khan Academy",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "zvaxUJOv6jM",
+      "title": "GCF and LCM Explained | Greatest Common Factor & Least Common Multiple | Math with Mr. J",
+      "creator": "Math with Mr. J"
+    },
+    {
+      "id": "640cW72kYRo",
+      "title": "How to Determine Whether an Ordered Pair is a Solution to a Linear Equation in Two Variables",
+      "creator": "GoTutor Math"
+    },
+    {
+      "id": "SkMNREAMNvc",
+      "title": "Checking solutions to systems of equations example | Algebra I | Khan Academy",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "Y9oW96dhzg0",
+      "title": "Input & output tables: identifying the rule | 4th grade math (TX TEKS) | Khan Academy",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "DrEXTC6mIO8",
+      "title": "Functions - Vertical Line Test, Ordered Pairs, Tables, Domain and Range",
+      "creator": "The Organic Chemistry Tutor"
+    },
+    {
+      "id": "h_vqf9rCGco",
+      "title": "Best Perimeter of Irregular Shapes With Missing Sides",
+      "creator": "New Minds Learning Center"
+    },
+    {
+      "id": "_su9SQ5GbnU",
+      "title": "Bias & Randomness in a Sample Population | Grade 7 Math | 7.SP.A.1 💚💙",
+      "creator": "The Magic Of Math"
+    },
+    {
+      "id": "Hkx0nieiuuI",
+      "title": "Identifying an Author's Point of View or Purpose in Texts",
+      "creator": "Chorus Educational K-12 Content"
+    },
+    {
+      "id": "r4lFvKNgxNo",
+      "title": "8th Grade-RI 8.9 Analyzing Conflicting Information (iReady)",
+      "creator": "Ava Blackford"
+    },
+    {
+      "id": "MAu3e5GZo4k",
+      "title": "Understanding theme | Reading | Khan Academy",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "0yPg251YQbE",
+      "title": "How to Control Pace with Sentence Length: Short vs Long Sentences | Year 7 Narrative Writing",
+      "creator": "Teacherdaybooklearning"
+    },
+    {
+      "id": "Fh45mhVsZrU",
+      "title": "Run-ons and comma splices | Syntax | Khan Academy",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "LkyCYeDdvgI",
+      "title": "Past Simple Tense in English - Regular and Irregular Verbs Grammar lesson",
+      "creator": "Woodward English"
+    },
+    {
+      "id": "5pfZ3dyG1cg",
+      "title": "Affect and effect | Frequently confused words | Usage | Grammar",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "daGnisJRjvw",
+      "title": "Logic Challenge: Identify the Assumptions",
+      "creator": "TolentinoTeaching (Resources for English Teachers)"
+    },
+    {
+      "id": "J9kCgWAuB0Y",
+      "title": "Variables in Science: Independent, Dependent and Controlled!",
+      "creator": "BioMan Biology"
+    },
+    {
+      "id": "3nAETHZTObk",
+      "title": "Nature of Science",
+      "creator": "Amoeba Sisters"
+    },
+    {
+      "id": "gPLIiEXAE0Q",
+      "title": "Outliers: how to spot them & choose the best measure of center 🔍 | Mission Data Ep.2",
+      "creator": "easyMaths"
+    },
+    {
+      "id": "znnp-Ivj2ek",
+      "title": "What causes antibiotic resistance? - Kevin Wu",
+      "creator": "TED-Ed"
+    },
+    {
+      "id": "nRSJ8w8FrDw",
+      "title": "Weight and Mass are Not the Same",
+      "creator": "Flipping Physics"
+    },
+    {
+      "id": "eJXL0IrbtqE",
+      "title": "What Are Endothermic & Exothermic Reactions | Chemistry | FuseSchool",
+      "creator": "FuseSchool - Global Education"
+    },
+    {
+      "id": "BtHLmxvP7o0",
+      "title": "Introduction to Power",
+      "creator": "Flipping Physics"
+    },
+    {
+      "id": "O5G4uHe-qc4",
+      "title": "Newton's second law calculations | Physics | Khan Academy",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "LsJ-egSSmj8",
+      "title": "The A.C. Generator: GCSE Physics (AQA)",
+      "creator": "Save My Exams"
+    },
+    {
+      "id": "uKG5pgO3Z9o",
+      "title": "Sustainability: What is Reduce, Reuse, Recycle? How can we reduce waste and help the Earth?",
+      "creator": "CSU Spur"
+    },
+    {
+      "id": "2lSnnH12tJ4",
+      "title": "Seasons | Earth and space science | Khan Academy",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "5qMyAqDVgMc",
+      "title": "How to interpret implicit meaning",
+      "creator": "History Skills"
+    },
+    {
+      "id": "WyfGRbNTVa0",
+      "title": "The 5 Types of Text Structure| Comparing Text Structures| Informational Texts| Reading Grades 3-5",
+      "creator": "Ms. Andy"
+    },
+    {
+      "id": "95FQZhtpwcs",
+      "title": "How do you know if a historical source is biased?",
+      "creator": "History Skills"
+    },
+    {
+      "id": "0AC2SF4dLPU",
+      "title": "Percentage points vs percent: how to find the change",
+      "creator": "colino"
+    },
+    {
+      "id": "EIgoC1w491A",
+      "title": "The First Amendment and Freedom to Assemble and Petition",
+      "creator": "Americana Corner"
+    },
+    {
+      "id": "J0gosGXSgsI",
+      "title": "Federalism: Crash Course Government and Politics #4",
+      "creator": "CrashCourse"
+    },
+    {
+      "id": "85NM1-FQrn0",
+      "title": "Scientific polling introduction",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "NfFRNgyQebE",
+      "title": "The Articles of Confederation | Period 3: 1754-1800 | AP US History | Khan Academy",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "apc4uZetQEE",
+      "title": "Emancipation Proclamation | Primary Source Essentials",
+      "creator": "Bill of Rights Institute"
+    },
+    {
+      "id": "6bMq9Ek6jnA",
+      "title": "The New Deal: Crash Course US History #34",
+      "creator": "CrashCourse"
+    },
+    {
+      "id": "S64zRnnn4Po",
+      "title": "Civil Rights and the 1950s: Crash Course US History #39",
+      "creator": "CrashCourse"
+    },
+    {
+      "id": "MVJ5v1DRbYs",
+      "title": "Opportunity cost explained",
+      "creator": "The Finance Storyteller"
+    },
+    {
+      "id": "JW7IQ45_up8",
+      "title": "Inflation and CPI Practice- Macro 2.4",
+      "creator": "Jacob Clifford"
+    },
+    {
+      "id": "otmgFQHbaDo",
+      "title": "Fiscal Policy and Stimulus: Crash Course Economics #8",
+      "creator": "CrashCourse"
+    },
+    {
+      "id": "T6i5Cd3Mdvg",
+      "title": "Unit Price - MathHelp.com - Pre Algebra Help",
+      "creator": "MathHelp.com"
+    },
+    {
+      "id": "0b76jyFUcU8",
+      "title": "Feudalism in Medieval Europe (What is Feudalism?)",
+      "creator": "Tom Richey"
+    },
+    {
+      "id": "5A_o-nU5s2U",
+      "title": "Haitian Revolutions: Crash Course World History #30",
+      "creator": "CrashCourse"
+    },
+    {
+      "id": "o1IFePaNENQ",
+      "title": "Paris Peace Conference and Treaty of Versailles | The 20th century | World history | Khan Academy",
+      "creator": "Khan Academy"
+    },
+    {
+      "id": "4ddGfpHq-EM",
+      "title": "DATA GEMS: Births, Deaths, Migration - How We Estimate the Population in the United States",
+      "creator": "U.S. Census Bureau"
+    },
+    {
+      "id": "k6jUaaQNY28",
+      "title": "Introduction to sustainability| Land and water use| AP Environmental science| Khan Academy",
+      "creator": "Khan Academy"
     }
   ],
   "sources": [
@@ -1269,33 +1544,46 @@
     "https://www.youtube.com/watch?v=-BIvtKImUH8",
     "https://www.youtube.com/watch?v=-PKNR8-Ywho",
     "https://www.youtube.com/watch?v=-TInpLd3rb8",
+    "https://www.youtube.com/watch?v=0AC2SF4dLPU",
     "https://www.youtube.com/watch?v=0D54pfccNUQ",
     "https://www.youtube.com/watch?v=0JDCViWGn-0",
+    "https://www.youtube.com/watch?v=0b76jyFUcU8&t=223s",
     "https://www.youtube.com/watch?v=0w5-r_5uD1U",
+    "https://www.youtube.com/watch?v=0yPg251YQbE&t=177s",
     "https://www.youtube.com/watch?v=1bj7JVCIDLE",
     "https://www.youtube.com/watch?v=1japCMqy20g",
     "https://www.youtube.com/watch?v=1kUE0BZtTRc",
     "https://www.youtube.com/watch?v=21CR01rlmv4",
     "https://www.youtube.com/watch?v=2R3LxDt173Q",
     "https://www.youtube.com/watch?v=2l2FgUrln1A",
+    "https://www.youtube.com/watch?v=2lSnnH12tJ4&t=192s",
     "https://www.youtube.com/watch?v=3TklZi6MeJ4",
     "https://www.youtube.com/watch?v=3gY6ltdM9ZY",
+    "https://www.youtube.com/watch?v=3nAETHZTObk&t=44s",
     "https://www.youtube.com/watch?v=3ol28jeDrN8",
     "https://www.youtube.com/watch?v=3sUCSGVYzI0",
     "https://www.youtube.com/watch?v=4OpBylwH9DU",
     "https://www.youtube.com/watch?v=4PAPdRHXnnA",
+    "https://www.youtube.com/watch?v=4ddGfpHq-EM&t=20s",
     "https://www.youtube.com/watch?v=4fMipjAnlRk",
     "https://www.youtube.com/watch?v=4iYsevVTC7Q",
     "https://www.youtube.com/watch?v=4swFGRhQoMI",
     "https://www.youtube.com/watch?v=51bupp7D9vw",
     "https://www.youtube.com/watch?v=51rldesu3e8",
+    "https://www.youtube.com/watch?v=5A_o-nU5s2U&t=374s",
     "https://www.youtube.com/watch?v=5nZEUpZX_P0",
+    "https://www.youtube.com/watch?v=5pfZ3dyG1cg&t=17s",
+    "https://www.youtube.com/watch?v=5qMyAqDVgMc&t=126s",
+    "https://www.youtube.com/watch?v=640cW72kYRo",
+    "https://www.youtube.com/watch?v=6bMq9Ek6jnA&t=289s",
     "https://www.youtube.com/watch?v=6gbEdqjOWZw",
     "https://www.youtube.com/watch?v=6wGmngzab_0",
     "https://www.youtube.com/watch?v=7VM9YxmULuo",
     "https://www.youtube.com/watch?v=7ybxIGza95Q",
+    "https://www.youtube.com/watch?v=85NM1-FQrn0&t=22s",
     "https://www.youtube.com/watch?v=8IlzKri08kk",
     "https://www.youtube.com/watch?v=8m6hHRlKwxY",
+    "https://www.youtube.com/watch?v=95FQZhtpwcs&t=97s",
     "https://www.youtube.com/watch?v=9B7Ix2VQEGo",
     "https://www.youtube.com/watch?v=9gYwassETAk",
     "https://www.youtube.com/watch?v=9tokYIl4elA",
@@ -1308,18 +1596,23 @@
     "https://www.youtube.com/watch?v=BGXADTwaTTw",
     "https://www.youtube.com/watch?v=BItpeFXC4vA",
     "https://www.youtube.com/watch?v=BrYy1bgh3Y0",
+    "https://www.youtube.com/watch?v=BtHLmxvP7o0&t=133s",
     "https://www.youtube.com/watch?v=CLWpkv6ccpA",
     "https://www.youtube.com/watch?v=CMiPYHNNg28",
+    "https://www.youtube.com/watch?v=Ca_kI948JUA&t=201s",
     "https://www.youtube.com/watch?v=Cc0pNZO2yEg",
     "https://www.youtube.com/watch?v=Cd2ch4XV84s",
     "https://www.youtube.com/watch?v=D0YUpfLofgQ",
     "https://www.youtube.com/watch?v=DAByyq1ZUsg",
     "https://www.youtube.com/watch?v=DCULTvNNxaE",
     "https://www.youtube.com/watch?v=Da0iYrL_lqE",
+    "https://www.youtube.com/watch?v=DrEXTC6mIO8&t=280s",
+    "https://www.youtube.com/watch?v=EIgoC1w491A&t=74s",
     "https://www.youtube.com/watch?v=EQYQ0ZILJSA",
     "https://www.youtube.com/watch?v=ERraEc0BRtc",
     "https://www.youtube.com/watch?v=Eb6LRemCLe0",
     "https://www.youtube.com/watch?v=FejCBaYg31g",
+    "https://www.youtube.com/watch?v=Fh45mhVsZrU&t=80s",
     "https://www.youtube.com/watch?v=Fu2gUTrd4Ow",
     "https://www.youtube.com/watch?v=FwREAW4SlVY",
     "https://www.youtube.com/watch?v=GK_vRtHJZu4",
@@ -1327,16 +1620,22 @@
     "https://www.youtube.com/watch?v=GskPgmjXYZQ",
     "https://www.youtube.com/watch?v=GvLIEiqxS6s",
     "https://www.youtube.com/watch?v=HReFUuWtJCk",
+    "https://www.youtube.com/watch?v=Hkx0nieiuuI&t=68s",
     "https://www.youtube.com/watch?v=HlUiSBXQHCw",
     "https://www.youtube.com/watch?v=HuFR5XBYLfU",
     "https://www.youtube.com/watch?v=HyNie_PYgsY",
     "https://www.youtube.com/watch?v=I1u3pM9g9o8",
     "https://www.youtube.com/watch?v=IBWi91yzSGY",
     "https://www.youtube.com/watch?v=IawIjqOJBU8",
+    "https://www.youtube.com/watch?v=IcmAxkEImtI&t=89s",
     "https://www.youtube.com/watch?v=Iw0iqXKtQlw",
     "https://www.youtube.com/watch?v=IwW0GJWKH98",
+    "https://www.youtube.com/watch?v=J0gosGXSgsI&t=38s",
     "https://www.youtube.com/watch?v=J5midO3v0Nw",
+    "https://www.youtube.com/watch?v=J9kCgWAuB0Y",
     "https://www.youtube.com/watch?v=JQB_GOuceOs",
+    "https://www.youtube.com/watch?v=JW7IQ45_up8&t=222s",
+    "https://www.youtube.com/watch?v=J_LSXzgePRY&t=59s",
     "https://www.youtube.com/watch?v=JdGA0Fexab8",
     "https://www.youtube.com/watch?v=Je_mjRx4c20",
     "https://www.youtube.com/watch?v=KG6ILNOiMgM",
@@ -1345,10 +1644,18 @@
     "https://www.youtube.com/watch?v=KmqmbUgT76s",
     "https://www.youtube.com/watch?v=KyHXWAp7UGo",
     "https://www.youtube.com/watch?v=KzfWUEJjG18",
+    "https://www.youtube.com/watch?v=LGqBQrUYua4&t=119s",
     "https://www.youtube.com/watch?v=LKSrol0IorY",
+    "https://www.youtube.com/watch?v=LkyCYeDdvgI&t=730s",
+    "https://www.youtube.com/watch?v=LsJ-egSSmj8",
+    "https://www.youtube.com/watch?v=MAu3e5GZo4k&t=37s",
+    "https://www.youtube.com/watch?v=MVJ5v1DRbYs&t=274s",
+    "https://www.youtube.com/watch?v=MarqSlyz-lU",
     "https://www.youtube.com/watch?v=MxA1iSvHATY",
+    "https://www.youtube.com/watch?v=NfFRNgyQebE&t=230s",
     "https://www.youtube.com/watch?v=NnNLYnQCa2Q",
     "https://www.youtube.com/watch?v=NqdyBhBIVTA",
+    "https://www.youtube.com/watch?v=O5G4uHe-qc4",
     "https://www.youtube.com/watch?v=OWr1f7xh54U",
     "https://www.youtube.com/watch?v=OYw_3Kn1h-g",
     "https://www.youtube.com/watch?v=OfROoADzky8",
@@ -1359,9 +1666,12 @@
     "https://www.youtube.com/watch?v=QfsfoFqsFk4",
     "https://www.youtube.com/watch?v=RNxwasijbAo",
     "https://www.youtube.com/watch?v=RXP5FxnKOJM",
+    "https://www.youtube.com/watch?v=S64zRnnn4Po&t=316s",
     "https://www.youtube.com/watch?v=SLPJnS16P7w",
     "https://www.youtube.com/watch?v=S_cd-RWJqzs",
     "https://www.youtube.com/watch?v=SjunMcrXgE0",
+    "https://www.youtube.com/watch?v=SkMNREAMNvc",
+    "https://www.youtube.com/watch?v=T6i5Cd3Mdvg&t=17s",
     "https://www.youtube.com/watch?v=TBukbCw09vg",
     "https://www.youtube.com/watch?v=TRdFMFesVKo",
     "https://www.youtube.com/watch?v=TeiuG81mbII",
@@ -1373,11 +1683,13 @@
     "https://www.youtube.com/watch?v=VxvRTmCD7vE",
     "https://www.youtube.com/watch?v=W9H3gvnN468",
     "https://www.youtube.com/watch?v=Wk0k2FLjM1c",
+    "https://www.youtube.com/watch?v=WyfGRbNTVa0&t=129s",
     "https://www.youtube.com/watch?v=WzQGeCzOTyk",
     "https://www.youtube.com/watch?v=X4guJVzUKUo",
     "https://www.youtube.com/watch?v=XJnIdRXUi7A",
     "https://www.youtube.com/watch?v=XR78r2FxTJ0",
     "https://www.youtube.com/watch?v=XqwscQlvGEw",
+    "https://www.youtube.com/watch?v=Y9oW96dhzg0",
     "https://www.youtube.com/watch?v=YFZzUZLC7Pg",
     "https://www.youtube.com/watch?v=YQbqBJYaTyI",
     "https://www.youtube.com/watch?v=Y_OJIwQZJh8",
@@ -1391,9 +1703,11 @@
     "https://www.youtube.com/watch?v=_6P0JkbAGtc",
     "https://www.youtube.com/watch?v=_TL8LUxHkTg",
     "https://www.youtube.com/watch?v=_rIujmY9RkE",
+    "https://www.youtube.com/watch?v=_su9SQ5GbnU",
     "https://www.youtube.com/watch?v=a4hJCCXOneA",
     "https://www.youtube.com/watch?v=aTmCWLIA0K8",
     "https://www.youtube.com/watch?v=alu6TjRRphY",
+    "https://www.youtube.com/watch?v=apc4uZetQEE&t=115s",
     "https://www.youtube.com/watch?v=b-iQcJQyWw8",
     "https://www.youtube.com/watch?v=b87MxnE-1eg",
     "https://www.youtube.com/watch?v=bNKbb2M4Gso",
@@ -1401,9 +1715,11 @@
     "https://www.youtube.com/watch?v=bsWQ2pYAaYU",
     "https://www.youtube.com/watch?v=cV4zCTZV7EM",
     "https://www.youtube.com/watch?v=dEFh61sLAnw",
-    "https://www.youtube.com/watch?v=dgr2eeW9rOA",
+    "https://www.youtube.com/watch?v=dHVK7IeLGT8&t=139s",
+    "https://www.youtube.com/watch?v=daGnisJRjvw",
     "https://www.youtube.com/watch?v=do_IbHId2Os",
     "https://www.youtube.com/watch?v=eEUvRrhmcxM",
+    "https://www.youtube.com/watch?v=eJXL0IrbtqE",
     "https://www.youtube.com/watch?v=eVW8X_TsBzE",
     "https://www.youtube.com/watch?v=fKnAJCSGSdk",
     "https://www.youtube.com/watch?v=fKrETxp1qEU",
@@ -1412,15 +1728,20 @@
     "https://www.youtube.com/watch?v=fp1L9lFl4NA",
     "https://www.youtube.com/watch?v=fsTD_jqseBA",
     "https://www.youtube.com/watch?v=g9aDizJpd_s",
+    "https://www.youtube.com/watch?v=gPLIiEXAE0Q&t=13s",
     "https://www.youtube.com/watch?v=gZwKwA0Bl5c",
     "https://www.youtube.com/watch?v=h57XJeq5hLE",
     "https://www.youtube.com/watch?v=hNDrZHsCMO0",
+    "https://www.youtube.com/watch?v=h_vqf9rCGco&t=290s",
     "https://www.youtube.com/watch?v=hsOugApDjoU",
     "https://www.youtube.com/watch?v=i0Q4zPR4G7M",
     "https://www.youtube.com/watch?v=iTtUiNSL-aU",
     "https://www.youtube.com/watch?v=iUX8Vu5nOeI",
+    "https://www.youtube.com/watch?v=iY7Gq5CBQnw",
     "https://www.youtube.com/watch?v=j9kIACViG60",
+    "https://www.youtube.com/watch?v=jvp0mtr1kFM&t=58s",
     "https://www.youtube.com/watch?v=k3eG7pZbvgk",
+    "https://www.youtube.com/watch?v=k6jUaaQNY28&t=252s",
     "https://www.youtube.com/watch?v=k_vfm81eYD0",
     "https://www.youtube.com/watch?v=ki4QRbvbxgE",
     "https://www.youtube.com/watch?v=kwh4SD1ToFc",
@@ -1435,11 +1756,14 @@
     "https://www.youtube.com/watch?v=mNN2yIQ3DGI",
     "https://www.youtube.com/watch?v=mWwXmH-n5Bo",
     "https://www.youtube.com/watch?v=nFsQA2Zvy1o",
+    "https://www.youtube.com/watch?v=nRSJ8w8FrDw&t=219s",
     "https://www.youtube.com/watch?v=nowsS7pMApI",
     "https://www.youtube.com/watch?v=nuvYdEnyAJs",
+    "https://www.youtube.com/watch?v=o1IFePaNENQ&t=211s",
     "https://www.youtube.com/watch?v=oEEYMhPY5tY",
     "https://www.youtube.com/watch?v=oNgo9bbDi7Q",
     "https://www.youtube.com/watch?v=otKUrFA-WMM",
+    "https://www.youtube.com/watch?v=otmgFQHbaDo&t=168s",
     "https://www.youtube.com/watch?v=ou68fZHKaf8",
     "https://www.youtube.com/watch?v=oxMtzf3NKAg",
     "https://www.youtube.com/watch?v=p7uG2dIUeps",
@@ -1449,21 +1773,25 @@
     "https://www.youtube.com/watch?v=pWJzqTYS8no",
     "https://www.youtube.com/watch?v=qGwBqOzfch4",
     "https://www.youtube.com/watch?v=qQCiXDuq8zU",
+    "https://www.youtube.com/watch?v=qesj2jpktaE&t=76s",
     "https://www.youtube.com/watch?v=qfZ7yqCw4HE",
+    "https://www.youtube.com/watch?v=qk2oP6FZ6HA&t=620s",
     "https://www.youtube.com/watch?v=qk69pR91R00",
     "https://www.youtube.com/watch?v=qrVvpYt3Vl0",
+    "https://www.youtube.com/watch?v=r4lFvKNgxNo&t=600s",
     "https://www.youtube.com/watch?v=srpl5YRw-_U",
     "https://www.youtube.com/watch?v=tDf0k0ZJHa8",
     "https://www.youtube.com/watch?v=tENNnLwmY-I",
     "https://www.youtube.com/watch?v=tW9TG22U3Go",
     "https://www.youtube.com/watch?v=u9BT-kYKxQ4",
+    "https://www.youtube.com/watch?v=uC09taczvOo",
     "https://www.youtube.com/watch?v=uG5bbXAQslc",
+    "https://www.youtube.com/watch?v=uKG5pgO3Z9o&t=294s",
     "https://www.youtube.com/watch?v=uLvc7-ktW48",
     "https://www.youtube.com/watch?v=uaaqnJQZfPU",
     "https://www.youtube.com/watch?v=uxgmKh00WfY",
     "https://www.youtube.com/watch?v=v4HhzvSgUpU",
     "https://www.youtube.com/watch?v=wAOepJvpnj0",
-    "https://www.youtube.com/watch?v=wWKTy1NlxZE",
     "https://www.youtube.com/watch?v=wx2gI8iwMCA",
     "https://www.youtube.com/watch?v=x9l5niDPAtY",
     "https://www.youtube.com/watch?v=xNNfuyYN4U0",
@@ -1473,6 +1801,8 @@
     "https://www.youtube.com/watch?v=yA5yIXCX4iA",
     "https://www.youtube.com/watch?v=yiREqzDsMP8",
     "https://www.youtube.com/watch?v=z3qzmoMtd7U",
-    "https://www.youtube.com/watch?v=zjK7PWmRRyg"
+    "https://www.youtube.com/watch?v=zjK7PWmRRyg",
+    "https://www.youtube.com/watch?v=znnp-Ivj2ek&t=104s",
+    "https://www.youtube.com/watch?v=zvaxUJOv6jM&t=265s"
   ]
 }
