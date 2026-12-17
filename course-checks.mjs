@@ -88,6 +88,45 @@ for(const r of course){
 const url=(l,i=0)=>'#/lesson/'+l.id+'/'+i;
 const byCode=code=>lessons.filter(l=>l.unit[0]===code);
 const startTarget=markup=>markup.match(/class="primary full" href="([^"]+)"/)?.[1];
+const resourceList=JSON.parse(read('data/resource-review.json'));
+const resourceIndex=read('RESOURCES.md');
+const allLinks=new Set(),allVideos=new Set(),mediaBySubject={};
+const metadata=new Map(resourceList.youtube.map(v=>[v.id,v]));
+const asText=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll("'","&#39;");
+let supplements=0;
+const oldApp={window:{}};
+vm.runInNewContext(data.replace(/^window\.GED_MEDIA=.*$/m,''),oldApp);
+assert(!oldApp.window.GED_MEDIA);
+for(const [i,l] of lessons.entries()){
+ const old=oldApp.window.GED_LESSONS[i];
+ assert.equal(l.id,old.id);
+ const before=l.steps.map(({support,...step})=>step);
+ assert.equal(JSON.stringify(before),JSON.stringify(old.steps),'Preserve all legacy steps and text '+l.id);
+ const extras=l.steps.flatMap(s=>[s.resource,s.support].filter(Boolean));
+ assert.equal(extras.filter(r=>r.videoId).length,1,l.id+' must have one video');
+ assert(extras.some(r=>!r.videoId&&!['Essential Education'].includes(r.provider)&&!r.provider.startsWith('labvfff')),l.id+' needs free practice');
+ const stats=mediaBySubject[l.unit[0]]??={videos:0,other:0};
+ for(const r of extras){
+  assert(nonempty(r.task)&&nonempty(r.provider));
+  assert.equal(new URL(r.url).protocol,'https:');
+  assert(!allLinks.has(r.url),'Reused activity '+r.url);
+  allLinks.add(r.url);
+  assert(resourceIndex.includes('('+r.url.replaceAll('(','%28').replaceAll(')','%29')+')'),r.url);
+  if(!r.videoId){stats.other++;continue;}
+  stats.videos++;
+  assert(!allVideos.has(r.videoId));
+  assert(/^[a-zA-Z0-9_-]{11}$/.test(r.videoId));
+  allVideos.add(r.videoId);
+  assert.equal(new URL(r.url).searchParams.get('v'),r.videoId);
+  assert.equal(metadata.get(r.videoId)?.title,r.sourceTitle);
+  assert.equal(metadata.get(r.videoId)?.creator,r.provider);
+ }
+}
+assert.equal(allVideos.size,209);
+assert.equal(allLinks.size,424);
+assert.deepEqual([...allLinks].sort(),resourceList.sources);
+assert.equal(allVideos.size,metadata.size);
+assert.equal(JSON.stringify(app.GED_MEDIA),JSON.stringify(JSON.parse(read('data/lesson-media.json'))));
 let screens=0,keys=0,questions=0,activities=0,figures=0;
 for(const [code,total] of Object.entries(expected)){
  const path=byCode(code);
@@ -109,6 +148,21 @@ for(const [code,total] of Object.entries(expected)){
    assert(app.screen.includes('id="next-step"'));
    assert(!app.screen.includes('class="course-index"'));
    assert(!app.screen.includes('class="key-answer"'));
+   if(s.support){
+    supplements++;
+    assert.equal(s.kind,'learn');
+    assert(!s.resource);
+    assert(!app.screen.includes('<iframe'),'A collapsed video must not load YouTube');
+    assert(app.screen.includes(asText(s.support.task)));
+    assert(app.screen.includes('href="'+asText(s.support.url)+'" target="_blank" rel="noopener noreferrer"'));
+    if(s.support.videoId){
+     assert.equal(n,0);
+     assert(app.screen.includes('Watch a video'));
+    }else{
+     assert(!l.kaplan||s.example);
+     assert(app.screen.includes('Try free practice'));
+    }
+   }
    if(s.visual||app.screen.includes('<figure class="diagram">'))figures++;
    screens++;
    if(s.kind==='quiz'){
@@ -146,6 +200,9 @@ for(const [code,total] of Object.entries(expected)){
 }
 assert.equal(keys,209);
 assert.equal(activities,100);
+assert.equal(supplements,324);
+assert.equal(supplements+activities,allLinks.size);
+console.log(JSON.stringify({mediaBySubject,uniqueVideos:allVideos.size,uniqueOtherLinks:allLinks.size-allVideos.size,unchangedLessonSteps:true}));
 assert.equal(questions,445);
 assert.equal(app.saved.completed.length,209);
 const restored=harness(app.saved);
@@ -176,7 +233,7 @@ for(const code of Object.keys(expected)){
  gap.go(url(tail,tail.steps.length));
  assert.equal(startTarget(gap.screen),url(path[0]));
 }
-console.log(JSON.stringify({expected,screens,keys,questions,activities,figures,legacyMigration:true,orderedReview:true}));
+console.log(JSON.stringify({expected,screens,keys,questions,standaloneActivitySteps:activities,figures,legacyMigration:true,orderedReview:true}));
 
 // A learner who leaves on the answer key should resume there, even after a reload.
 const partial=harness();

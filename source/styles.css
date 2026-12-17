@@ -9,7 +9,7 @@
 .subject-picker{border:0;padding:0;margin:28px 0 0;min-width:0}.subject-picker legend{padding:0;font-size:.875rem;font-weight:600;color:var(--muted);margin-bottom:12px}.subject-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.subject-option{position:relative;min-height:58px;border:1px solid var(--line);border-radius:13px;background:white;padding:12px 20px;font-size:1rem;line-height:1.4;text-align:left;font-weight:600}.subject-option:hover{border-color:var(--accent)}.subject-option[aria-pressed=true]{background:var(--tint);border-color:var(--accent);color:var(--accent-dark);box-shadow:inset 0 0 0 1px var(--accent)}.subject-path-link{font-size:.875rem;margin-top:12px}.home-layout.awaiting-subject{display:block;max-width:650px;margin:0 auto;padding-top:30px;padding-bottom:40px}.awaiting-subject .home-intro p.lede{max-width:540px}.home-layout .next-card{align-self:center}@media(max-width:700px){.home-layout.awaiting-subject{padding-top:12px;padding-bottom:30px}.subject-picker{margin-top:24px}.subject-option{padding:12px 15px}.home-layout{gap:24px}}
 
 /* Guided activities stay in the same reading flow as the original lessons. */
-.activity-provider{font-size:calc(.875rem * var(--scale));font-weight:650;color:var(--accent)}.activity-open{margin:8px 0 12px}.video-slot{aspect-ratio:16/9;width:100%;background:var(--tint);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:22px 0 4px}.video-slot iframe{display:block;border:0;width:100%;height:100%}.video-load{height:100%;padding:24px;font-size:1rem;font-weight:650;color:var(--accent-dark)}.video-load:hover{background:#dcece5}.skip-activity{font-size:1rem;color:var(--muted);text-decoration:underline;min-height:48px}.activity-status{font-size:calc(.875rem * var(--scale));color:var(--accent);padding:14px;background:var(--tint);border-radius:10px}.activity-outline{padding-left:22px;margin:15px 0 0}.activity-outline li+li{margin-top:14px}.activity-outline a{font-size:1rem}.activity-outline small{display:block;font-size:.875rem;color:var(--muted)}
+.activity-provider{font-size:calc(.875rem * var(--scale));font-weight:650;color:var(--accent)}.activity-open{margin:8px 0 12px}.video-slot{aspect-ratio:16/9;width:100%;min-height:202px;background:var(--tint);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:22px 0 4px}.video-slot iframe{display:block;border:0;width:100%;height:100%}.video-load{height:100%;padding:24px;font-size:1rem;font-weight:650;color:var(--accent-dark)}.video-load:hover{background:#dcece5}.skip-activity{font-size:1rem;color:var(--muted);text-decoration:underline;min-height:48px}.activity-status{font-size:calc(.875rem * var(--scale));color:var(--accent);padding:14px;background:var(--tint);border-radius:10px}.activity-outline{padding-left:22px;margin:15px 0 0}.activity-outline li+li{margin-top:14px}.activity-outline a{font-size:1rem}.activity-outline small{display:block;font-size:.875rem;color:var(--muted)}
 
 /* A single subject and a single next action */
 main{overflow-wrap:anywhere}
@@ -81,3 +81,27 @@ main{overflow-wrap:anywhere}
  .reading-card{padding:20px 16px}
  .lesson-actions button{padding-inline:9px}
 }
+
+/* Optional material stays inside the reading card. */
+.study-extra{margin:24px 0 0;border:1px solid var(--line);border-radius:15px;background:#f6faf8;font-size:calc(1rem * var(--scale));line-height:1.55}
+.study-extra summary{display:flex;gap:12px;padding:13px 15px;align-items:center;list-style:none;color:var(--accent-dark);font-weight:650;line-height:1.35}
+.study-extra summary::-webkit-details-marker{display:none}
+.study-extra summary::after{content:"";flex:none;margin:0 4px 4px auto;border:solid var(--accent);border-width:0 1.7px 1.7px 0;width:8px;height:8px;transform:rotate(45deg)}
+.study-extra[open] summary::after{transform:rotate(225deg);margin-bottom:-5px}
+.study-extra small{display:block;color:var(--muted);font-size:.875em;font-weight:400;margin-top:2px}
+.extra-icon{background:#e1f0e9;color:var(--accent);border-radius:50%;width:36px;height:36px;display:grid;place-items:center;flex:none}
+.extra-icon svg{width:20px;height:20px}
+.extra-body{border-top:1px solid var(--line);padding:17px 15px 13px}
+.extra-body h2{margin:0 0 9px;font:650 1em/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:normal}
+.reading-content .extra-body p{margin:0 0 8px}
+.reading-content .extra-body p:last-child{margin-bottom:0}
+.extra-body .video-slot{width:calc(100% + 30px);margin:16px -15px 3px;border:0;border-radius:0;min-height:200px}
+.activity-link{display:inline-flex;align-items:center;min-height:46px;font-weight:600;font-size:.95em;gap:.45em}
+.activity-link::after{content:"↗";display:inline-block;font-size:1.12em}
+@media(max-width:520px){
+ .study-extra{margin:20px -6px 0}
+ .study-extra summary{gap:10px;padding:12px}
+ .extra-body{padding:15px 12px 12px}
+ .extra-body .video-slot{width:calc(100% + 24px);margin-inline:-12px}
+}
+@media print{.study-extra:not([open]){display:none}}

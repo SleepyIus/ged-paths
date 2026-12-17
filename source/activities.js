@@ -23,9 +23,22 @@
   }
   return {id,unit,book,end,chapter,number,title,kaplan:true,steps,tip,sources:record.sources};
  }
+ // Use the first explanation and final worked example. No new step numbers.
+ function withMedia(l){
+  const media=window.GED_MEDIA?.[l.id];
+  if(!media)return l;
+  const steps=l.steps.slice();
+  if(media.video)steps[0]={...steps[0],support:media.video};
+  if(media.practice){
+   let i=steps.findIndex(s=>s.example);
+   if(i<0)i=steps.map(s=>s.kind).lastIndexOf('learn');
+   steps[i]={...steps[i],support:media.practice};
+  }
+  return {...l,steps};
+ }
  window.GED_LESSONS=window.GED_UNITS.flatMap(u=>[
   ...starters.filter(l=>l.unit===u.id),
   ...guided.filter(l=>l.unit===u.id),
   ...course.filter(l=>l.unit===u.id).map(lesson)
- ]);
+ ]).map(withMedia);
 })();

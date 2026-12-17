@@ -20,23 +20,30 @@
     "totalQuestions": 445,
     "illustrations": 34,
     "workedExampleTables": 24,
-    "activities": 100,
-    "videoActivities": 17
+    "activities": 424,
+    "videoActivities": 209,
+    "nonVideoActivities": 215,
+    "existingStandaloneActivities": 100,
+    "inlinePanels": 324
   },
   "automated": [
     "Built-in production scripts exercised with an in-memory DOM stub across 1,188 content screens, 209 answer keys and all completion transitions",
     "Verified question sets, answer-key structure, wrong-answer review, blocked empty answers, skipped and completed activities and same-subject links",
     "Verified legacy data, per-subject bookmarks, progress backup round trips, prior completion of all six Social Studies introductions and incomplete review gaps",
-    "Standalone index and dist copies match"
+    "Standalone index and dist copies match",
+    "Confirmed one distinct video and at least one separate free activity per lesson, unique URLs, intact legacy step contents, matching video metadata and a complete resource index",
+    "Matched all 209 YouTube IDs against public oEmbed titles and creators. Checked course pages and provider outlines. USAHello restricts some direct requests."
   ],
   "browser": [
     "430 × 932 layout, all four subject entry screens, direct lesson list, subject switching and resume",
     "Social Studies introduction to Determine Central Idea and Draw Conclusions, three-question key, then Interpret Words and Ideas with one of 26 studied",
     "390 × 844 layout with 130% text, reading bar and highlight after reload",
-    "Math Pythagorean worked example, illustration and Light & Salt step"
+    "Math Pythagorean worked example, illustration and Light & Salt step",
+    "Played the Minnesota Historical Society source-identification video and the Khan Academy main-ideas video. Confirmed no iframe before opening and removal when closed.",
+    "Checked centered play buttons in 430 and 390 CSS pixel frames at normal browser scaling. Verified the optional Get Sum Math exercise link and transition to question one."
   ],
   "limits": [
-    "Phone-sized browser viewports only. Physical iOS Safari, complete video playback and the native backup file picker were not tested.",
+    "Testing used desktop and phone-sized browser frames. Physical iOS Safari, all 209 videos end to end and the native backup file picker were not tested.",
     "Checks establish lesson alignment and behavior. They do not certify every explanation or predict a GED score.",
     "Third-party resource availability may vary. The original Kaplan text, exam forms and full question banks are not redistributed."
   ]

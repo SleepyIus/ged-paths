@@ -105,7 +105,7 @@ function unitPage(id){
 }
 function resources(){
  const cards=[['USAHello','Free, self-paced classes across all four GED subjects. If a topic link fails, open your subject here and look for the same topic title.','https://classroom.usahello.org/ged/','Explore the free classes'],['Light & Salt Learning','Math explanations and practice. This link opens the public Math Crash Course. Paid products are optional.','https://www.gedmathcrashcourse.com/ged-math-crash-course','Open the math course'],['Essential Education','Public study guides for a second explanation and a subject overview. Its paid course is optional.','https://blog.essentialed.com/students/ged-study-guide','Read the study guides'],['labvfff’s study resources','Community advice on reading, practice and preparing for the GED. Readiness estimates are informal advice.','https://www.reddit.com/user/labvfff/comments/1gxu6g7/comment/lymm6st/','Browse the resource index']];
- return `<div class="narrow"><div class="page-intro"><p class="eyebrow">Extra help, when you need it</p><h1>A few good resources</h1><p class="lede">Your lessons already include selected videos and course activities. This shelf is here when you want another explanation.</p></div>${cards.map(([title,desc,url,label])=>`<section class="resource-card"><h2>${title}</h2><p>${desc}</p>${external(url,label)}</section>`).join('')}<details class="detail-box"><summary>YouTube demonstrations</summary><p class="small muted">Videos from The Organic Chemistry Tutor, Get Sum Math, Light & Salt Learning and Test Prep Champions appear as steps in matching lessons. Play them here or open YouTube. Each step tells you what to focus on before practicing.</p></details><details class="detail-box"><summary>Official guidance and optional practice</summary>${external('https://www.ged.com/educators-admins/teaching/classroom-materials/study-guides.html','Official GED study guides','source-link')}${external('https://www.ged.com/study/ged-ready.html','GED Ready official practice','source-link')}<p class="small muted">GED Ready is a paid, optional readiness check. Small lesson quizzes in this app do not predict a GED score.</p>${external('https://readtheory.org/','ReadTheory comprehension practice','source-link')}<p class="small muted">Optional account-based practice. Check the site for current limits.</p></details><p class="book-ref">Based on the lesson sequence in Caren Van Slyke, Kaplan GED Test Prep 2022–2023. Teaching, examples and illustrations are original.</p></div>`;
+ return `<div class="narrow"><div class="page-intro"><p class="eyebrow">Extra help, when you need it</p><h1>A few good resources</h1><p class="lede">Every lesson has a video and a free activity. Look for them as you read. You can keep going without opening them.</p></div>${cards.map(([title,desc,url,label])=>`<section class="resource-card"><h2>${title}</h2><p>${desc}</p>${external(url,label)}</section>`).join('')}<details class="detail-box"><summary>YouTube demonstrations</summary><p class="small muted">Tap Watch a video inside a lesson to see what to focus on and load the player. Some lessons have a separate video step. If the player does not work, use Open on YouTube.</p></details><details class="detail-box"><summary>Official guidance and optional practice</summary>${external('https://www.ged.com/educators-admins/teaching/classroom-materials/study-guides.html','Official GED study guides','source-link')}${external('https://www.ged.com/study/ged-ready.html','GED Ready official practice','source-link')}<p class="small muted">GED Ready is a paid, optional readiness check. Small lesson quizzes in this app do not predict a GED score.</p>${external('https://readtheory.org/','ReadTheory comprehension practice','source-link')}<p class="small muted">Optional account-based practice. Check the site for current limits.</p></details><p class="book-ref">Based on the lesson sequence in Caren Van Slyke, Kaplan GED Test Prep 2022–2023. Teaching, examples and illustrations are original.</p></div>`;
 }
 function visual(v){
  if(!v)return '';
@@ -167,6 +167,43 @@ function bookDetails(l){
  if(!l.kaplan)return '';
  return `<details class="book-details"><summary>${l.sources?'Book pages and sources':'In your Kaplan book'}</summary><p>GED Test Prep 2022–2023 · Chapter ${l.chapter} · Lesson ${l.number}</p><p>${esc(l.title)} · PDF pages ${l.book}–${l.end}</p>${(l.sources||[]).map(source=>external(source.url,source.title,'source-link')).join('')}</details>`;
 }
+// Supplements use the current step so old bookmarks, answers and highlights stay valid.
+function mediaPanel(r,block){
+ if(!r)return '';
+ const video=!!r.videoId;
+ const icon=video?'<path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/>':'<path d="M12 6q-5-3-10-1v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/>';
+ const action=video?'Watch a video':'Try free practice';
+ const title=video?r.sourceTitle:r.title;
+ const provider=r.provider==='mathantics'?'Math Antics':r.provider;
+ const link=video?'Open on YouTube':'Open free activity';
+ return `<details class="study-extra" data-media="${video?'video':'practice'}">
+ <summary><span class="extra-icon"><svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg></span>
+ <span>${action}<small>${esc(provider)}</small></span></summary>
+ <div class="extra-body">
+ <h2>${esc(title)}</h2>${block(esc(r.task))}
+ ${video?'<div class="video-slot"></div>':''}
+ ${external(r.url,link,'activity-link')}
+ ${video?'':'<p class="small muted">Opens in a new tab. Come back here when you’re ready.</p>'}
+ </div></details>`;
+}
+function loadVideo(slot,resource){
+ const frame=document.createElement('iframe');
+ frame.src='https://www.youtube-nocookie.com/embed/'+resource.videoId+'?playsinline=1&rel=0';
+ frame.title=resource.sourceTitle||resource.title;
+ frame.allow='accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+ frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
+ slot.replaceChildren(frame);
+ return frame;
+}
+// No player or thumbnail requests until a learner opens a video. Closing it stops playback.
+$('#main').addEventListener('toggle',event=>{
+ const panel=event.target;
+ if(panel.dataset.media!=='video')return;
+ const slot=panel.querySelector('.video-slot');
+ if(!panel.open){slot.replaceChildren();return;}
+ const r=route(),resource=lessonById(r.id)?.steps[r.step]?.support;
+ if(r.page==='lesson'&&resource?.videoId)loadVideo(slot,resource);
+},true);
 function resourceHTML(s,key,block){
  const r=s.resource,status=state.activities[key];
  let content=`<p class="activity-provider">${esc(r.provider)}</p>${r.sourceTitle?`<p class="small muted">${esc(r.sourceTitle)}</p>`:''}${block(esc(r.task))}`;
@@ -205,6 +242,7 @@ function lessonPage(id,index){
  if(s.after)content+=block(s.after);
  if(s.callout)content+=`<div class="callout">${block(s.callout)}</div>`;
  if(s.kind==='resource')content+=resourceHTML(s,key,block);
+ if(s.support)content+=mediaPanel(s.support,block);
  if(s.kind==='quiz')content+=`${block(esc(s.question))}<div class="choice-list" role="group" aria-label="Choose an answer">${s.choices.map((choice,i)=>`<button class="choice" data-choice="${i}" aria-pressed="${answer?.selected===i}"><span class="letter" aria-hidden="true">${String.fromCharCode(65+i)}</span><span>${esc(choice)}</span></button>`).join('')}</div>`;
  const lastQuiz=s.kind==='quiz'&&l.steps[index+1]?.kind!=='quiz';
  const label=lastQuiz?(questions(l).length===1?'Check answer':'Check answers'):s.kind==='resource'&&state.activities[key]!=='done'?'I’ve finished':index===l.steps.length-1?'Finish lesson':'Continue';
@@ -285,10 +323,7 @@ $('#main').addEventListener('click',e=>{
  if(r.page==='lesson'&&l&&key!==l.id+'/'+r.step&&e.target.closest('button'))return;
  const video=e.target.closest('[data-video]');
  if(video&&l?.steps[r.step]?.resource?.videoId===video.dataset.video){
-  const frame=document.createElement('iframe');frame.src=`https://www.youtube-nocookie.com/embed/${video.dataset.video}?playsinline=1&rel=0`;
-  frame.title=l.steps[r.step].resource.sourceTitle||l.steps[r.step].title;
-  frame.allow='accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
-  video.parentElement.replaceChildren(frame);frame.focus();return;
+  loadVideo(video.parentElement,l.steps[r.step].resource).focus();return;
  }
  const choice=e.target.closest('[data-choice]');
  if(choice&&l&&r.page==='lesson'){state.answers[key]={selected:Number(choice.dataset.choice),checked:false};save();render({keepScroll:true});$('.choice[aria-pressed="true"]')?.focus({preventScroll:true});return;}
