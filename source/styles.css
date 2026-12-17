@@ -10,3 +10,74 @@
 
 /* Guided activities stay in the same reading flow as the original lessons. */
 .activity-provider{font-size:calc(.875rem * var(--scale));font-weight:650;color:var(--accent)}.activity-open{margin:8px 0 12px}.video-slot{aspect-ratio:16/9;width:100%;background:var(--tint);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:22px 0 4px}.video-slot iframe{display:block;border:0;width:100%;height:100%}.video-load{height:100%;padding:24px;font-size:1rem;font-weight:650;color:var(--accent-dark)}.video-load:hover{background:#dcece5}.skip-activity{font-size:1rem;color:var(--muted);text-decoration:underline;min-height:48px}.activity-status{font-size:calc(.875rem * var(--scale));color:var(--accent);padding:14px;background:var(--tint);border-radius:10px}.activity-outline{padding-left:22px;margin:15px 0 0}.activity-outline li+li{margin-top:14px}.activity-outline a{font-size:1rem}.activity-outline small{display:block;font-size:.875rem;color:var(--muted)}
+
+/* A single subject and a single next action */
+main{overflow-wrap:anywhere}
+.primary-nav [hidden],.in-lesson .primary-nav{display:none}
+.in-lesson main{padding-bottom:calc(48px + env(safe-area-inset-bottom))}
+.front .lede{margin-top:14px;color:var(--muted);max-width:37ch;font-size:1.07rem}
+.subject-tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.subject-tile{display:flex;gap:16px;align-items:center;background:white;padding:24px 20px;border:1px solid var(--line);border-radius:18px;color:var(--ink);text-decoration:none}
+.subject-tile:is(:focus-visible,:hover),.course-row:hover{border-color:var(--accent);color:var(--accent-dark)}
+.subject-icon{flex:none;width:48px;height:48px;display:grid;place-items:center;border-radius:50%;color:var(--accent);background:var(--tint)}
+.subject-tile:nth-child(2) .subject-icon{color:#885326;background:#faf1df}
+.subject-tile:nth-child(3) .subject-icon{color:#3f6383;background:#eaf2fb}
+.subject-tile:nth-child(4) .subject-icon{color:#734f76;background:#f4edf5}
+.subject-tile strong,.subject-tile small,.course-row small{display:block}
+.subject-tile strong{font-size:1.15rem;line-height:1.3}
+.subject-tile small,.course-row small{font-size:.9rem;line-height:1.45;color:var(--muted);margin-top:5px}
+.subject-hub .next-card h2{margin:12px 0 8px}
+.subject-hub .back-link::before{content:"←";margin-right:8px}
+.meter-text{margin:16px 0 9px;color:var(--muted)}
+.subject-progress{height:6px;background:#e2ebe6;margin-bottom:28px;border-radius:10px}
+.subject-progress span{display:block;height:100%;background:var(--accent);border-radius:10px}
+.course-index,.book-details{margin-top:18px;color:var(--muted)}
+.course-index>summary,.book-details>summary{cursor:pointer;padding:13px 2px;min-height:48px;color:var(--accent);font-weight:550}
+.lesson-group{margin-top:22px;color:var(--ink)}
+.lesson-group h3{padding:10px 0 14px;color:var(--accent);font-size:1rem}
+.course-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px 4px;border-top:1px solid var(--line);color:var(--ink);text-decoration:none;line-height:1.4}
+.current-tag,.studied{background:var(--tint);font-size:.875rem;font-weight:650;color:var(--accent);padding:4px 10px;border-radius:24px;flex-shrink:0}
+.book-details{font-size:.9rem}
+.book-details p+p{margin-top:3px}
+.lesson-actions .primary{flex:1}
+.lesson-actions button{min-width:0;padding-inline:14px}
+.reading-card .eyebrow{letter-spacing:.055em;line-height:1.5}
+.reading-content .result{margin:20px 0 24px}
+.result h2{font:650 1.05em/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin-bottom:8px;color:var(--accent)}
+.result+.result,.up-next{border-top:1px solid var(--line);padding-top:22px}
+.reading-content .result p+p{margin-top:10px}
+.reading-content .key-answer{color:var(--accent-dark)}
+.example-table{width:100%;border-collapse:collapse;font-size:.9em;line-height:1.4;margin:22px 0;text-align:left;font-variant-numeric:tabular-nums}
+.example-table td,.example-table th{border-bottom:1px solid var(--line);padding:10px 7px}
+.example-table thead{color:var(--accent-dark);background:var(--tint)}
+.example-table tbody th{font-weight:500}
+.reading-content .diagram{margin:22px auto}
+.diagram svg{font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.diagram figcaption{max-width:42ch;margin:8px auto;text-align:center;color:var(--muted);font-size:.9em;line-height:1.4}
+.finish{min-height:auto}
+.up-next .mini-label{font-weight:650;color:var(--muted);margin:0 0 8px}
+.up-next h2{font-size:calc(1.55rem * var(--scale));margin:0 0 24px}
+.finish .text-link{margin:14px auto 0;display:block;text-align:center}
+.finish>p+.primary{margin-top:20px}
+@media(max-width:660px){
+ .subject-tiles{grid-template-columns:1fr;gap:11px;margin-top:20px}
+ .subject-tile{padding:17px 16px;gap:13px}
+ .subject-tile::after{content:"";width:7px;height:7px;transform:rotate(45deg);border:solid var(--accent);border-width:1.6px 1.6px 0 0;flex:none;margin:0 3px 0 auto}
+ .subject-tile small{font-size:.855rem}
+ .subject-icon{width:42px;height:42px}
+ .front .eyebrow{display:none}
+ .front .lede{font-size:1rem}
+ .reading-card{min-height:0}
+ .example-table{font-size:.83em}
+ .example-table th,.example-table td{padding:8px 5px}
+ .reading-content .diagram{margin:20px -9px}
+ .lesson-actions{margin-bottom:12px}
+ .reading-shell>.book-details{margin-top:8px}
+}
+@media(max-width:365px){
+ .subject-tile{gap:10px;padding-inline:12px}
+ .subject-tile small{font-size:.82rem}
+ .subject-tile::after{display:none}
+ .reading-card{padding:20px 16px}
+ .lesson-actions button{padding-inline:9px}
+}

@@ -18,7 +18,7 @@ assert.equal(restored.lastBySubject.R.step,1);
 assert.equal(flow.next({...saved,completed:['main-idea']},lessons,'R'),null,'Finishing reading must not send the learner to math.');
 assert.equal(flow.next(saved,lessons,'S'),null,'Science must never fall back to a math lesson.');
 assert.equal(flow.next(saved,lessons,'T'),null,'Social studies must never fall back to a math lesson.');
-assert.equal(flow.next(saved,lessons,'R','main-idea'),null,'The completion screen stays within the chosen subject.');
+assert.equal(flow.after(lessons,'main-idea'),null,'The completion screen stays within the chosen subject.');
 assert.equal(flow.next({...saved,completed:['counting']},lessons,'M').id,'place-value');
 const legacy=flow.restore({last:{id:'main-idea',step:3}},lessons);
 assert.equal(legacy.selectedSubject,'R','Existing reading progress should migrate.');

@@ -1,76 +1,43 @@
 {
-  "release": "GED Pathway initial web app",
-  "date": "2026-12-06",
-  "scope": "Eight authored starter lessons plus the 41-unit curriculum and matched resources.",
-  "browser_checks": [
-    "430 x 932 viewport: lesson reading, navigation and no horizontal overflow",
-    "390 x 844 viewport: place-value illustration and no horizontal overflow",
-    "1280 x 900 viewport: desktop home layout",
-    "130% lesson text: no horizontal overflow at 430px",
-    "Wrong-answer feedback, retry, explanation disclosure and correct-answer feedback",
-    "Complete a starter lesson and advance the home next-step card",
-    "Paragraph highlighting persists after reload",
-    "Selected-word highlighting saves through the text toolbar",
-    "Reading bar works with pointer drag and keyboard arrows",
-    "Reading-bar position and text-size preference persist after reload",
-    "Pathway subject disclosure, planned-unit state and resource disclosure",
-    "No browser console errors during tested flows"
+  "checked": "2026-12-16",
+  "edition": "Kaplan GED Test Prep 2022–2023, Caren Van Slyke",
+  "bookAlignment": {
+    "method": "Compared every numbered lesson in the supplied PDF outline against subject, chapter, lesson number, title and starting PDF page. Compared ranges to the curriculum map. See COVERAGE.md.",
+    "total": 160,
+    "math": 62,
+    "languageArts": 47,
+    "science": 25,
+    "socialStudies": 26,
+    "missing": 0,
+    "duplicates": 0
+  },
+  "course": {
+    "foundations": 8,
+    "introductions": 41,
+    "bookLessons": 160,
+    "total": 209,
+    "questionsInBookLessons": 380,
+    "totalQuestions": 445,
+    "illustrations": 34,
+    "workedExampleTables": 24,
+    "activities": 100,
+    "videoActivities": 17
+  },
+  "automated": [
+    "Built-in production scripts exercised with an in-memory DOM stub across 1,188 content screens, 209 answer keys and all completion transitions",
+    "Verified question sets, answer-key structure, wrong-answer review, blocked empty answers, skipped and completed activities and same-subject links",
+    "Verified legacy data, per-subject bookmarks, progress backup round trips, prior completion of all six Social Studies introductions and incomplete review gaps",
+    "Standalone index and dist copies match"
+  ],
+  "browser": [
+    "430 × 932 layout, all four subject entry screens, direct lesson list, subject switching and resume",
+    "Social Studies introduction to Determine Central Idea and Draw Conclusions, three-question key, then Interpret Words and Ideas with one of 26 studied",
+    "390 × 844 layout with 130% text, reading bar and highlight after reload",
+    "Math Pythagorean worked example, illustration and Light & Salt step"
   ],
   "limits": [
-    "Responsive browser checks are not a live iPhone Safari test.",
-    "Eight starter lessons are authored; the remaining curriculum is planned content, clearly labeled in the app.",
-    "Candidate video metadata was verified during synthesis; full instructional review remains pending.",
-    "Progress is browser-local; it is not automatically synchronized across devices.",
-    "Backup import/export controls are implemented but not yet exercised through a file-picker round trip."
-  ],
-  "subject_choice_update": {
-    "checks": [
-      "First visit offers four subjects without a default math lesson",
-      "Language Arts and Math keep independent bookmarks across switching and reload",
-      "Science and Social Studies open their own free classes and subject pathways",
-      "Unfinished Science unit offers Science resources rather than a Math redirect",
-      "Completing Language Arts stays within Language Arts",
-      "390px and 430px layouts inspected without horizontal overflow",
-      "Existing progress migration and same-subject navigation regression checks passed",
-      "No console errors in tested flows"
-    ],
-    "automated_command": "node subject-checks.mjs"
-  },
-  "integratedActivities": {
-    "checked": "2026-12-06",
-    "guidedSessions": 41,
-    "resourceActivities": 63,
-    "inlineVideos": 16,
-    "newOriginalChecks": 41,
-    "newIllustrations": 4,
-    "browser": [
-      "430px science introduction and experiment diagram",
-      "Get Sum Math and Organic Chemistry Tutor embedded player loaded with watch-link fallback",
-      "USAHello exact variables topic opened in a new tab with course content visible; initial language prompt observed",
-      "Reload preserved the current course activity",
-      "Skipped video remained in revisit list after a completed science session",
-      "Science completion led to the next science session",
-      "Incorrect and correct answers displayed appropriate feedback",
-      "Language Arts bookmark resumed step 2 after visiting another subject",
-      "Social Studies began directly in its own guided session",
-      "Activity paragraph highlighting persisted after reload; reading bar remained visible",
-      "390px at 130% text and 1280px unit overview had no horizontal overflow",
-      "No captured app console errors during the tested flow"
-    ],
-    "automated": [
-      "All 41 units have an integrated activity and original check",
-      "Core USAHello links target topics or quizzes",
-      "16 inline video IDs match reviewed metadata",
-      "Existing starter lesson IDs, indices and content unchanged",
-      "New and legacy progress sanitization and JSON backup round trips passed",
-      "Subject isolation and forward progression passed"
-    ],
-    "limits": [
-      "Videos not watched end to end",
-      "Player loading verified; full playback not tested",
-      "No physical iPhone Safari test",
-      "Browser file-picker import/export round trip not tested",
-      "Guided sessions introduce a key skill; broader unit teaching remains in the book and curriculum plan"
-    ]
-  }
+    "Phone-sized browser viewports only. Physical iOS Safari, complete video playback and the native backup file picker were not tested.",
+    "Checks establish lesson alignment and behavior. They do not certify every explanation or predict a GED score.",
+    "Third-party resource availability may vary. The original Kaplan text, exam forms and full question banks are not redistributed."
+  ]
 }

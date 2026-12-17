@@ -7,7 +7,7 @@ const KEY='ged-pathway:v1';
 const blank=()=>({version:1,completed:[],last:null,selectedSubject:null,lastBySubject:{},answers:{},activities:{},highlights:{},settings:{size:100,guide:false,guidePosition:40}});
 let storageOK=true, state=blank(), highlightMode=false, currentScreen='', pendingSelection=null, toastTimer, selectionTimer;
 const lessonById=id=>lessons.find(l=>l.id===id), unitById=id=>units.find(u=>u.id===id);
-const screenValid=key=>{const [id,step]=key.split('/');return !!lessonById(id)&&/^\d+$/.test(step)&&Number(step)<lessonById(id).steps.length;};
+const screenValid=key=>{const [id,step,extra]=key.split('/');return extra===undefined&&!!lessonById(id)&&/^\d+$/.test(step)&&Number(step)<lessonById(id).steps.length;};
 function clean(raw){
  if(!raw||raw.version!==1)throw new Error('This is not a GED Pathway backup.');
  const next=blank();
@@ -41,45 +41,71 @@ try{const stored=localStorage.getItem(KEY);if(stored)state=clean(JSON.parse(stor
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state));storageOK=true;}catch{storageOK=false;notify('Browser storage is unavailable. Export your progress to keep it.');}}
 function notify(message){clearTimeout(toastTimer);$('#toast').textContent=message;$('#toast').hidden=false;toastTimer=setTimeout(()=>{$('#toast').hidden=true;},4500);}
 function go(hash){if(location.hash===hash)render();else location.hash=hash;}
-function nextLesson(code=state.selectedSubject,excludeId){return subjectFlow.next(state,lessons,code,excludeId);}
-function rememberLesson(l,step){state.last={id:l.id,step};state.lastBySubject[l.unit[0]]={id:l.id,step};state.selectedSubject=l.unit[0];save();}
-function subjectCourse(code){return unitById(subjectFlow.subject(code)?.firstUnit)?.resources.find(r=>r.provider==='USAHello')?.url;}
+function rememberLesson(l,step,answerKey=false){
+ const code=l.unit[0];
+ state.selectedSubject=code;
+ // A quick revisit should not erase a different, unfinished lesson.
+ const bookmark=state.lastBySubject[code];
+ if(!done(l.id)||!bookmark||bookmark.id===l.id||done(bookmark.id)){
+  state.last={id:l.id,step};
+  if(answerKey)state.last.answerKey=true;
+  state.lastBySubject[code]=state.last;
+ }
+ save();
+}
 const done=id=>state.completed.includes(id);
 const external=(url,label,cls='text-link')=>`<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}<span class="sr-only"> (opens in a new tab)</span></a>`;
-function home(){
- const selected=subjectFlow.subject(state.selectedSubject),next=nextLesson(),saved=state.lastBySubject[state.selectedSubject];
- const started=next&&saved?.id===next.id,step=started?Math.min(saved.step,next.steps.length-1):0;
- const available=selected?lessons.filter(l=>l.unit[0]===selected.id):[];
- const picker=`<fieldset class="subject-picker"><legend>Pick a subject</legend><div class="subject-options">${subjects.map(s=>`<button class="subject-option" data-subject="${s.id}" aria-pressed="${s.id===state.selectedSubject}">${esc(s.name)}</button>`).join('')}</div></fieldset>`;
- let card='';
- if(selected){
-  const title=next?next.title:available.length?`${selected.name} sessions studied`:`Start with ${selected.name}`;
-  const description=next?next.description:available.length?'Review a lesson or explore more topics in this subject.':'The free class and topic pathway are ready. In-app lessons for this subject are being prepared.';
-  const action=next?`<a class="primary full" href="#/lesson/${next.id}/${step}">${started?'Continue lesson':'Begin lesson'}</a>`:available.length?`<a class="primary full" href="#/pathway/${selected.id}">Explore ${esc(selected.name)}</a>`:external(subjectCourse(selected.id),`Open free ${selected.name} class`,'primary full');
-  card=`<section class="next-card" aria-labelledby="next-title"><span class="pill">${esc(selected.name)}</span><h2 id="next-title">${esc(title)}</h2><p class="muted">${esc(description)}</p>${action}<a class="text-link subject-path-link" href="#/pathway/${selected.id}">See the ${esc(selected.name)} pathway</a></section>`;
- }
- return `<div class="home-layout ${selected?'':'awaiting-subject'}"><section class="home-intro"><p class="eyebrow">Your GED, your choice</p><h1>What would you<br>like to study?</h1><p class="lede">Start with any subject. Switch whenever you want; your place in each subject stays saved.</p>${picker}</section>${card}</div><div class="calm-line"><span class="seed" aria-hidden="true"></span><p>Learn a little. Watch an example. Try it yourself.<br>Free lessons and videos are part of your path.</p></div><p class="small muted">${storageOK?'Your progress saves automatically on this browser.':'Storage is unavailable. Use Reading tools to export a progress backup.'}</p>`;
+const pathFor=code=>lessons.filter(l=>l.unit[0]===code);
+const pointFor=l=>{
+ const saved=state.lastBySubject[l.unit[0]];
+ return saved?.id===l.id&&!done(l.id)?Math.min(saved.step,l.steps.length-1):0;
+};
+function target(l){
+ const saved=state.lastBySubject[l.unit[0]];
+ if(saved?.id===l.id&&saved.answerKey&&!done(l.id)&&!pendingQuestion(l))return '#/answers/'+l.id;
+ return '#/lesson/'+l.id+'/'+pointFor(l);
 }
-function pathway(preferred){
- if(subjectFlow.subject(preferred)){state.selectedSubject=preferred;save();}
- return `<div class="narrow"><div class="page-intro"><p class="eyebrow">The bigger picture</p><h1>Your learning pathway</h1><p class="lede">Choose any subject. Each unit includes a guided session with a matched free lesson, focused practice and a check here.</p><a class="text-link" href="#/home">Choose what to study now</a></div>${subjects.map(({id:code,name,description:desc})=>`<details class="subject" ${code===state.selectedSubject?'open':''}><summary><span>${name}<small>${desc}</small></span></summary><div class="unit-list">${units.filter(u=>u.id[0]===code).map(u=>{const ready=lessons.filter(l=>l.unit===u.id);return `<a class="unit-link" href="#/unit/${u.id}"><div class="unit-code">${u.id}</div><span><strong>${esc(u.title)}</strong><small class="${ready.length?'ready':''}">${ready.length?`${ready.filter(l=>!l.guided).length?ready.filter(l=>!l.guided).length+' starter lessons + ':''}guided session`:'Unit plan'}</small></span></a>`;}).join('')}</div></details>`).join('')}<p class="small muted">You can study the subjects in any order. Helpful foundations are there to revisit when you need them.</p></div>`;
+function home(){
+ return `<div class="front narrow"><p class="eyebrow">GED Pathway</p><h1>What would you like to study?</h1>
+ <p class="lede">Pick a subject. Your place in each one is saved on this device.</p>
+ <div class="subject-tiles">${subjects.map((sub,i)=>{
+   const path=pathFor(sub.id), started=path.some(l=>done(l.id))||state.lastBySubject[sub.id];
+   const icon=['<path d="M4 7h6M7 4v6m7-3h6M4 17h6m5-3 5 6m0-6-5 6"/><circle cx="7" cy="14" r=".5"/><circle cx="7" cy="20" r=".5"/>','<path d="M12 6q-5-3-10-1v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/>','<path d="M9 3h6m-5 0v7l-6 9q-1 2 2 2h12q3 0 2-2l-6-9V3M8 14q2-2 4 0t4 0"/>','<path d="M2 9 12 3l10 6H2Zm3 3v6m5-6v6m4-6v6m5-6v6M3 21h18"/>'][i];
+   return `<a class="subject-tile" href="#/subject/${sub.id}"><span class="subject-icon"><svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg></span><span><strong>${sub.name}</strong><small>${started?(path.every(l=>done(l.id))?'Review lessons':'Continue learning'):sub.description}</small></span></a>`;
+ }).join('')}</div>${storageOK?'':'<p>Storage is unavailable. Export a backup in Reading tools.</p>'}</div>`;
+}
+function subjectPage(code){
+ const sub=subjectFlow.subject(code);
+ if(!sub)return home();
+ state.selectedSubject=code;save();
+ const path=pathFor(code),core=path.filter(l=>l.kaplan),count=core.filter(l=>done(l.id)).length;
+ const next=subjectFlow.next(state,lessons,code),ready=next||path[0];
+ const hasHistory=!!state.lastBySubject[code]||path.some(l=>done(l.id));
+ const row=l=>`<a class="course-row" href="${target(l)}"><span>${esc(l.title)}<small>${l.kaplan?'Chapter '+l.chapter+' · Lesson '+l.number:l.guided?'Introduction':'Foundations'}</small></span>${done(l.id)?'<span class="studied" aria-label="Studied">✓</span>':l===next?'<span class="current-tag">Next</span>':''}</a>`;
+ const groups=units.filter(u=>u.id[0]===code).map(u=>{
+  const group=path.filter(l=>l.unit===u.id);
+  return `<section class="lesson-group"><h3>${esc(u.title)}</h3>${group.map(row).join('')}</section>`;
+ }).join('');
+ return `<div class="narrow subject-hub"><a href="#/home" class="back-link">Change subject</a><h1>${sub.name}</h1>
+ <p class="meter-text">${count} of ${core.length} Kaplan lessons studied</p>
+ <div class="subject-progress" aria-hidden="true"><span style="width:${100*count/core.length}%"></span></div>
+ <section class="next-card"><p class="eyebrow">${next?(ready.kaplan?'Up next':ready.guided?'Introduction':'Foundations'):'All lessons studied'}</p>
+ <h2>${next?esc(ready.title):'You’ve reached the end of '+sub.name}</h2>
+ <p class="muted">${next?esc(unitById(ready.unit).title):'Review from the beginning or choose a lesson below. Your progress stays saved.'}</p>
+ <a class="primary full" href="${target(ready)}">${!next?'Start review':hasHistory?'Continue learning':'Start learning'}</a></section>
+ <details class="course-index"><summary>All ${sub.name} lessons</summary>${groups}</details></div>`;
 }
 function unitPage(id){
  const u=unitById(id);if(!u)return home();
- const subject=subjectFlow.subject(u.id[0]);state.selectedSubject=subject.id;save();
- const available=lessons.filter(l=>l.unit===id),guided=available.find(l=>l.guided);
- const saved=state.lastBySubject[subject.id];
- return `<div class="narrow"><a class="back-link" href="#/pathway/${subject.id}">Back to ${esc(subject.name)}</a><div class="page-intro"><p class="eyebrow">${esc(u.subject)} · ${u.id}</p><h1>${esc(u.title)}</h1><p class="lede">${esc(u.objective)}</p></div><p class="small muted">Follow the sessions below, one activity at a time. Free lessons and videos open at the point you need them.</p>
- <div class="lesson-list">${available.map(l=>`<a class="lesson-link" href="#/lesson/${l.id}/${saved?.id===l.id&&!done(l.id)?Math.min(saved.step,l.steps.length-1):0}"><span class="lesson-dot" aria-hidden="true">${done(l.id)?'✓':'·'}</span><span><strong>${esc(l.title)}</strong><small>${done(l.id)?'Studied · revisit any time':l.guided?'Guided session · free lesson, practice & check':esc(l.description)}</small></span></a>`).join('')}</div>
- ${guided?`<details class="detail-box"><summary>Inside the guided session</summary><ol class="activity-outline">${guided.steps.map((step,i)=>`<li><a href="#/lesson/${guided.id}/${i}">${esc(step.title)}</a>${step.resource?`<small>${esc(step.resource.provider)}</small>`:''}</li>`).join('')}</ol></details>`:''}
- ${u.prerequisites.length?`<details class="detail-box"><summary>Helpful foundations</summary><p class="small muted">Review when you need it. You can start this unit in any order.</p>${u.prerequisites.map(key=>`<a class="source-link" href="#/unit/${key}">${esc(unitById(key)?.title||key)}</a>`).join('')}</details>`:''}
- <details class="detail-box"><summary>The full unit plan</summary><p class="small muted">The guided session starts with one key skill. Use this plan and your book to continue through the broader unit.</p><ul>${u.steps.map(step=>`<li>${esc(step)}</li>`).join('')}</ul></details>
- <details class="detail-box"><summary>More practice for this unit</summary><p class="small muted">Your guided session already includes selected activities. Use these broader lessons when you are ready for more.</p>${u.resources.filter(r=>!r.url.includes('youtube.com')).map(r=>`${external(r.url,r.provider,'source-link')}<p class="small muted">${esc(r.selection)}</p>`).join('')}</details>
- <details class="detail-box"><summary>Where it fits in your book</summary><p class="small muted">Kaplan GED Test Prep 2022–2023. These are PDF viewer pages, not printed page numbers. Boundary pages can contain adjacent topics.</p>${u.book.map(b=>`<p class="small"><strong>${esc(b.title)}</strong><br>PDF pages ${b.start}–${b.end}</p>`).join('')}</details></div>`;
+ const group=lessons.filter(l=>l.unit===id);
+ const resume=group.find(l=>l.id===state.lastBySubject[id[0]]?.id&&!done(l.id))||group.find(l=>!done(l.id))||group[0];
+ const link=target(resume);
+ history.replaceState(null,'',link);
+ return link.startsWith('#/answers/')?answerPage(resume.id):lessonPage(resume.id,pointFor(resume));
 }
 function resources(){
- const cards=[['USAHello','Free, self-paced classes across all four GED subjects. Use the topic that matches your current lesson.','https://classroom.usahello.org/ged/','Explore the free classes'],['Light & Salt Learning','Math explanations and practice. This link opens the public Math Crash Course; paid products are separate.','https://www.gedmathcrashcourse.com/ged-math-crash-course','Open the math course'],['Essential Education','Public study guides for a second explanation and a subject overview. Its paid course is optional.','https://blog.essentialed.com/students/ged-study-guide','Read the study guides'],['labvfff’s study resources','Community advice on reading, practice and preparing for the GED. Treat readiness estimates as advice, not official scoring rules.','https://www.reddit.com/user/labvfff/comments/1gxu6g7/comment/lymm6st/','Browse the resource index']];
- return `<div class="narrow"><div class="page-intro"><p class="eyebrow">Extra help, when you need it</p><h1>A few good resources</h1><p class="lede">Your lessons already include selected videos and course activities. This shelf is here when you want another explanation.</p></div>${cards.map(([title,desc,url,label])=>`<section class="resource-card"><h2>${title}</h2><p>${desc}</p>${external(url,label)}</section>`).join('')}<details class="detail-box"><summary>YouTube demonstrations</summary><p class="small muted">Videos from The Organic Chemistry Tutor, Get Sum Math, Light & Salt Learning and Test Prep Champions appear as steps in matching guided sessions. Play them here or open YouTube. Each step tells you what to focus on before practicing.</p><a class="text-link" href="#/pathway">Find videos by topic</a></details><details class="detail-box"><summary>Official guidance and optional practice</summary>${external('https://www.ged.com/educators-admins/teaching/classroom-materials/study-guides.html','Official GED study guides','source-link')}${external('https://www.ged.com/study/ged-ready.html','GED Ready official practice','source-link')}<p class="small muted">GED Ready is a paid, optional readiness check. Small lesson quizzes in this app do not predict a GED score.</p>${external('https://readtheory.org/','ReadTheory comprehension practice','source-link')}<p class="small muted">Optional account-based practice. The free plan currently allows four quizzes per student per week.</p></details><p class="book-ref">Resource information checked 6 December 2026. Primary book: Caren Van Slyke, Kaplan GED Test Prep 2022–2023. Starter teaching, examples and illustrations are original.</p></div>`;
+ const cards=[['USAHello','Free, self-paced classes across all four GED subjects. If a topic link fails, open your subject here and look for the same topic title.','https://classroom.usahello.org/ged/','Explore the free classes'],['Light & Salt Learning','Math explanations and practice. This link opens the public Math Crash Course. Paid products are optional.','https://www.gedmathcrashcourse.com/ged-math-crash-course','Open the math course'],['Essential Education','Public study guides for a second explanation and a subject overview. Its paid course is optional.','https://blog.essentialed.com/students/ged-study-guide','Read the study guides'],['labvfff’s study resources','Community advice on reading, practice and preparing for the GED. Readiness estimates are informal advice.','https://www.reddit.com/user/labvfff/comments/1gxu6g7/comment/lymm6st/','Browse the resource index']];
+ return `<div class="narrow"><div class="page-intro"><p class="eyebrow">Extra help, when you need it</p><h1>A few good resources</h1><p class="lede">Your lessons already include selected videos and course activities. This shelf is here when you want another explanation.</p></div>${cards.map(([title,desc,url,label])=>`<section class="resource-card"><h2>${title}</h2><p>${desc}</p>${external(url,label)}</section>`).join('')}<details class="detail-box"><summary>YouTube demonstrations</summary><p class="small muted">Videos from The Organic Chemistry Tutor, Get Sum Math, Light & Salt Learning and Test Prep Champions appear as steps in matching lessons. Play them here or open YouTube. Each step tells you what to focus on before practicing.</p></details><details class="detail-box"><summary>Official guidance and optional practice</summary>${external('https://www.ged.com/educators-admins/teaching/classroom-materials/study-guides.html','Official GED study guides','source-link')}${external('https://www.ged.com/study/ged-ready.html','GED Ready official practice','source-link')}<p class="small muted">GED Ready is a paid, optional readiness check. Small lesson quizzes in this app do not predict a GED score.</p>${external('https://readtheory.org/','ReadTheory comprehension practice','source-link')}<p class="small muted">Optional account-based practice. Check the site for current limits.</p></details><p class="book-ref">Based on the lesson sequence in Caren Van Slyke, Kaplan GED Test Prep 2022–2023. Teaching, examples and illustrations are original.</p></div>`;
 }
 function visual(v){
  if(!v)return '';
@@ -127,6 +153,37 @@ function visual(v){
  }
  return `<figure><svg viewBox="0 0 360 ${height}" role="img" aria-label="${esc(caption)}">${shapes}</svg><figcaption>${esc(caption)}</figcaption></figure>`;
 }
+function dataTable(table){
+ if(!table)return '';
+ return `<table class="example-table"><thead><tr>${table.headers.map(v=>`<th scope="col">${esc(v)}</th>`).join('')}</tr></thead>
+ <tbody>${table.rows.map(row=>`<tr>${row.map((v,i)=>i?`<td>${esc(v)}</td>`:`<th scope="row">${esc(v)}</th>`).join('')}</tr>`).join('')}</tbody></table>`;
+}
+const subjectLink=l=>`<a href="#/subject/${l.unit[0]}">${subjectFlow.subject(l.unit[0]).name}</a>`;
+function progressHeader(l,step){
+ return `<div class="lesson-top">${subjectLink(l)}<span>${done(l.id)?'Review · ':''}Step ${step} of ${l.steps.length}</span></div>
+ <div class="progress-track" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="${l.steps.length}" aria-valuenow="${step}"><div class="progress-fill" style="width:${step/l.steps.length*100}%"></div></div>`;
+}
+function bookDetails(l){
+ if(!l.kaplan)return '';
+ return `<details class="book-details"><summary>${l.sources?'Book pages and sources':'In your Kaplan book'}</summary><p>GED Test Prep 2022–2023 · Chapter ${l.chapter} · Lesson ${l.number}</p><p>${esc(l.title)} · PDF pages ${l.book}–${l.end}</p>${(l.sources||[]).map(source=>external(source.url,source.title,'source-link')).join('')}</details>`;
+}
+function resourceHTML(s,key,block){
+ const r=s.resource,status=state.activities[key];
+ let content=`<p class="activity-provider">${esc(r.provider)}</p>${r.sourceTitle?`<p class="small muted">${esc(r.sourceTitle)}</p>`:''}${block(esc(r.task))}`;
+ if(r.videoId)content+=`<div class="video-slot"><button class="video-load full" data-video="${esc(r.videoId)}">Load video</button></div>${external(r.url,'Open on YouTube')}`;
+ else content+=external(r.url,r.provider.startsWith('labvfff')?'Read the community advice':r.provider==='Essential Education'?'Open the study guide':'Open the free lesson','secondary full activity-open');
+ content+=`<div class="callout">${block(esc(r.stop))}</div>`;
+ // Keep the existing third highlight block for older lessons.
+ if(!r.videoId)content+=block('Opens in a new tab. You can skip this and keep learning here.','small muted');
+ if(status)content+=`<p class="activity-status" role="status">${status==='done'?'Activity completed':'Saved for later'}</p>`;
+ return content;
+}
+function questions(l){
+ return l.steps.flatMap((s,i)=>s.kind==='quiz'?[{...s,index:i,key:l.id+'/'+i}]:[]);
+}
+function pendingQuestion(l){
+ return questions(l).find(q=>!state.answers[q.key]);
+}
 function lessonPage(id,index){
  const l=lessonById(id);if(!l)return home();
  index=Math.max(0,Math.min(Number.isFinite(index)?index:0,l.steps.length));
@@ -137,35 +194,85 @@ function lessonPage(id,index){
  let content='';
  if(s.passage)content+=block(s.passage,'passage');
  content+=(s.body||[]).map(t=>block(t)).join('');
+ if(s.text){
+  content+=block(esc(s.text[0]));
+  content+=dataTable(s.table);
+  if(s.diagram)content+=window.GED_DIAGRAM(s.diagram);
+  content+=s.text.slice(1).map(t=>block(esc(t))).join('');
+ }
  content+=visual(s.visual);
  if(s.equation)content+=block(esc(s.equation),'equation');
  if(s.after)content+=block(s.after);
  if(s.callout)content+=`<div class="callout">${block(s.callout)}</div>`;
- if(s.kind==='resource'){
-  const r=s.resource,status=state.activities[key];
-  content+=`<p class="activity-provider">${esc(r.provider)}</p>${r.sourceTitle?`<p class="small muted">${esc(r.sourceTitle)}</p>`:''}${block(esc(r.task))}`;
-  if(r.videoId)content+=`<div class="video-slot"><button class="video-load full" data-video="${esc(r.videoId)}">Play lesson video</button></div>${external(r.url,'Open on YouTube','text-link')}`;
-  else content+=external(r.url,r.provider.startsWith('labvfff')?'Read the community advice':r.provider==='Essential Education'?'Open the free study guide':'Open this free lesson','primary full activity-open');
-  content+=`<div class="callout">${block(esc(r.stop))}</div>${block('When you are ready, return to this tab and choose “I’ve finished.” Your place stays saved.','small muted')}${status?`<p class="activity-status" role="status">${status==='done'?'You marked this activity finished.':'You skipped this activity. You can revisit it whenever you like.'}</p>`:''}`;
+ if(s.kind==='resource')content+=resourceHTML(s,key,block);
+ if(s.kind==='quiz')content+=`${block(esc(s.question))}<div class="choice-list" role="group" aria-label="Choose an answer">${s.choices.map((choice,i)=>`<button class="choice" data-choice="${i}" aria-pressed="${answer?.selected===i}"><span class="letter" aria-hidden="true">${String.fromCharCode(65+i)}</span><span>${esc(choice)}</span></button>`).join('')}</div>`;
+ const lastQuiz=s.kind==='quiz'&&l.steps[index+1]?.kind!=='quiz';
+ const label=lastQuiz?(questions(l).length===1?'Check answer':'Check answers'):s.kind==='resource'&&state.activities[key]!=='done'?'I’ve finished':index===l.steps.length-1?'Finish lesson':'Continue';
+ const eyebrow=s.kind==='quiz'?'Try it yourself':s.kind==='resource'?(s.resource.videoId?'Optional video':'Optional activity'):s.example?'See it in action':l.kaplan?(index?l.title:'Chapter '+l.chapter+' · Lesson '+l.number):l.guided?'Introduction':'Foundations';
+ return `<div class="reading-shell">${progressHeader(l,index+1)}
+ ${highlightMode?'<div class="highlight-hint"><span>Tap a paragraph to highlight it.</span><button id="stop-highlighting">Done</button></div>':''}
+ <article class="reading-card"><p class="eyebrow">${esc(eyebrow)}</p><h1>${esc(s.title)}</h1><div class="reading-content">${content}</div></article>
+ <div class="lesson-actions">${index?`<button class="secondary" id="previous-step">Previous</button>`:''}<button class="primary" id="next-step" ${s.kind==='quiz'&&!answer?'disabled':''}>${label}</button></div>
+ ${s.kind==='resource'&&state.activities[key]!=='done'?'<button class="text-link skip-activity" id="skip-activity">Skip for now</button>':''}
+ ${bookDetails(l)}${storageOK?'':'<p class="progress-note">Storage unavailable. Export progress from Reading tools.</p>'}</div>`;
+}
+function answerPage(id){
+ const l=lessonById(id);if(!l)return home();
+ const missing=pendingQuestion(l);
+ if(missing){
+  history.replaceState(null,'','#/lesson/'+id+'/'+missing.index);
+  return lessonPage(id,missing.index);
  }
- if(s.kind==='quiz')content+=`${block(esc(s.question))}<div class="choice-list" role="group" aria-label="Choose an answer">${s.choices.map((choice,i)=>`<button class="choice" data-choice="${i}" aria-pressed="${answer?.selected===i}"><span class="letter" aria-hidden="true">${String.fromCharCode(65+i)}</span><span>${esc(choice)}</span></button>`).join('')}</div>${answer?.checked?`<div class="answer-feedback ${answer.selected===s.answer?'correct':''}" role="status"><strong>${answer.selected===s.answer?'That’s right.':'A useful place to pause.'}</strong>${block(esc(answer.selected===s.answer?s.explanation:s.hint))}${answer.selected!==s.answer?`<details class="answer-detail"><summary>See the explanation</summary><p><strong>Answer: ${esc(s.choices[s.answer])}</strong>${esc(s.explanation)}</p></details><p class="small">You can choose another answer and check again, or continue and revisit this idea later.</p>`:''}</div>`:`<button class="primary choice-check" id="check-answer" ${answer===undefined?'disabled':''}>Check answer</button>`}`;
- const canContinue=s.kind!=='quiz'||answer?.checked;
- return `<div class="reading-shell"><div class="lesson-top"><a href="#/unit/${l.unit}">${esc(subjectFlow.subject(l.unit[0]).name)} · ${l.unit}</a><span>Step ${index+1} of ${l.steps.length}</span></div><div class="progress-track" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="${l.steps.length}" aria-valuenow="${index}"><div class="progress-fill" style="width:${index/l.steps.length*100}%"></div></div>${highlightMode?'<div class="highlight-hint"><span>Tap a paragraph to highlight it.</span><button id="stop-highlighting">Done</button></div>':''}<article class="reading-card"><p class="eyebrow">${s.kind==='quiz'?'Try it yourself':s.kind==='resource'?'Your next activity':'Learn & see'}</p><h1>${esc(s.title)}</h1><div class="reading-content">${content}</div></article><div class="lesson-actions"><button class="secondary" id="previous-step">${index===0?'Overview':'Previous'}</button><button class="primary" id="next-step" ${!canContinue?'disabled':''}>${s.kind==='resource'?'I’ve finished':index===l.steps.length-1?'Mark as studied':'Continue'}</button></div>${s.kind==='resource'?'<button class="text-link skip-activity" id="skip-activity">Skip for now</button>':''}<p class="progress-note">${storageOK?'Your place saves as you go.':'Storage unavailable. Export progress from Reading tools.'}</p></div>`;
+ const qs=questions(l),last=qs.at(-1);
+ if(!last)return lessonPage(id,0);
+ rememberLesson(l,last.index,true);
+ currentScreen=last.key;
+ const count=qs.filter(q=>state.answers[q.key].selected===q.answer).length;
+ const results=qs.map((q,i)=>{
+  const selected=state.answers[q.key].selected;
+  return `<section class="result"><h2>${qs.length>1?'Question '+(i+1)+' · ':''}${selected===q.answer?'Correct':'Review'}</h2>
+  <p class="small muted">${esc(q.question)}</p>${selected!==q.answer?`<p class="small">You picked ${esc(q.choices[selected])}</p>`:''}
+  <p class="key-answer"><strong>${String.fromCharCode(65+q.answer)}. ${esc(q.choices[q.answer])}</strong></p><p data-block="b${100+i}">${esc(q.explanation)}</p></section>`;
+ }).join('');
+ return `<div class="reading-shell">${progressHeader(l,last.index+1)}
+ <article class="reading-card"><p class="eyebrow">${count} of ${qs.length} correct</p><h1>Answer key</h1>
+ <div class="reading-content">${results}${l.tip?`<div class="callout"><p data-block="b200">${esc(l.tip)}</p></div>`:''}</div></article>
+ <div class="lesson-actions"><button class="primary" id="accept-answers">${last.index===l.steps.length-1?'Finish lesson':'Continue'}</button></div>
+ <a class="text-link" href="#/lesson/${id}/${qs[0].index}">Revisit questions</a></div>`;
+}
+function complete(l){
+ if(!done(l.id))state.completed.push(l.id);
+ rememberLesson(l,l.steps.length);
+ go('#/lesson/'+l.id+'/'+l.steps.length);
 }
 function finishPage(l){
  currentScreen='';
- const subject=subjectFlow.subject(l.unit[0]),next=nextLesson(subject.id,l.id);
- const unfinished=l.steps.map((step,i)=>({step,i})).filter(({step,i})=>step.kind==='resource'&&state.activities[`${l.id}/${i}`]!=='done');
- state.selectedSubject=subject.id;save();
- return `<div class="narrow"><div class="reading-card"><div class="finish-icon" aria-hidden="true">✓</div><p class="eyebrow">${done(l.id)?'Session studied':'Session overview'}</p><h1>${esc(l.title)}</h1><p class="completed-summary">Explain the idea in your own words, then try it again another time.</p><p class="muted small">This records a session you studied, not completion of the whole unit or a predicted GED score.</p>${unfinished.length?`<details class="detail-box"><summary>${unfinished.length} activit${unfinished.length===1?'y':'ies'} to revisit</summary><p class="small muted">Activities you skipped or have not marked finished stay available.</p>${unfinished.map(({step,i})=>`<a class="source-link" href="#/lesson/${l.id}/${i}">${esc(step.title)}</a>`).join('')}</details>`:''}<div class="lesson-list">${next?`<a class="primary full" href="#/lesson/${next.id}/0">Next: ${esc(next.title)}</a>`:`<a class="primary full" href="#/pathway/${subject.id}">Explore ${esc(subject.name)}</a>`}<a class="secondary full" href="#/lesson/${l.id}/0">Review this lesson</a></div><a class="text-link" href="#/home">Choose another subject</a></div><p class="book-ref">Book alignment: Kaplan GED Test Prep 2022–2023, PDF viewer page ${l.book}. Continue with the broader skills in <a href="#/unit/${l.unit}">the unit plan</a>.</p></div>`;
+ const code=l.unit[0],subject=subjectFlow.subject(code),path=pathFor(code);
+ const ordered=subjectFlow.after(lessons,l.id);
+ const gap=path.find(item=>item.id!==l.id&&!done(item.id));
+ const next=ordered||gap;
+ const incomplete=l.steps.flatMap((s,i)=>s.kind==='resource'&&state.activities[l.id+'/'+i]!=='done'?[{title:s.title,index:i}]:[]);
+ state.selectedSubject=code;save();
+ if(!done(l.id))return `<div class="narrow"><h1>${esc(l.title)}</h1><div class="lesson-list"><a class="primary full" href="${target(l)}">Continue lesson</a></div></div>`;
+ return `<div class="reading-shell"><div class="lesson-top">${subjectLink(l)}</div><article class="reading-card finish">
+ <div class="finish-icon" aria-hidden="true">✓</div><p class="eyebrow">${next?(l.guided?'Introduction complete':l.kaplan?'Lesson complete':'Foundation complete'):'All lessons studied'}</p>
+ <h1>${esc(next?l.title:subject.name)}</h1>
+ ${next?`<section class="up-next"><p class="mini-label">${ordered?'Up next':'An earlier lesson to finish'}</p><h2>${esc(next.title)}</h2>
+ <a class="primary full" href="${target(next)}">${ordered?'Continue to next lesson':'Continue learning'}</a></section>`:
+ `<p>You’ve studied every lesson in ${subject.name}. You can review any lesson whenever you like.</p><a class="primary full" href="#/home">Choose another subject</a>`}
+ <a class="text-link" href="#/lesson/${l.id}/0">Review this lesson</a></article>
+ ${incomplete.length?`<details class="book-details"><summary>Saved for later (${incomplete.length})</summary>${incomplete.map(q=>`<a class="source-link" href="#/lesson/${l.id}/${q.index}">${esc(q.title)}</a>`).join('')}</details>`:''}</div>`;
 }
-function route(){const parts=(location.hash||'#/home').slice(2).split('/');return {page:parts[0],id:parts[1],step:Number.parseInt(parts[2],10)||0};}
+function route(){const parts=(location.hash||'#/home').slice(2).split('/');return {page:parts[0],id:parts[1],step:Math.max(0,Number.parseInt(parts[2],10)||0)};}
 function render(options={}){
  const r=route();currentScreen='';pendingSelection=null;$('#selection-toolbar').hidden=true;
- let html=r.page==='pathway'?pathway(r.id):r.page==='resources'?resources():r.page==='unit'?unitPage(r.id):r.page==='lesson'?lessonPage(r.id,r.step):home();
+ let html=r.page==='subject'||r.page==='pathway'?subjectPage(r.id||state.selectedSubject):
+  r.page==='resources'?resources():r.page==='unit'?unitPage(r.id):
+  r.page==='lesson'?lessonPage(r.id,r.step):r.page==='answers'?answerPage(r.id):home();
+ document.body.classList.toggle('in-lesson',['unit','lesson','answers'].includes(r.page));
  $('#main').innerHTML=html;
- const active=r.page==='resources'?'resources':['pathway','unit'].includes(r.page)?'pathway':'home';
- document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+ const active=r.page==='resources'?'resources':['subject','pathway','unit'].includes(r.page)&&state.selectedSubject?'pathway':'home';
+ document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav==='pathway')a.hidden=!state.selectedSubject;if(a.dataset.nav===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
  document.body.classList.toggle('highlight-mode',highlightMode);
  document.documentElement.style.setProperty('--scale',state.settings.size/100);
  const heading=$('#main h1');document.title=`${heading?.textContent||'Learn'} · GED Pathway`;
@@ -174,8 +281,8 @@ function render(options={}){
 }
 $('#main').addEventListener('click',e=>{
  const r=route(),l=lessonById(r.id),key=currentScreen;
- const subjectButton=e.target.closest('[data-subject]');
- if(subjectButton&&subjectFlow.subject(subjectButton.dataset.subject)){state.selectedSubject=subjectButton.dataset.subject;save();render({keepScroll:true});$(`[data-subject="${state.selectedSubject}"]`).focus({preventScroll:true});$('.next-card')?.scrollIntoView({block:'nearest',behavior:'auto'});return;}
+ // A second tap can arrive after the hash changes but before its screen is painted.
+ if(r.page==='lesson'&&l&&key!==l.id+'/'+r.step&&e.target.closest('button'))return;
  const video=e.target.closest('[data-video]');
  if(video&&l?.steps[r.step]?.resource?.videoId===video.dataset.video){
   const frame=document.createElement('iframe');frame.src=`https://www.youtube-nocookie.com/embed/${video.dataset.video}?playsinline=1&rel=0`;
@@ -184,14 +291,33 @@ $('#main').addEventListener('click',e=>{
   video.parentElement.replaceChildren(frame);frame.focus();return;
  }
  const choice=e.target.closest('[data-choice]');
- if(choice&&l){state.answers[key]={selected:Number(choice.dataset.choice),checked:false};save();render({keepScroll:true});$('.choice[aria-pressed="true"]')?.focus({preventScroll:true});return;}
- if(e.target.closest('#check-answer')&&state.answers[key]){state.answers[key].checked=true;save();render({keepScroll:true});const feedback=$('.answer-feedback');feedback?.setAttribute('tabindex','-1');feedback?.focus({preventScroll:true});feedback?.scrollIntoView({block:'nearest',behavior:'auto'});return;}
- if((e.target.closest('#next-step')||e.target.closest('#skip-activity'))&&l){
-  if(l.steps[r.step]?.kind==='resource'){state.activities[key]=e.target.closest('#skip-activity')?'skipped':'done';save();}
-  if(r.step===l.steps.length-1){if(!done(l.id))state.completed.push(l.id);rememberLesson(l,l.steps.length);}
-  go(`#/lesson/${l.id}/${r.step+1}`);return;
+ if(choice&&l&&r.page==='lesson'){state.answers[key]={selected:Number(choice.dataset.choice),checked:false};save();render({keepScroll:true});$('.choice[aria-pressed="true"]')?.focus({preventScroll:true});return;}
+ if(e.target.closest('#accept-answers')&&l&&r.page==='answers'){
+  const last=questions(l).at(-1);
+  if(last.index===l.steps.length-1)complete(l);
+  else go('#/lesson/'+l.id+'/'+(last.index+1));
+  return;
  }
- if(e.target.closest('#previous-step')&&l){go(r.step>0?`#/lesson/${l.id}/${r.step-1}`:`#/unit/${l.unit}`);return;}
+ if((e.target.closest('#next-step')||e.target.closest('#skip-activity'))&&l&&r.page==='lesson'){
+  const s=l.steps[r.step];if(!s)return;
+  if(s.kind==='quiz'){
+   if(!state.answers[key])return;
+   if(l.steps[r.step+1]?.kind!=='quiz'){
+    const missing=pendingQuestion(l);
+    if(missing){go('#/lesson/'+l.id+'/'+missing.index);return;}
+    for(const q of questions(l))state.answers[q.key].checked=true;
+    save();go('#/answers/'+l.id);return;
+   }
+  }
+  if(s.kind==='resource'){state.activities[key]=e.target.closest('#skip-activity')?'skipped':'done';save();}
+  if(r.step===l.steps.length-1){
+   const missing=pendingQuestion(l);
+   if(missing)go('#/lesson/'+l.id+'/'+missing.index);
+   else complete(l);
+  }else go('#/lesson/'+l.id+'/'+(r.step+1));
+  return;
+ }
+ if(e.target.closest('#previous-step')&&l&&r.page==='lesson'){go('#/lesson/'+l.id+'/'+Math.max(0,r.step-1));return;}
  if(e.target.closest('#stop-highlighting')){highlightMode=false;render({keepScroll:true});return;}
  const b=e.target.closest('[data-block]');
  if(highlightMode&&b&&key&&!e.target.closest('button,a')){

@@ -12,7 +12,7 @@ window.GED_SUBJECT_FLOW = (() => {
     function point(value,code){
       const lesson=lessons.find(l=>l.id===value?.id);
       return lesson&&Number.isInteger(value.step)&&(!code||lesson.unit[0]===code)
-        ? {id:lesson.id,step:Math.max(0,Math.min(value.step,lesson.steps.length))}:null;
+        ? {id:lesson.id,step:Math.max(0,Math.min(value.step,lesson.steps.length)),...(value.answerKey===true?{answerKey:true}:{})}:null;
     }
     for(const s of subjects){const p=point(raw.lastBySubject?.[s.id],s.id);if(p)lastBySubject[s.id]=p;}
     const legacy=point(raw.last);
@@ -22,12 +22,27 @@ window.GED_SUBJECT_FLOW = (() => {
       :raw.selectedSubject===undefined?legacySubject:null;
     return {selectedSubject,lastBySubject};
   }
-  function next(state,lessons,code,excludeId){
+  // Resume an unfinished visit. A finished introduction never completes a new book lesson.
+  function next(state,lessons,code){
     if(!subject(code))return null;
-    const available=lessons.filter(l=>l.unit[0]===code&&l.id!==excludeId);
-    const complete=new Set(state.completed||[]),saved=state.lastBySubject?.[code];
-    return available.find(l=>l.id===saved?.id&&!complete.has(l.id))
-      ||available.find(l=>!complete.has(l.id))||null;
+    const path=lessons.filter(l=>l.unit[0]===code);
+    const complete=new Set(state.completed||[]);
+    const last=state.lastBySubject?.[code];
+    const saved=path.find(l=>l.id===last?.id);
+    if(saved&&!complete.has(saved.id))return saved;
+    if(saved&&last.step===saved.steps.length&&saved.kaplan){
+      const i=path.indexOf(saved);
+      const ahead=path.slice(i+1).find(l=>!complete.has(l.id));
+      if(ahead)return ahead;
+    }
+    return path.find(l=>!complete.has(l.id))||null;
   }
-  return {subjects,subject,restore,next};
+  // In review the next item is still the next item, including when it was studied before.
+  function after(lessons,id){
+    const current=lessons.find(l=>l.id===id);
+    if(!current)return null;
+    const path=lessons.filter(l=>l.unit[0]===current.unit[0]);
+    return path[path.indexOf(current)+1]||null;
+  }
+  return {subjects,subject,restore,next,after};
 })();

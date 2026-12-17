@@ -3,10 +3,17 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const dir=path.dirname(fileURLToPath(import.meta.url));
 const read=p=>fs.readFileSync(path.join(dir,p),'utf8');
-const units=JSON.parse(read('data/curriculum.json'));
-const payload=JSON.stringify(units).replaceAll('<','\\u003c');
-const guided=JSON.stringify(JSON.parse(read('data/guided-lessons.json'))).replaceAll('<','\\u003c');
-const html=read('source/index.html').replace('/* APP_STYLES */',read('source/styles.css')).replace('/* APP_DATA */',`window.GED_UNITS=${payload};\nwindow.GED_GUIDED_LESSONS=${guided};\n${read('source/lessons.js')}\n${read('source/activities.js')}\n${read('source/subjects.js')}`).replace('/* APP_CODE */',read('source/app.js'));
-fs.mkdirSync(path.join(dir,'dist'),{recursive:true});fs.writeFileSync(path.join(dir,'dist/index.html'),html);
-fs.writeFileSync(path.join(dir,'index.html'),html);
-console.log(`Built self-contained HTML: ${Buffer.byteLength(html)} bytes; ${units.length} mapped units.`);
+const data=file=>JSON.stringify(JSON.parse(read('data/'+file+'.json'))).replaceAll('<','\\u003c');
+const scripts=[
+ 'window.GED_UNITS='+data('curriculum')+';',
+ 'window.GED_GUIDED_LESSONS='+data('guided-lessons')+';',
+ 'window.GED_KAPLAN='+data('kaplan-lessons')+';',
+ ...['lessons','activities','subjects','diagrams'].map(f=>read('source/'+f+'.js'))
+].join('\n');
+const html=read('source/index.html')
+ .replace('/* APP_STYLES */',()=>read('source/styles.css'))
+ .replace('/* APP_DATA */',()=>scripts)
+ .replace('/* APP_CODE */',()=>read('source/app.js'));
+fs.mkdirSync(path.join(dir,'dist'),{recursive:true});
+for(const file of ['index.html','dist/index.html'])fs.writeFileSync(path.join(dir,file),html);
+console.log('Built standalone app ('+Buffer.byteLength(html)+' bytes).');

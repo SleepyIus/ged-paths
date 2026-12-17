@@ -1,11 +1,11 @@
 {
   "name": "ged-pathway",
   "private": true,
-  "version": "0.2.0",
-  "description": "A self-paced GED learning app with foundational lessons and a mapped curriculum.",
+  "version": "1.0.0",
+  "description": "Self-paced GED study on four independent paths with 160 Kaplan-aligned lessons.",
   "scripts": {
     "build": "node build.mjs",
-    "check": "node --check source/app.js && node --check source/lessons.js && node --check source/subjects.js && node --check source/activities.js",
-    "test": "node checks.mjs && node subject-checks.mjs && node activity-checks.mjs"
+    "check": "node --check source/app.js && node --check source/lessons.js && node --check source/subjects.js && node --check source/activities.js && node --check source/diagrams.js",
+    "test": "node checks.mjs && node subject-checks.mjs && node activity-checks.mjs && node course-checks.mjs"
   }
 }

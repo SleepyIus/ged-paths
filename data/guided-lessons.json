@@ -1045,13 +1045,13 @@
       },
       {
         "kind": "resource",
-        "title": "Choose your next review topic",
+        "title": "A quick look at the study guide",
         "body": [],
         "resource": {
           "provider": "Essential Education",
           "url": "https://blog.essentialed.com/students/ged-study-guide-math",
-          "task": "Scan the subject guide’s topic overview. Pick one area that still feels unfamiliar, then return to that unit in this app. Use the public article; enrolling in a paid course is not needed.",
-          "stop": "Choose one topic, then stop. This is a review aid, not proof that you are ready to pass."
+          "task": "Find one idea from this lesson in the subject guide. Say what it means in your own words.",
+          "stop": "One idea is enough. Come back here to continue your lessons. The paid course is optional."
         }
       }
     ]
@@ -1652,13 +1652,13 @@
       },
       {
         "kind": "resource",
-        "title": "Choose your next review topic",
+        "title": "A quick look at the study guide",
         "body": [],
         "resource": {
           "provider": "Essential Education",
           "url": "https://blog.essentialed.com/students/ged-study-guide-reading-writing",
-          "task": "Scan the subject guide’s topic overview. Pick one area that still feels unfamiliar, then return to that unit in this app. Use the public article; enrolling in a paid course is not needed.",
-          "stop": "Choose one topic, then stop. This is a review aid, not proof that you are ready to pass."
+          "task": "Find one idea from this lesson in the subject guide. Say what it means in your own words.",
+          "stop": "One idea is enough. Come back here to continue your lessons. The paid course is optional."
         }
       }
     ]
@@ -2036,13 +2036,13 @@
       },
       {
         "kind": "resource",
-        "title": "Choose your next review topic",
+        "title": "A quick look at the study guide",
         "body": [],
         "resource": {
           "provider": "Essential Education",
           "url": "https://blog.essentialed.com/students/ged-study-guide-science",
-          "task": "Scan the subject guide’s topic overview. Pick one area that still feels unfamiliar, then return to that unit in this app. Use the public article; enrolling in a paid course is not needed.",
-          "stop": "Choose one topic, then stop. This is a review aid, not proof that you are ready to pass."
+          "task": "Find one idea from this lesson in the subject guide. Say what it means in your own words.",
+          "stop": "One idea is enough. Come back here to continue your lessons. The paid course is optional."
         }
       }
     ]
@@ -2369,13 +2369,13 @@
       },
       {
         "kind": "resource",
-        "title": "Choose your next review topic",
+        "title": "A quick look at the study guide",
         "body": [],
         "resource": {
           "provider": "Essential Education",
           "url": "https://blog.essentialed.com/students/ged-study-guide-social-studies",
-          "task": "Scan the subject guide’s topic overview. Pick one area that still feels unfamiliar, then return to that unit in this app. Use the public article; enrolling in a paid course is not needed.",
-          "stop": "Choose one topic, then stop. This is a review aid, not proof that you are ready to pass."
+          "task": "Find one idea from this lesson in the subject guide. Say what it means in your own words.",
+          "stop": "One idea is enough. Come back here to continue your lessons. The paid course is optional."
         }
       }
     ]
